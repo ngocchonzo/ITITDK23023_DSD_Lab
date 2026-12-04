@@ -1,5 +1,5 @@
 `timescale 1ns/1ps
-// lab4_e1_top: KEY2 thay KEY0 vì KEY0 trên kit bi hong
+// lab4_e1_top: KEY2 replaces KEY0 because the board's KEY0 button is broken
 module lab4_e1_top (input CLOCK_50, input [3:0] KEY, input [17:0] SW,
            output [17:0] LEDR, output [8:0] LEDG,
            output [6:0] HEX0, HEX1, HEX2, HEX3, HEX4, HEX5, HEX6, HEX7);
