@@ -15,15 +15,15 @@ Design and verify digital circuits with HDL, testbenches, simulation, and FPGA i
 | Experiment | Title | Status |
 | --- | --- | --- |
 | Lab01 | Basic Combinational Logic Circuits | Materials available |
-| Lab02 | Digital Logic Design | Materials available |
+| Lab02 | Digital Logic Design | Materials available; report not required |
 | Lab03 | Digital Circuit Design | Report only; source pending verification |
 | Lab04 | Building Blocks of CPU Design | Materials available |
 | Lab05 | Single-Cycle Microprocessor Design | Materials available |
 | Lab06 | Multi-Cycle MIPS Processor | Materials available |
 | Lab07 | Pipelined MIPS Processor | Materials available |
-| Lab08 | Awaiting instructor assignment | Not started |
+| Lab08 | Awaiting instructor assignment | Not assigned yet |
 
-The titles for Lab02 and Lab03 are provisional until checked against their original handouts. A separate Lab08 submission was not found locally. The Lab03 source ZIP has another student's identifier and was excluded pending authorship verification.
+The titles for Lab02 and Lab03 are provisional until checked against their original handouts. The instructor does not require a Lab02 report and has not assigned Lab08 yet. The currently available Lab03 source folder still identifies a different student in its testbenches; it is excluded pending verification of the correct submission.
 
 ## Directory structure
 

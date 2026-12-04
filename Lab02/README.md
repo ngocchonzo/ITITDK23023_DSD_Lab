@@ -4,11 +4,11 @@
 
 ## Objectives
 
-Study the digital design concepts and implementation described in the laboratory report.
+Study the digital design concepts demonstrated by the available HDL and FPGA project files. A written report is not required for this experiment.
 
 ## Design specifications
 
-See the report and source files for the experiment-specific requirements.
+See the source files and project settings for the implemented designs.
 
 ## Design methodology
 
@@ -20,7 +20,7 @@ The `src/` directory contains the available HDL design and FPGA project files.
 
 ## Simulation procedure
 
-Use the included testbench and project settings where available. Consult the report for experiment-specific steps.
+Use the included testbench and project settings where available for each exercise.
 
 ## Simulation results
 
@@ -32,7 +32,7 @@ Available board setup and implementation evidence are in `src/` and `evidence/`.
 
 ## Problems and solutions
 
-Refer to the report for recorded issues. No additional result is claimed here.
+No separate issue log is available. No additional result is claimed here.
 
 ## Conclusion
 
