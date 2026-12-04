@@ -1,6 +1,6 @@
 # Lab03: Digital Circuit Design
 
-**Status:** Materials collected; review pending
+**Status:** Source and testbenches available; simulation not verified
 
 ## Objectives
 
@@ -24,7 +24,7 @@ Use the included testbench and project settings where available. Consult the rep
 
 ## Simulation results
 
-Available waveforms and selected logs are in `simulation/`.
+No waveform from this copy is included yet. The local Icarus Verilog process crashed during verification, so the source and testbenches are provided without a passing simulation claim.
 
 ## Hardware implementation
 
@@ -38,7 +38,8 @@ Refer to the report for recorded issues. No additional result is claimed here.
 
 The available experiment materials are organized here for review.
 
-## Source archive note
 
-The local source archive carries a different student ID and was omitted pending verification of authorship.
 
+## Local verification
+
+Run `powershell -File Run_Simulations.ps1` from this directory with Icarus Verilog installed. Successful runs will write logs and waveforms to `simulation/`. The original package waveforms and tool caches are excluded.
