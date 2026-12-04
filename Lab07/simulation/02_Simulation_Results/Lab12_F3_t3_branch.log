@@ -1,0 +1,44 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/t3_branch/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/t3_branch/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/t3_branch/wave.vcd opened for output.
+ERROR cycle 6: got       $ 1 <- 00000003
+        expected cycle 5:  $ 1 <- 00000003
+ERROR cycle 7: got       $ 2 <- 00000003
+        expected cycle 6:  $ 2 <- 00000003
+ERROR cycle 12: got       $ 3 <- 00000004
+        expected cycle 10:  $ 3 <- 00000004
+ERROR cycle 13: got       $ 20 <- 00000000
+        expected cycle 11:  $ 20 <- 00000000
+ERROR cycle 14: got       $ 21 <- 00000000
+        expected cycle 12:  $ 21 <- 00000000
+ERROR cycle 22: got       $ 5 <- 00000000
+        expected cycle 19:  $ 5 <- 00000000
+ERROR cycle 23: got       $ 6 <- 00000000
+        expected cycle 20:  $ 6 <- 00000000
+ERROR cycle 24: got       $ 7 <- 00000005
+        expected cycle 21:  $ 7 <- 00000005
+ERROR cycle 25: got       $ 5 <- 00000001
+        expected cycle 22:  $ 5 <- 00000001
+ERROR cycle 27: got       $ 6 <- 00000001
+        expected cycle 23:  $ 6 <- 00000001
+ERROR cycle 32: got       $ 5 <- 00000002
+        expected cycle 27:  $ 5 <- 00000002
+ERROR cycle 34: got       $ 6 <- 00000003
+        expected cycle 28:  $ 6 <- 00000003
+ERROR cycle 39: got       $ 5 <- 00000003
+        expected cycle 32:  $ 5 <- 00000003
+ERROR cycle 41: got       $ 6 <- 00000006
+        expected cycle 33:  $ 6 <- 00000006
+ERROR cycle 46: got       $ 5 <- 00000004
+        expected cycle 37:  $ 5 <- 00000004
+ERROR cycle 48: got       $ 6 <- 0000000a
+        expected cycle 38:  $ 6 <- 0000000a
+ERROR cycle 53: got       $ 5 <- 00000005
+        expected cycle 42:  $ 5 <- 00000005
+ERROR cycle 55: got       $ 6 <- 0000000f
+        expected cycle 43:  $ 6 <- 0000000f
+ERROR cycle 59: got      M@ 16 <- 0000000f
+        expected cycle 45: M@ 16 <- 0000000f
+FAIL sim/t3_branch : 19 errors
+tb/tb_lab.v:95: $finish called at 695000 (1ps)

@@ -1,0 +1,11 @@
+NOTE: installed iverilog driver exited 0xC0000005 after code generation; fresh VVP output is executed and checked below.
+VCD info: dumpfile logs/tb_flops.vcd opened for output.
+ok   reset    : r=00 en=00 rc=00 enrc=00
+ok   load     : r=aa en=aa rc=aa enrc=aa
+ok   stall    : r=55 en=aa rc=55 enrc=aa
+ok   flush    : r=77 en=77 rc=00 enrc=00
+ok   load     : r=3c en=3c rc=3c enrc=3c
+FAIL stall+clr: r=99 en=3c rc=00 enrc=00  expected 99 3c 00 3c
+ok   async rst: r=00 en=00 rc=00 enrc=00
+FAIL tb_flops: 1 errors
+tb/tb_flops.v:39: $finish called at 62000 (1ps)

@@ -1,0 +1,9 @@
+NOTE: installed iverilog driver exited 0xC0000005 after code generation; fresh VVP output is executed and checked below.
+ok   beq $5,$7,end   (0x18)     SignImm=0000000a  PCBranch=00000044
+ok   beq $4,$0,around (0x20)    SignImm=00000001  PCBranch=00000028
+FAIL backward offset -2: target=00040028 expected 00000028
+FAIL most negative offset: target=00040000 expected 00000000
+ok   eqcmp 11 == 3  -> 0
+ok   eqcmp  7 == 7  -> 1
+FAIL tb_misc: 2 errors
+tb/tb_misc.v:28: $finish called at 6000 (1ps)

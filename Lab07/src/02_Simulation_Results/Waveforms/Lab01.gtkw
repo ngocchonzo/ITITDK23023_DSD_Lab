@@ -1,0 +1,23 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab01_tb_flops.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_flops.
+@22
+tb_flops.q_rc[7:0]
+@22
+tb_flops.q_r[7:0]
+@22
+tb_flops.q_enc[7:0]
+@22
+tb_flops.q_en[7:0]
+@28
+tb_flops.clear
+@28
+tb_flops.clk
+@22
+tb_flops.d[7:0]
+@28
+tb_flops.en
+@28
+tb_flops.reset

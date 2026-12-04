@@ -1,0 +1,10 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/t2_lwstall/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/t2_lwstall/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/t2_lwstall/wave.vcd opened for output.
+ERROR cycle 28: got       $ 16 <- 00000001
+        expected cycle 29:  $ 17 <- 00000002
+ERROR cycle 29: unexpected write $ 17 <- 00000002
+ERROR final $16 = 00000001, expected xxxxxxxx
+FAIL sim/t2_lwstall : 3 errors
+tb/tb_lab.v:95: $finish called at 385000 (1ps)

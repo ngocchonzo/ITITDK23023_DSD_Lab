@@ -1,0 +1,21 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab10_Lab10_loaduse.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_lab.
+@28
+tb_lab.clk
+@22
+tb_lab.dut.PCF[31:0]
+@28
+tb_lab.dut.mips.StallD
+@28
+tb_lab.dut.mips.MemtoRegE
+@22
+tb_lab.dut.mips.ForwardBE[1:0]
+@22
+tb_lab.dut.mips.ForwardAE[1:0]
+@28
+tb_lab.dut.mips.FlushE
+@22
+tb_lab.dut.mips.dp.InstrD[31:0]

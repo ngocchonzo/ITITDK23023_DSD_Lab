@@ -1,0 +1,703 @@
+Info: *******************************************************************
+Info: Running Quartus II Shell
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Copyright (C) 1991-2009 Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and its AMPP partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, Altera MegaCore Function License 
+    Info: Agreement, or other applicable license agreement, including, 
+    Info: without limitation, that your use is for the sole purpose of 
+    Info: programming logic devices manufactured by Altera and sold by 
+    Info: Altera or its authorized distributors.  Please refer to the 
+    Info: applicable agreement for further details.
+    Info: Processing started: Fri Dec 04 15:00:48 2026
+Info: Command: quartus_sh --flow compile de2_lab13
+Info: Quartus(args): compile de2_lab13
+Info: Project Name = C:/STUDY/DSD/ITITDK23023_DSD_Lab7/04_FPGA_DE2/Lab13/de2_lab13
+Info: Revision Name = de2_lab13
+Info: *******************************************************************
+Info: Running Quartus II Analysis & Synthesis
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Fri Dec 04 15:00:49 2026
+Info: Command: quartus_map --read_settings_files=on --write_settings_files=off de2_lab13 -c de2_lab13
+Info: Found 1 design units, including 1 entities, in source file de2_lab13.v
+    Info: Found entity 1: de2_lab13
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/fpga/cpu_board.v
+    Info: Found entity 1: cpu_board
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/fpga/mips_dbg.v
+    Info: Found entity 1: mips_dbg
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/fpga/datapath_dbg.v
+    Info: Found entity 1: datapath_dbg
+Info: Found 1 design units, including 1 entities, in source file regfile_dbg_de2.v
+    Info: Found entity 1: regfile_dbg
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/fpga/dmem_dbg.v
+    Info: Found entity 1: dmem_dbg
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/fpga/debounce.v
+    Info: Found entity 1: debounce
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/fpga/hex7seg.v
+    Info: Found entity 1: hex7seg
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/adder.v
+    Info: Found entity 1: adder
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/alu.v
+    Info: Found entity 1: alu
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/aludec.v
+    Info: Found entity 1: aludec
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/controller.v
+    Info: Found entity 1: controller
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/eqcmp.v
+    Info: Found entity 1: eqcmp
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/flopenr.v
+    Info: Found entity 1: flopenr
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/flopenrc.v
+    Info: Found entity 1: flopenrc
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/flopr.v
+    Info: Found entity 1: flopr
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/floprc.v
+    Info: Found entity 1: floprc
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/hazard.v
+    Info: Found entity 1: hazard
+Info: Found 1 design units, including 1 entities, in source file imem_de2_q9.v
+    Info: Found entity 1: imem
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/maindec.v
+    Info: Found entity 1: maindec
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/mux2.v
+    Info: Found entity 1: mux2
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/mux3.v
+    Info: Found entity 1: mux3
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/signext.v
+    Info: Found entity 1: signext
+Info: Found 1 design units, including 1 entities, in source file ../../DSD_Lab_Pipelined_MIPS_code/src/sl2.v
+    Info: Found entity 1: sl2
+Info: Elaborating entity "de2_lab13" for the top level hierarchy
+Info: Elaborating entity "cpu_board" for hierarchy "cpu_board:board"
+Info: Elaborating entity "debounce" for hierarchy "cpu_board:board|debounce:dbr"
+Info: Elaborating entity "mips_dbg" for hierarchy "cpu_board:board|mips_dbg:cpu"
+Info: Elaborating entity "controller" for hierarchy "cpu_board:board|mips_dbg:cpu|controller:c"
+Info: Elaborating entity "maindec" for hierarchy "cpu_board:board|mips_dbg:cpu|controller:c|maindec:md"
+Info: Elaborating entity "aludec" for hierarchy "cpu_board:board|mips_dbg:cpu|controller:c|aludec:ad"
+Info: Elaborating entity "floprc" for hierarchy "cpu_board:board|mips_dbg:cpu|controller:c|floprc:regE"
+Info: Elaborating entity "flopr" for hierarchy "cpu_board:board|mips_dbg:cpu|controller:c|flopr:regM"
+Info: Elaborating entity "flopr" for hierarchy "cpu_board:board|mips_dbg:cpu|controller:c|flopr:regW"
+Info: Elaborating entity "datapath_dbg" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp"
+Info: Elaborating entity "mux2" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|mux2:pcbrmux"
+Info: Elaborating entity "flopenr" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenr:pcreg"
+Info: Elaborating entity "adder" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|adder:pcadd"
+Info: Elaborating entity "flopenrc" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD"
+Info: Elaborating entity "regfile_dbg" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf"
+Info: Elaborating entity "eqcmp" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|eqcmp:comp"
+Info: Elaborating entity "signext" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|signext:se"
+Info: Elaborating entity "sl2" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|sl2:immsh"
+Info: Elaborating entity "floprc" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|floprc:regE"
+Info: Elaborating entity "mux3" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|mux3:faemux"
+Info: Elaborating entity "alu" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|alu:alu"
+Info: Elaborating entity "mux2" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|mux2:wrmux"
+Info: Elaborating entity "flopr" for hierarchy "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopr:regM"
+Info: Elaborating entity "hazard" for hierarchy "cpu_board:board|mips_dbg:cpu|hazard:h"
+Info: Elaborating entity "imem" for hierarchy "cpu_board:board|imem:imem"
+Warning (10030): Net "RAM.data_a[31]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[30]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[29]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[28]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[27]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[26]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[25]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[24]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[23]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[22]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[21]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[20]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[19]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[18]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[17]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[16]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[15]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[14]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[13]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[12]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[11]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[10]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[9]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[8]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[7]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[6]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[5]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[4]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[3]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[2]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[1]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.data_a[0]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.waddr_a[5]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.waddr_a[4]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.waddr_a[3]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.waddr_a[2]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.waddr_a[1]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.waddr_a[0]" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Warning (10030): Net "RAM.we_a" at imem_de2_q9.v(7) has no driver or initial value, using a default initial value '0'
+Info: Elaborating entity "dmem_dbg" for hierarchy "cpu_board:board|dmem_dbg:dmem"
+Info: Elaborating entity "hex7seg" for hierarchy "hex7seg:h0"
+Warning: Clock multiplexers are found and protected
+    Warning: Found clock multiplexer cpu_board:board|cpu_clk
+Warning: Inferred dual-clock RAM node "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[0][31]~1024" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design.
+Warning: Inferred dual-clock RAM node "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[0][31]~1025" from synchronous design logic.  The read-during-write behavior of a dual-clock RAM is undefined and may not match the behavior of the original design.
+Warning: Inferred RAM node "cpu_board:board|dmem_dbg:dmem|RAM~0" from synchronous design logic.  Pass-through logic has been added to match the read-during-write behavior of the original design.
+Info: Found 1 instances of uninferred RAM logic
+    Info: RAM logic "cpu_board:board|dmem_dbg:dmem|RAM" is uninferred due to asynchronous read logic
+Info: Inferred 3 megafunctions from design logic
+    Info: Inferred altsyncram megafunction from the following design logic: "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[0][31]~1024" 
+        Info: Parameter OPERATION_MODE set to DUAL_PORT
+        Info: Parameter WIDTH_A set to 32
+        Info: Parameter WIDTHAD_A set to 5
+        Info: Parameter NUMWORDS_A set to 32
+        Info: Parameter WIDTH_B set to 32
+        Info: Parameter WIDTHAD_B set to 5
+        Info: Parameter NUMWORDS_B set to 32
+        Info: Parameter ADDRESS_ACLR_A set to NONE
+        Info: Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info: Parameter ADDRESS_ACLR_B set to NONE
+        Info: Parameter OUTDATA_ACLR_B set to NONE
+        Info: Parameter ADDRESS_REG_B set to CLOCK1
+        Info: Parameter INDATA_ACLR_A set to NONE
+        Info: Parameter WRCONTROL_ACLR_A set to NONE
+        Info: Parameter RAM_BLOCK_TYPE set to AUTO
+    Info: Inferred altsyncram megafunction from the following design logic: "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[0][31]~1025" 
+        Info: Parameter OPERATION_MODE set to DUAL_PORT
+        Info: Parameter WIDTH_A set to 32
+        Info: Parameter WIDTHAD_A set to 5
+        Info: Parameter NUMWORDS_A set to 32
+        Info: Parameter WIDTH_B set to 32
+        Info: Parameter WIDTHAD_B set to 5
+        Info: Parameter NUMWORDS_B set to 32
+        Info: Parameter ADDRESS_ACLR_A set to NONE
+        Info: Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info: Parameter ADDRESS_ACLR_B set to NONE
+        Info: Parameter OUTDATA_ACLR_B set to NONE
+        Info: Parameter ADDRESS_REG_B set to CLOCK1
+        Info: Parameter INDATA_ACLR_A set to NONE
+        Info: Parameter WRCONTROL_ACLR_A set to NONE
+        Info: Parameter RAM_BLOCK_TYPE set to AUTO
+    Info: Inferred altsyncram megafunction from the following design logic: "cpu_board:board|dmem_dbg:dmem|RAM~0" 
+        Info: Parameter OPERATION_MODE set to DUAL_PORT
+        Info: Parameter WIDTH_A set to 32
+        Info: Parameter WIDTHAD_A set to 6
+        Info: Parameter NUMWORDS_A set to 64
+        Info: Parameter WIDTH_B set to 32
+        Info: Parameter WIDTHAD_B set to 6
+        Info: Parameter NUMWORDS_B set to 64
+        Info: Parameter ADDRESS_ACLR_A set to NONE
+        Info: Parameter OUTDATA_REG_B set to UNREGISTERED
+        Info: Parameter ADDRESS_ACLR_B set to NONE
+        Info: Parameter OUTDATA_ACLR_B set to NONE
+        Info: Parameter ADDRESS_REG_B set to CLOCK0
+        Info: Parameter INDATA_ACLR_A set to NONE
+        Info: Parameter WRCONTROL_ACLR_A set to NONE
+        Info: Parameter RAM_BLOCK_TYPE set to AUTO
+        Info: Parameter INIT_FILE set to db/de2_lab13.ram0_dmem_dbg_ac96cc33.hdl.mif
+Info: Elaborated megafunction instantiation "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0"
+Info: Instantiated megafunction "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0" with the following parameter:
+    Info: Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info: Parameter "WIDTH_A" = "32"
+    Info: Parameter "WIDTHAD_A" = "5"
+    Info: Parameter "NUMWORDS_A" = "32"
+    Info: Parameter "WIDTH_B" = "32"
+    Info: Parameter "WIDTHAD_B" = "5"
+    Info: Parameter "NUMWORDS_B" = "32"
+    Info: Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info: Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info: Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info: Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info: Parameter "ADDRESS_REG_B" = "CLOCK1"
+    Info: Parameter "INDATA_ACLR_A" = "NONE"
+    Info: Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info: Parameter "RAM_BLOCK_TYPE" = "AUTO"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_ebg1.tdf
+    Info: Found entity 1: altsyncram_ebg1
+Info: Elaborated megafunction instantiation "cpu_board:board|dmem_dbg:dmem|altsyncram:RAM_rtl_2"
+Info: Instantiated megafunction "cpu_board:board|dmem_dbg:dmem|altsyncram:RAM_rtl_2" with the following parameter:
+    Info: Parameter "OPERATION_MODE" = "DUAL_PORT"
+    Info: Parameter "WIDTH_A" = "32"
+    Info: Parameter "WIDTHAD_A" = "6"
+    Info: Parameter "NUMWORDS_A" = "64"
+    Info: Parameter "WIDTH_B" = "32"
+    Info: Parameter "WIDTHAD_B" = "6"
+    Info: Parameter "NUMWORDS_B" = "64"
+    Info: Parameter "ADDRESS_ACLR_A" = "NONE"
+    Info: Parameter "OUTDATA_REG_B" = "UNREGISTERED"
+    Info: Parameter "ADDRESS_ACLR_B" = "NONE"
+    Info: Parameter "OUTDATA_ACLR_B" = "NONE"
+    Info: Parameter "ADDRESS_REG_B" = "CLOCK0"
+    Info: Parameter "INDATA_ACLR_A" = "NONE"
+    Info: Parameter "WRCONTROL_ACLR_A" = "NONE"
+    Info: Parameter "RAM_BLOCK_TYPE" = "AUTO"
+    Info: Parameter "INIT_FILE" = "db/de2_lab13.ram0_dmem_dbg_ac96cc33.hdl.mif"
+Info: Found 1 design units, including 1 entities, in source file db/altsyncram_51j1.tdf
+    Info: Found entity 1: altsyncram_51j1
+Warning: Output pins are stuck at VCC or GND
+    Warning (13410): Pin "LEDR[4]" is stuck at GND
+    Warning (13410): Pin "LEDR[5]" is stuck at GND
+    Warning (13410): Pin "LEDR[6]" is stuck at GND
+Info: 1024 registers lost all their fanouts during netlist optimizations. The first 100 are displayed below.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1058" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1059" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1060" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1061" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1062" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1063" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1064" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1065" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1066" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1067" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1068" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1069" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1070" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1071" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1072" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1073" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1074" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1075" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1076" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1077" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1078" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1079" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1080" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1081" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1082" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1083" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1084" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1085" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1086" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1087" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1088" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1089" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1090" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1091" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1092" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1093" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1094" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1095" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1096" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1097" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1098" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1099" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1100" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1101" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1102" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1103" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1104" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1105" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1106" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1107" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1108" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1109" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1110" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1111" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1112" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1113" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1114" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1115" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1116" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1117" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1118" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1119" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1120" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1121" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1122" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1123" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1124" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1125" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1126" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1127" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1128" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1129" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1130" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1131" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1132" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1133" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1134" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1135" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1136" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1137" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1138" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1139" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1140" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1141" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1142" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1143" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1144" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1145" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1146" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1147" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1148" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1149" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1150" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1151" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1152" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1153" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1154" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1155" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1156" lost all its fanouts during netlist optimizations.
+    Info: Register "cpu_board:board|dmem_dbg:dmem|RAM~1157" lost all its fanouts during netlist optimizations.
+    Info: List truncated at 100 items
+Info: Generated suppressed messages file C:/STUDY/DSD/ITITDK23023_DSD_Lab7/04_FPGA_DE2/Lab13/output_files/de2_lab13.map.smsg
+Info: Implemented 4967 device resources after synthesis - the final resource count might be different
+    Info: Implemented 13 input pins
+    Info: Implemented 52 output pins
+    Info: Implemented 4806 logic cells
+    Info: Implemented 96 RAM segments
+Info: Quartus II Analysis & Synthesis was successful. 0 errors, 48 warnings
+    Info: Peak virtual memory: 240 megabytes
+    Info: Processing ended: Fri Dec 04 15:01:00 2026
+    Info: Elapsed time: 00:00:11
+    Info: Total CPU time (on all processors): 00:00:11
+Info: *******************************************************************
+Info: Running Quartus II Fitter
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Fri Dec 04 15:01:01 2026
+Info: Command: quartus_fit --read_settings_files=off --write_settings_files=off de2_lab13 -c de2_lab13
+Info: Parallel compilation is enabled and will use 4 of the 4 processors detected
+Info: Selected device EP2C35F672C6 for design "de2_lab13"
+Info: Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Info: Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info: Device EP2C50F672C6 is compatible
+    Info: Device EP2C70F672C6 is compatible
+Info: Fitter converted 3 user pins into dedicated programming pins
+    Info: Pin ~ASDO~ is reserved at location E3
+    Info: Pin ~nCSO~ is reserved at location D3
+    Info: Pin ~LVDS150p/nCEO~ is reserved at location AE24
+Info: Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Info: Fitter is using the Classic Timing Analyzer
+Info: Timing requirements not specified -- quality metrics such as performance and power consumption may be sacrificed to reduce compilation time.
+Info: Automatically promoted node CLOCK_50 (placed in PIN N2 (CLK0, LVDSCLK0p, Input))
+    Info: Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G2
+    Info: Following destination nodes may be non-global or may not use global or regional clocks
+        Info: Destination node cpu_board:board|debounce:dbs|q
+        Info: Destination node cpu_board:board|div[23]
+Info: Automatically promoted node cpu_board:board|cpu_clk 
+    Info: Automatically promoted destinations to use location or clock signal Global Clock
+    Info: Following destination nodes may be non-global or may not use global or regional clocks
+        Info: Destination node LEDR[7]
+Info: Automatically promoted node cpu_board:board|debounce:dbr|q 
+    Info: Automatically promoted destinations to use location or clock signal Global Clock
+    Info: Following destination nodes may be non-global or may not use global or regional clocks
+        Info: Destination node cpu_board:board|debounce:dbr|q~3
+        Info: Destination node cpu_board:board|debounce:dbr|q~10
+        Info: Destination node cpu_board:board|debounce:dbr|always0~0
+Info: Starting register packing
+Info: Finished register packing
+    Extra Info: No registers were packed into other blocks
+Info: Fitter preparation operations ending: elapsed time is 00:00:02
+Info: Fitter placement preparation operations beginning
+Info: Fitter placement preparation operations ending: elapsed time is 00:00:00
+Info: Fitter placement operations beginning
+Info: Fitter placement was successful
+Info: Fitter placement operations ending: elapsed time is 00:00:02
+Info: Slack time is -9.589 ns between source memory "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a16~portb_address_reg4" and destination memory "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a7~portb_address_reg0"
+    Info: + Largest memory to memory requirement is 0.585 ns
+    Info:   Shortest clock path from clock "SW[9]" to destination register is 5.695 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.760 ns) = 0.760 ns; Loc. = Unassigned; Fanout = 1; CLK Node = 'SW[9]'
+        Info: 2: + IC(1.707 ns) + CELL(0.275 ns) = 2.742 ns; Loc. = Unassigned; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+        Info: 3: + IC(1.233 ns) + CELL(0.000 ns) = 3.975 ns; Loc. = Unassigned; Fanout = 3806; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+        Info: 4: + IC(1.031 ns) + CELL(0.689 ns) = 5.695 ns; Loc. = Unassigned; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a7~portb_address_reg0'
+        Info: Total cell delay = 1.724 ns ( 30.27 % )
+        Info: Total interconnect delay = 3.971 ns ( 69.73 % )
+    Info:   Longest clock path from clock "CLOCK_50" to destination register is 6.224 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.760 ns) = 0.760 ns; Loc. = Unassigned; Fanout = 3; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.911 ns) + CELL(0.787 ns) = 2.458 ns; Loc. = Unassigned; Fanout = 4; REG Node = 'cpu_board:board|debounce:dbs|q'
+        Info: 3: + IC(0.375 ns) + CELL(0.438 ns) = 3.271 ns; Loc. = Unassigned; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+        Info: 4: + IC(1.233 ns) + CELL(0.000 ns) = 4.504 ns; Loc. = Unassigned; Fanout = 3806; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+        Info: 5: + IC(1.031 ns) + CELL(0.689 ns) = 6.224 ns; Loc. = Unassigned; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a7~portb_address_reg0'
+        Info: Total cell delay = 2.674 ns ( 42.96 % )
+        Info: Total interconnect delay = 3.550 ns ( 57.04 % )
+    Info:   Shortest clock path from clock "SW[9]" to source register is 5.695 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.760 ns) = 0.760 ns; Loc. = Unassigned; Fanout = 1; CLK Node = 'SW[9]'
+        Info: 2: + IC(1.707 ns) + CELL(0.275 ns) = 2.742 ns; Loc. = Unassigned; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+        Info: 3: + IC(1.233 ns) + CELL(0.000 ns) = 3.975 ns; Loc. = Unassigned; Fanout = 3806; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+        Info: 4: + IC(1.031 ns) + CELL(0.689 ns) = 5.695 ns; Loc. = Unassigned; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a16~portb_address_reg4'
+        Info: Total cell delay = 1.724 ns ( 30.27 % )
+        Info: Total interconnect delay = 3.971 ns ( 69.73 % )
+    Info:   Longest clock path from clock "CLOCK_50" to source register is 6.224 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.760 ns) = 0.760 ns; Loc. = Unassigned; Fanout = 3; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.911 ns) + CELL(0.787 ns) = 2.458 ns; Loc. = Unassigned; Fanout = 4; REG Node = 'cpu_board:board|debounce:dbs|q'
+        Info: 3: + IC(0.375 ns) + CELL(0.438 ns) = 3.271 ns; Loc. = Unassigned; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+        Info: 4: + IC(1.233 ns) + CELL(0.000 ns) = 4.504 ns; Loc. = Unassigned; Fanout = 3806; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+        Info: 5: + IC(1.031 ns) + CELL(0.689 ns) = 6.224 ns; Loc. = Unassigned; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a16~portb_address_reg4'
+        Info: Total cell delay = 2.674 ns ( 42.96 % )
+        Info: Total interconnect delay = 3.550 ns ( 57.04 % )
+    Info:   Micro clock to output delay of source is 0.209 ns
+    Info:   Micro setup delay of destination is 0.035 ns
+    Info: - Longest memory to memory delay is 10.174 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = Unassigned; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a16~portb_address_reg4'
+        Info: 2: + IC(0.000 ns) + CELL(2.991 ns) = 2.991 ns; Loc. = Unassigned; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a16'
+        Info: 3: + IC(1.128 ns) + CELL(0.437 ns) = 4.556 ns; Loc. = Unassigned; Fanout = 2; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|floprc:regE|q~134'
+        Info: 4: + IC(0.290 ns) + CELL(0.275 ns) = 5.121 ns; Loc. = Unassigned; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|mux2:fadmux|y[15]~43'
+        Info: 5: + IC(0.415 ns) + CELL(0.150 ns) = 5.686 ns; Loc. = Unassigned; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|eqcmp:comp|Equal0~0'
+        Info: 6: + IC(0.898 ns) + CELL(0.150 ns) = 6.734 ns; Loc. = Unassigned; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~7'
+        Info: 7: + IC(0.145 ns) + CELL(0.393 ns) = 7.272 ns; Loc. = Unassigned; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~10'
+        Info: 8: + IC(0.145 ns) + CELL(0.393 ns) = 7.810 ns; Loc. = Unassigned; Fanout = 63; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD'
+        Info: 9: + IC(0.290 ns) + CELL(0.275 ns) = 8.375 ns; Loc. = Unassigned; Fanout = 19; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~64'
+        Info: 10: + IC(0.145 ns) + CELL(0.420 ns) = 8.940 ns; Loc. = Unassigned; Fanout = 33; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~68'
+        Info: 11: + IC(1.092 ns) + CELL(0.142 ns) = 10.174 ns; Loc. = Unassigned; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a7~portb_address_reg0'
+        Info: Total cell delay = 5.626 ns ( 55.30 % )
+        Info: Total interconnect delay = 4.548 ns ( 44.70 % )
+Info: Estimated most critical path is memory to memory delay of 10.174 ns
+    Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = M4K_X26_Y20; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a16~portb_address_reg4'
+    Info: 2: + IC(0.000 ns) + CELL(2.991 ns) = 2.991 ns; Loc. = M4K_X26_Y20; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a16'
+    Info: 3: + IC(1.128 ns) + CELL(0.437 ns) = 4.556 ns; Loc. = LAB_X33_Y19; Fanout = 2; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|floprc:regE|q~134'
+    Info: 4: + IC(0.290 ns) + CELL(0.275 ns) = 5.121 ns; Loc. = LAB_X33_Y19; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|mux2:fadmux|y[15]~43'
+    Info: 5: + IC(0.415 ns) + CELL(0.150 ns) = 5.686 ns; Loc. = LAB_X33_Y19; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|eqcmp:comp|Equal0~0'
+    Info: 6: + IC(0.898 ns) + CELL(0.150 ns) = 6.734 ns; Loc. = LAB_X30_Y19; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~7'
+    Info: 7: + IC(0.145 ns) + CELL(0.393 ns) = 7.272 ns; Loc. = LAB_X30_Y19; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~10'
+    Info: 8: + IC(0.145 ns) + CELL(0.393 ns) = 7.810 ns; Loc. = LAB_X30_Y19; Fanout = 63; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD'
+    Info: 9: + IC(0.290 ns) + CELL(0.275 ns) = 8.375 ns; Loc. = LAB_X30_Y19; Fanout = 19; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~64'
+    Info: 10: + IC(0.145 ns) + CELL(0.420 ns) = 8.940 ns; Loc. = LAB_X30_Y19; Fanout = 33; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~68'
+    Info: 11: + IC(1.092 ns) + CELL(0.142 ns) = 10.174 ns; Loc. = M4K_X26_Y20; Fanout = 1; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a7~portb_address_reg0'
+    Info: Total cell delay = 5.626 ns ( 55.30 % )
+    Info: Total interconnect delay = 4.548 ns ( 44.70 % )
+Info: Fitter routing operations beginning
+Info: Average interconnect usage is 4% of the available device resources
+    Info: Peak interconnect usage is 31% of the available device resources in the region that extends from location X33_Y12 to location X43_Y23
+Info: Fitter routing operations ending: elapsed time is 00:00:02
+Info: The Fitter performed an Auto Fit compilation.  Optimizations were skipped to reduce compilation time.
+    Info: Optimizations that may affect the design's routability were skipped
+    Info: Optimizations that may affect the design's timing were skipped
+Info: Started post-fitting delay annotation
+Warning: Found 52 output pins without output pin load capacitance assignment
+    Info: Pin "LEDR[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[7]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[8]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "LEDR[9]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX0[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX1[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX2[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX3[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX4[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[0]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[1]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[2]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[3]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[4]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[5]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+    Info: Pin "HEX5[6]" has no specified output pin load capacitance -- assuming default load capacitance of 0 pF for timing analysis
+Info: Delay annotation completed successfully
+Info: Design uses memory blocks. Violating setup or hold times of memory block address registers for either read or write operations could cause memory contents to be corrupted. Make sure that all memory block address registers meet the setup and hold time requirements.
+Warning: Following 3 pins have nothing, GND, or VCC driving datain port -- changes to this connectivity may change fitting results
+    Info: Pin LEDR[4] has GND driving its datain port
+    Info: Pin LEDR[5] has GND driving its datain port
+    Info: Pin LEDR[6] has GND driving its datain port
+Info: Generated suppressed messages file C:/STUDY/DSD/ITITDK23023_DSD_Lab7/04_FPGA_DE2/Lab13/output_files/de2_lab13.fit.smsg
+Info: Quartus II Fitter was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 320 megabytes
+    Info: Processing ended: Fri Dec 04 15:01:13 2026
+    Info: Elapsed time: 00:00:12
+    Info: Total CPU time (on all processors): 00:00:14
+Info: *******************************************************************
+Info: Running Quartus II Assembler
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Fri Dec 04 15:01:14 2026
+Info: Command: quartus_asm --read_settings_files=off --write_settings_files=off de2_lab13 -c de2_lab13
+Info: Writing out detailed assembly data for power analysis
+Info: Assembler is generating device programming files
+Info: Quartus II Assembler was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 277 megabytes
+    Info: Processing ended: Fri Dec 04 15:01:18 2026
+    Info: Elapsed time: 00:00:04
+    Info: Total CPU time (on all processors): 00:00:04
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Fri Dec 04 15:01:19 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off de2_lab13 -c de2_lab13 --timing_analysis_only
+Info: Parallel compilation is enabled and will use 4 of the 4 processors detected
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "CLOCK_50" is an undefined clock
+    Info: Assuming node "SW[9]" is an undefined clock
+Warning: Found 3 node(s) in clock paths which may be acting as ripple and/or gated clocks -- node(s) analyzed as buffer(s) resulting in clock skew
+    Info: Detected ripple clock "cpu_board:board|debounce:dbs|q" as buffer
+    Info: Detected ripple clock "cpu_board:board|div[23]" as buffer
+    Info: Detected gated clock "cpu_board:board|cpu_clk" as buffer
+Info: Clock "CLOCK_50" has Internal fmax of 77.95 MHz between source register "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|Mux0~1" and destination memory "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a0~portb_address_reg0" (period= 12.828 ns)
+    Info: + Longest register to memory delay is 6.117 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X28_Y19_N25; Fanout = 2; REG Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|Mux0~1'
+        Info: 2: + IC(0.493 ns) + CELL(0.150 ns) = 0.643 ns; Loc. = LCCOMB_X28_Y19_N16; Fanout = 2; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|floprc:regE|q~114'
+        Info: 3: + IC(0.265 ns) + CELL(0.275 ns) = 1.183 ns; Loc. = LCCOMB_X28_Y19_N10; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|mux2:fadmux|y[31]~33'
+        Info: 4: + IC(0.272 ns) + CELL(0.438 ns) = 1.893 ns; Loc. = LCCOMB_X28_Y19_N28; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~1'
+        Info: 5: + IC(0.672 ns) + CELL(0.410 ns) = 2.975 ns; Loc. = LCCOMB_X30_Y19_N20; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~5'
+        Info: 6: + IC(0.249 ns) + CELL(0.275 ns) = 3.499 ns; Loc. = LCCOMB_X30_Y19_N8; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~10'
+        Info: 7: + IC(0.257 ns) + CELL(0.275 ns) = 4.031 ns; Loc. = LCCOMB_X30_Y19_N22; Fanout = 63; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD'
+        Info: 8: + IC(0.260 ns) + CELL(0.150 ns) = 4.441 ns; Loc. = LCCOMB_X30_Y19_N0; Fanout = 19; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~64'
+        Info: 9: + IC(0.291 ns) + CELL(0.150 ns) = 4.882 ns; Loc. = LCCOMB_X30_Y19_N18; Fanout = 2; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~68'
+        Info: 10: + IC(1.093 ns) + CELL(0.142 ns) = 6.117 ns; Loc. = M4K_X26_Y20; Fanout = 32; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a0~portb_address_reg0'
+        Info: Total cell delay = 2.265 ns ( 37.03 % )
+        Info: Total interconnect delay = 3.852 ns ( 62.97 % )
+    Info: - Smallest clock skew is -0.012 ns
+        Info: + Shortest clock path from clock "CLOCK_50" to destination memory is 5.872 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'CLOCK_50'
+            Info: 2: + IC(0.782 ns) + CELL(0.787 ns) = 2.568 ns; Loc. = LCFF_X6_Y18_N9; Fanout = 4; REG Node = 'cpu_board:board|debounce:dbs|q'
+            Info: 3: + IC(0.493 ns) + CELL(0.150 ns) = 3.211 ns; Loc. = LCCOMB_X7_Y18_N28; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+            Info: 4: + IC(0.999 ns) + CELL(0.000 ns) = 4.210 ns; Loc. = CLKCTRL_G3; Fanout = 2721; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+            Info: 5: + IC(0.973 ns) + CELL(0.689 ns) = 5.872 ns; Loc. = M4K_X26_Y20; Fanout = 32; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a0~portb_address_reg0'
+            Info: Total cell delay = 2.625 ns ( 44.70 % )
+            Info: Total interconnect delay = 3.247 ns ( 55.30 % )
+        Info: - Longest clock path from clock "CLOCK_50" to source register is 5.884 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'CLOCK_50'
+            Info: 2: + IC(0.782 ns) + CELL(0.787 ns) = 2.568 ns; Loc. = LCFF_X7_Y18_N23; Fanout = 2; REG Node = 'cpu_board:board|div[23]'
+            Info: 3: + IC(0.319 ns) + CELL(0.419 ns) = 3.306 ns; Loc. = LCCOMB_X7_Y18_N28; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+            Info: 4: + IC(0.999 ns) + CELL(0.000 ns) = 4.305 ns; Loc. = CLKCTRL_G3; Fanout = 2721; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+            Info: 5: + IC(1.042 ns) + CELL(0.537 ns) = 5.884 ns; Loc. = LCFF_X28_Y19_N25; Fanout = 2; REG Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|Mux0~1'
+            Info: Total cell delay = 2.742 ns ( 46.60 % )
+            Info: Total interconnect delay = 3.142 ns ( 53.40 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Micro setup delay of destination is 0.035 ns
+    Info: Delay path is controlled by inverted clocks -- if clock duty cycle is 50%, fmax is divided by two
+Info: Clock "SW[9]" has Internal fmax of 79.13 MHz between source register "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|Mux0~1" and destination memory "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a0~portb_address_reg0" (period= 12.638 ns)
+    Info: + Longest register to memory delay is 6.117 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X28_Y19_N25; Fanout = 2; REG Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|Mux0~1'
+        Info: 2: + IC(0.493 ns) + CELL(0.150 ns) = 0.643 ns; Loc. = LCCOMB_X28_Y19_N16; Fanout = 2; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|floprc:regE|q~114'
+        Info: 3: + IC(0.265 ns) + CELL(0.275 ns) = 1.183 ns; Loc. = LCCOMB_X28_Y19_N10; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|mux2:fadmux|y[31]~33'
+        Info: 4: + IC(0.272 ns) + CELL(0.438 ns) = 1.893 ns; Loc. = LCCOMB_X28_Y19_N28; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~1'
+        Info: 5: + IC(0.672 ns) + CELL(0.410 ns) = 2.975 ns; Loc. = LCCOMB_X30_Y19_N20; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~5'
+        Info: 6: + IC(0.249 ns) + CELL(0.275 ns) = 3.499 ns; Loc. = LCCOMB_X30_Y19_N8; Fanout = 1; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD~10'
+        Info: 7: + IC(0.257 ns) + CELL(0.275 ns) = 4.031 ns; Loc. = LCCOMB_X30_Y19_N22; Fanout = 63; COMB Node = 'cpu_board:board|mips_dbg:cpu|controller:c|PCSrcD'
+        Info: 8: + IC(0.260 ns) + CELL(0.150 ns) = 4.441 ns; Loc. = LCCOMB_X30_Y19_N0; Fanout = 19; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~64'
+        Info: 9: + IC(0.291 ns) + CELL(0.150 ns) = 4.882 ns; Loc. = LCCOMB_X30_Y19_N18; Fanout = 2; COMB Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|flopenrc:regD|q~68'
+        Info: 10: + IC(1.093 ns) + CELL(0.142 ns) = 6.117 ns; Loc. = M4K_X26_Y20; Fanout = 32; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a0~portb_address_reg0'
+        Info: Total cell delay = 2.265 ns ( 37.03 % )
+        Info: Total interconnect delay = 3.852 ns ( 62.97 % )
+    Info: - Smallest clock skew is 0.083 ns
+        Info: + Shortest clock path from clock "SW[9]" to destination memory is 5.891 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_A13; Fanout = 1; CLK Node = 'SW[9]'
+            Info: 2: + IC(1.956 ns) + CELL(0.275 ns) = 3.230 ns; Loc. = LCCOMB_X7_Y18_N28; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+            Info: 3: + IC(0.999 ns) + CELL(0.000 ns) = 4.229 ns; Loc. = CLKCTRL_G3; Fanout = 2721; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+            Info: 4: + IC(0.973 ns) + CELL(0.689 ns) = 5.891 ns; Loc. = M4K_X26_Y20; Fanout = 32; MEM Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|altsyncram:regs_rtl_0|altsyncram_ebg1:auto_generated|ram_block1a0~portb_address_reg0'
+            Info: Total cell delay = 1.963 ns ( 33.32 % )
+            Info: Total interconnect delay = 3.928 ns ( 66.68 % )
+        Info: - Longest clock path from clock "SW[9]" to source register is 5.808 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_A13; Fanout = 1; CLK Node = 'SW[9]'
+            Info: 2: + IC(1.956 ns) + CELL(0.275 ns) = 3.230 ns; Loc. = LCCOMB_X7_Y18_N28; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+            Info: 3: + IC(0.999 ns) + CELL(0.000 ns) = 4.229 ns; Loc. = CLKCTRL_G3; Fanout = 2721; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+            Info: 4: + IC(1.042 ns) + CELL(0.537 ns) = 5.808 ns; Loc. = LCFF_X28_Y19_N25; Fanout = 2; REG Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|Mux0~1'
+            Info: Total cell delay = 1.811 ns ( 31.18 % )
+            Info: Total interconnect delay = 3.997 ns ( 68.82 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Micro setup delay of destination is 0.035 ns
+    Info: Delay path is controlled by inverted clocks -- if clock duty cycle is 50%, fmax is divided by two
+Info: tsu for register "cpu_board:board|debounce:dbs|sync[0]" (data pin = "KEY[1]", clock pin = "CLOCK_50") is 4.805 ns
+    Info: + Longest pin to register delay is 7.527 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.842 ns) = 0.842 ns; Loc. = PIN_N23; Fanout = 1; PIN Node = 'KEY[1]'
+        Info: 2: + IC(6.326 ns) + CELL(0.275 ns) = 7.443 ns; Loc. = LCCOMB_X5_Y18_N12; Fanout = 1; COMB Node = 'cpu_board:board|debounce:dbs|sync[0]~0'
+        Info: 3: + IC(0.000 ns) + CELL(0.084 ns) = 7.527 ns; Loc. = LCFF_X5_Y18_N13; Fanout = 1; REG Node = 'cpu_board:board|debounce:dbs|sync[0]'
+        Info: Total cell delay = 1.201 ns ( 15.96 % )
+        Info: Total interconnect delay = 6.326 ns ( 84.04 % )
+    Info: + Micro setup delay of destination is -0.036 ns
+    Info: - Shortest clock path from clock "CLOCK_50" to destination register is 2.686 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.118 ns) + CELL(0.000 ns) = 1.117 ns; Loc. = CLKCTRL_G2; Fanout = 66; COMB Node = 'CLOCK_50~clkctrl'
+        Info: 3: + IC(1.032 ns) + CELL(0.537 ns) = 2.686 ns; Loc. = LCFF_X5_Y18_N13; Fanout = 1; REG Node = 'cpu_board:board|debounce:dbs|sync[0]'
+        Info: Total cell delay = 1.536 ns ( 57.19 % )
+        Info: Total interconnect delay = 1.150 ns ( 42.81 % )
+Info: tco from clock "CLOCK_50" to destination pin "HEX1[5]" through register "cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[0][5]" is 23.396 ns
+    Info: + Longest clock path from clock "CLOCK_50" to source register is 5.859 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.782 ns) + CELL(0.787 ns) = 2.568 ns; Loc. = LCFF_X7_Y18_N23; Fanout = 2; REG Node = 'cpu_board:board|div[23]'
+        Info: 3: + IC(0.319 ns) + CELL(0.419 ns) = 3.306 ns; Loc. = LCCOMB_X7_Y18_N28; Fanout = 2; COMB Node = 'cpu_board:board|cpu_clk'
+        Info: 4: + IC(0.999 ns) + CELL(0.000 ns) = 4.305 ns; Loc. = CLKCTRL_G3; Fanout = 2721; COMB Node = 'cpu_board:board|cpu_clk~clkctrl'
+        Info: 5: + IC(1.017 ns) + CELL(0.537 ns) = 5.859 ns; Loc. = LCFF_X37_Y16_N31; Fanout = 1; REG Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[0][5]'
+        Info: Total cell delay = 2.742 ns ( 46.80 % )
+        Info: Total interconnect delay = 3.117 ns ( 53.20 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Longest register to pin delay is 17.287 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X37_Y16_N31; Fanout = 1; REG Node = 'cpu_board:board|mips_dbg:cpu|datapath_dbg:dp|regfile_dbg:rf|regs[0][5]'
+        Info: 2: + IC(0.747 ns) + CELL(0.438 ns) = 1.185 ns; Loc. = LCCOMB_X37_Y16_N4; Fanout = 1; COMB Node = 'half[5]~295'
+        Info: 3: + IC(0.738 ns) + CELL(0.438 ns) = 2.361 ns; Loc. = LCCOMB_X37_Y15_N20; Fanout = 1; COMB Node = 'half[5]~296'
+        Info: 4: + IC(0.961 ns) + CELL(0.438 ns) = 3.760 ns; Loc. = LCCOMB_X40_Y17_N12; Fanout = 1; COMB Node = 'half[5]~297'
+        Info: 5: + IC(0.240 ns) + CELL(0.150 ns) = 4.150 ns; Loc. = LCCOMB_X40_Y17_N6; Fanout = 1; COMB Node = 'half[5]~300'
+        Info: 6: + IC(1.184 ns) + CELL(0.275 ns) = 5.609 ns; Loc. = LCCOMB_X30_Y17_N10; Fanout = 1; COMB Node = 'half[5]~301'
+        Info: 7: + IC(0.263 ns) + CELL(0.438 ns) = 6.310 ns; Loc. = LCCOMB_X30_Y17_N14; Fanout = 1; COMB Node = 'half[5]~302'
+        Info: 8: + IC(1.536 ns) + CELL(0.420 ns) = 8.266 ns; Loc. = LCCOMB_X35_Y17_N12; Fanout = 1; COMB Node = 'half[5]~303'
+        Info: 9: + IC(0.260 ns) + CELL(0.437 ns) = 8.963 ns; Loc. = LCCOMB_X35_Y17_N6; Fanout = 1; COMB Node = 'half[5]~304'
+        Info: 10: + IC(0.775 ns) + CELL(0.438 ns) = 10.176 ns; Loc. = LCCOMB_X36_Y14_N28; Fanout = 1; COMB Node = 'half[5]~305'
+        Info: 11: + IC(0.271 ns) + CELL(0.420 ns) = 10.867 ns; Loc. = LCCOMB_X36_Y14_N30; Fanout = 7; COMB Node = 'half[5]~306'
+        Info: 12: + IC(0.285 ns) + CELL(0.150 ns) = 11.302 ns; Loc. = LCCOMB_X36_Y14_N12; Fanout = 1; COMB Node = 'hex7seg:h1|WideOr1~0'
+        Info: 13: + IC(3.353 ns) + CELL(2.632 ns) = 17.287 ns; Loc. = PIN_AA23; Fanout = 0; PIN Node = 'HEX1[5]'
+        Info: Total cell delay = 6.674 ns ( 38.61 % )
+        Info: Total interconnect delay = 10.613 ns ( 61.39 % )
+Info: Longest tpd from source pin "SW[3]" to destination pin "HEX1[5]" is 21.227 ns
+    Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_AE14; Fanout = 375; PIN Node = 'SW[3]'
+    Info: 2: + IC(3.681 ns) + CELL(0.150 ns) = 4.830 ns; Loc. = LCCOMB_X43_Y16_N16; Fanout = 1; COMB Node = 'half[5]~285'
+    Info: 3: + IC(1.271 ns) + CELL(0.420 ns) = 6.521 ns; Loc. = LCCOMB_X45_Y21_N6; Fanout = 1; COMB Node = 'half[5]~286'
+    Info: 4: + IC(1.013 ns) + CELL(0.275 ns) = 7.809 ns; Loc. = LCCOMB_X41_Y17_N8; Fanout = 1; COMB Node = 'half[5]~287'
+    Info: 5: + IC(1.617 ns) + CELL(0.150 ns) = 9.576 ns; Loc. = LCCOMB_X30_Y17_N0; Fanout = 1; COMB Node = 'half[5]~290'
+    Info: 6: + IC(0.254 ns) + CELL(0.420 ns) = 10.250 ns; Loc. = LCCOMB_X30_Y17_N14; Fanout = 1; COMB Node = 'half[5]~302'
+    Info: 7: + IC(1.536 ns) + CELL(0.420 ns) = 12.206 ns; Loc. = LCCOMB_X35_Y17_N12; Fanout = 1; COMB Node = 'half[5]~303'
+    Info: 8: + IC(0.260 ns) + CELL(0.437 ns) = 12.903 ns; Loc. = LCCOMB_X35_Y17_N6; Fanout = 1; COMB Node = 'half[5]~304'
+    Info: 9: + IC(0.775 ns) + CELL(0.438 ns) = 14.116 ns; Loc. = LCCOMB_X36_Y14_N28; Fanout = 1; COMB Node = 'half[5]~305'
+    Info: 10: + IC(0.271 ns) + CELL(0.420 ns) = 14.807 ns; Loc. = LCCOMB_X36_Y14_N30; Fanout = 7; COMB Node = 'half[5]~306'
+    Info: 11: + IC(0.285 ns) + CELL(0.150 ns) = 15.242 ns; Loc. = LCCOMB_X36_Y14_N12; Fanout = 1; COMB Node = 'hex7seg:h1|WideOr1~0'
+    Info: 12: + IC(3.353 ns) + CELL(2.632 ns) = 21.227 ns; Loc. = PIN_AA23; Fanout = 0; PIN Node = 'HEX1[5]'
+    Info: Total cell delay = 6.911 ns ( 32.56 % )
+    Info: Total interconnect delay = 14.316 ns ( 67.44 % )
+Info: th for register "cpu_board:board|debounce:dbr|sync[0]" (data pin = "KEY[0]", clock pin = "CLOCK_50") is -3.364 ns
+    Info: + Longest clock path from clock "CLOCK_50" to destination register is 2.666 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 3; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.118 ns) + CELL(0.000 ns) = 1.117 ns; Loc. = CLKCTRL_G2; Fanout = 66; COMB Node = 'CLOCK_50~clkctrl'
+        Info: 3: + IC(1.012 ns) + CELL(0.537 ns) = 2.666 ns; Loc. = LCFF_X58_Y29_N13; Fanout = 1; REG Node = 'cpu_board:board|debounce:dbr|sync[0]'
+        Info: Total cell delay = 1.536 ns ( 57.61 % )
+        Info: Total interconnect delay = 1.130 ns ( 42.39 % )
+    Info: + Micro hold delay of destination is 0.266 ns
+    Info: - Shortest pin to register delay is 6.296 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.862 ns) = 0.862 ns; Loc. = PIN_G26; Fanout = 1; PIN Node = 'KEY[0]'
+        Info: 2: + IC(5.075 ns) + CELL(0.275 ns) = 6.212 ns; Loc. = LCCOMB_X58_Y29_N12; Fanout = 1; COMB Node = 'cpu_board:board|debounce:dbr|sync[0]~0'
+        Info: 3: + IC(0.000 ns) + CELL(0.084 ns) = 6.296 ns; Loc. = LCFF_X58_Y29_N13; Fanout = 1; REG Node = 'cpu_board:board|debounce:dbr|sync[0]'
+        Info: Total cell delay = 1.221 ns ( 19.39 % )
+        Info: Total interconnect delay = 5.075 ns ( 80.61 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 2 warnings
+    Info: Peak virtual memory: 219 megabytes
+    Info: Processing ended: Fri Dec 04 15:01:20 2026
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:01
+Info: Quartus II Full Compilation was successful. 0 errors, 52 warnings
+Info: Evaluation of Tcl script c:/altera/90/quartus/common/tcl/internal/qsh_flow.tcl was successful
+Info: Quartus II Shell was successful. 0 errors, 52 warnings
+    Info: Peak virtual memory: 114 megabytes
+    Info: Processing ended: Fri Dec 04 15:01:21 2026
+    Info: Elapsed time: 00:00:33
+    Info: Total CPU time (on all processors): 00:00:01

@@ -1,0 +1,8 @@
+VCD info: dumpfile step2.vcd opened for output.
+PERIOD=10 PSC=0 POL=0000: duties 0 3 7 10 -> 0% 30% 70% 100%
+PERIOD=100 PSC=1 POL=0000: duties 1 50 99 250 -> 1% 50% 99% 100%
+PERIOD=16 PSC=3 POL=1010: duties 2 4 8 12 -> 12% 25% 50% 75%
+duty 2 -> 15 written at count 5: 2 rising edges in the next 2 periods (expected 2: no extra pulse)
+disabled channels 1 and 3 show their inactive level (POL 1 -> 1, POL 0 -> 0)
+*** STEP 2 PASS ***
+../tb/tb_step2_pwm.v:54: $finish called at 46160000 (1ps)

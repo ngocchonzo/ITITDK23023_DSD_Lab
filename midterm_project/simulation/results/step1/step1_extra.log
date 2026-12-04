@@ -1,0 +1,12 @@
+# vsim -do {run -all; quit -f} -l step1_extra.log -c -onfinish exit -wlf tb_step1_timer_extra.wlf work.tb_step1_timer_extra 
+# Loading sv_std.std
+# Loading work.tb_step1_timer_extra
+# Loading work.timer32
+# ** Warning: (vsim-3009) [TSCALE] - Module 'timer32' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_step1_timer_extra/dut
+# run -all 
+# 40 configurations: periodic/one-shot, zero LOAD/CMP, unreachable CMP: checked
+# One-shot rearm, disable, clear and maximum prescaler: checked
+# *** STEP 1 EXTRA PASS *** checks=38191
+# ** Note: $finish    : tb_step1_timer_extra.v(123)
+#    Time: 1465624 ns  Iteration: 0  Instance: /tb_step1_timer_extra

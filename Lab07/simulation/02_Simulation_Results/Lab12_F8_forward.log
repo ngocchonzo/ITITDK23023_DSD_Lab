@@ -1,0 +1,27 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/forward/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/forward/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/forward/wave.vcd opened for output.
+ERROR cycle 8: got       $ 4 <- xxxxxxxx
+        expected cycle 8:  $ 4 <- 0000000c
+ERROR cycle 9: got       $ 5 <- 000000XX
+        expected cycle 9:  $ 5 <- 00000000
+ERROR cycle 10: got       $ 6 <- xxxxxxxx
+        expected cycle 10:  $ 6 <- 0000001d
+ERROR cycle 11: got       $ 6 <- xxxxxxxx
+        expected cycle 11:  $ 6 <- 0000001e
+ERROR cycle 12: got       $ 6 <- xxxxxxxx
+        expected cycle 12:  $ 6 <- 0000001f
+ERROR cycle 13: got       $ 7 <- 0000000X
+        expected cycle 13:  $ 7 <- 00000001
+ERROR cycle 15: got       $ 8 <- xxxxxxxx
+        expected cycle 15:  $ 8 <- 00000001
+ERROR cycle 16: got      M@ 64 <- xxxxxxxx
+        expected cycle 16: M@ 64 <- 0000001f
+ERROR final $4 = xxxxxxxx, expected 0000000c
+ERROR final $5 = 000000XX, expected 00000000
+ERROR final $6 = xxxxxxxx, expected 0000001f
+ERROR final $7 = 0000000X, expected 00000001
+ERROR final $8 = xxxxxxxx, expected 00000001
+FAIL sim/forward : 13 errors
+tb/tb_lab.v:95: $finish called at 275000 (1ps)

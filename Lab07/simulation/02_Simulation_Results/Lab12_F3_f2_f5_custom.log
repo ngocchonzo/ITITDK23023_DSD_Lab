@@ -1,0 +1,22 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/f2_f5_custom/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/f2_f5_custom/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/f2_f5_custom/wave.vcd opened for output.
+ERROR cycle 6: got       $ 1 <- 00000040
+        expected cycle 5:  $ 1 <- 00000040
+ERROR cycle 7: got       $ 2 <- 00000009
+        expected cycle 6:  $ 2 <- 00000009
+ERROR cycle 8: got       $ 3 <- 00000000
+        expected cycle 7:  $ 3 <- 00000000
+ERROR cycle 8: got      M@ 64 <- 00000009
+        expected cycle 7: M@ 64 <- 00000009
+ERROR cycle 12: got       $ 6 <- 00000000
+        expected cycle 10:  $ 6 <- 00000000
+ERROR cycle 13: got       $ 3 <- 00000009
+        expected cycle 11:  $ 3 <- 00000009
+ERROR cycle 14: got       $ 4 <- 00000001
+        expected cycle 12:  $ 4 <- 00000001
+ERROR cycle 17: got      M@ 68 <- 00000000
+        expected cycle 15: M@ 68 <- 00000000
+FAIL sim/f2_f5_custom : 8 errors
+tb/tb_lab.v:95: $finish called at 275000 (1ps)

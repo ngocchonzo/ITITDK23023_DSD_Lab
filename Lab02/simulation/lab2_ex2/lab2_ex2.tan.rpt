@@ -1,0 +1,331 @@
+Classic Timing Analyzer report for lab2_ex2
+Mon Nov 09 09:45:13 2026
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. Parallel Compilation
+  5. tpd
+  6. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++-----------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                     ;
++------------------------------+-------+---------------+-------------+-------+---------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time ; From  ; To      ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+-------------+-------+---------+------------+----------+--------------+
+; Worst-case tpd               ; N/A   ; None          ; 12.181 ns   ; SW[1] ; LEDG[0] ; --         ; --       ; 0            ;
+; Total number of failed paths ;       ;               ;             ;       ;         ;            ;          ; 0            ;
++------------------------------+-------+---------------+-------------+-------+---------+------------+----------+--------------+
+
+
++--------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                                           ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                              ; Setting            ; From ; To ; Entity Name ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                                         ; EP2C35F672C6       ;      ;    ;             ;
+; Timing Models                                                       ; Final              ;      ;    ;             ;
+; Default hold multicycle                                             ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains                           ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                              ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                                      ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                                    ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                               ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements                             ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                                    ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                                ; Off                ;      ;    ;             ;
+; Use TimeQuest Timing Analyzer                                       ; Off                ;      ;    ;             ;
+; Minimum Core Junction Temperature                                   ; 0                  ;      ;    ;             ;
+; Maximum Core Junction Temperature                                   ; 85                 ;      ;    ;             ;
+; Number of source nodes to report per destination node               ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                               ; 10                 ;      ;    ;             ;
+; Number of paths to report                                           ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                                        ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                              ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                                          ; Off                ;      ;    ;             ;
+; Perform Multicorner Analysis                                        ; On                 ;      ;    ;             ;
+; Reports the worst-case path for each clock domain and analysis      ; Off                ;      ;    ;             ;
+; Removes common clock path pessimism (CCPP) during slack computation ; Off                ;      ;    ;             ;
+; Output I/O Timing Endpoint                                          ; Near End           ;      ;    ;             ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 4           ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     1 processor            ; 100.0%      ;
+;     2-4 processors         ;   0.0%      ;
++----------------------------+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------+
+; tpd                                                                                                                                ;
++-----------------------------------------+-----------------------------------------------------+-----------------+--------+---------+
+; Slack                                   ; Required P2P Time                                   ; Actual P2P Time ; From   ; To      ;
++-----------------------------------------+-----------------------------------------------------+-----------------+--------+---------+
+; N/A                                     ; None                                                ; 12.181 ns       ; SW[1]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 12.018 ns       ; SW[0]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 11.955 ns       ; SW[2]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 11.554 ns       ; SW[1]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 11.495 ns       ; SW[1]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 11.470 ns       ; SW[1]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 11.457 ns       ; SW[1]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 11.397 ns       ; SW[7]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 11.391 ns       ; SW[0]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 11.332 ns       ; SW[0]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 11.307 ns       ; SW[0]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 11.294 ns       ; SW[0]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 11.280 ns       ; SW[2]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 11.269 ns       ; SW[2]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 11.248 ns       ; SW[1]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 11.244 ns       ; SW[2]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 11.233 ns       ; SW[1]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 11.231 ns       ; SW[2]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 11.223 ns       ; SW[1]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 11.220 ns       ; SW[1]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 11.152 ns       ; SW[4]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 11.145 ns       ; SW[5]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 11.128 ns       ; SW[1]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 11.110 ns       ; SW[1]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 11.085 ns       ; SW[0]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 11.070 ns       ; SW[0]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 11.060 ns       ; SW[0]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 11.057 ns       ; SW[0]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 11.048 ns       ; SW[8]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 11.022 ns       ; SW[2]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 11.010 ns       ; SW[10] ; LEDG[0] ;
+; N/A                                     ; None                                                ; 11.007 ns       ; SW[2]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 10.997 ns       ; SW[2]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 10.994 ns       ; SW[2]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 10.989 ns       ; SW[2]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 10.965 ns       ; SW[0]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 10.959 ns       ; SW[7]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 10.947 ns       ; SW[0]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 10.893 ns       ; SW[2]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 10.849 ns       ; SW[7]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 10.814 ns       ; SW[6]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 10.646 ns       ; SW[7]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 10.620 ns       ; SW[7]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 10.613 ns       ; SW[3]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 10.607 ns       ; SW[7]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 10.525 ns       ; SW[4]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 10.518 ns       ; SW[5]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 10.515 ns       ; SW[7]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 10.466 ns       ; SW[4]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 10.459 ns       ; SW[5]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 10.441 ns       ; SW[4]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 10.434 ns       ; SW[5]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 10.428 ns       ; SW[4]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 10.421 ns       ; SW[5]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 10.400 ns       ; SW[7]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 10.399 ns       ; SW[7]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 10.387 ns       ; SW[7]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 10.385 ns       ; SW[7]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 10.371 ns       ; SW[6]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 10.362 ns       ; SW[8]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 10.358 ns       ; SW[1]  ; HEX6[6] ;
+; N/A                                     ; None                                                ; 10.337 ns       ; SW[8]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 10.324 ns       ; SW[8]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 10.324 ns       ; SW[10] ; HEX0[0] ;
+; N/A                                     ; None                                                ; 10.299 ns       ; SW[10] ; HEX0[2] ;
+; N/A                                     ; None                                                ; 10.286 ns       ; SW[10] ; HEX0[1] ;
+; N/A                                     ; None                                                ; 10.243 ns       ; SW[1]  ; HEX6[4] ;
+; N/A                                     ; None                                                ; 10.241 ns       ; SW[0]  ; HEX6[6] ;
+; N/A                                     ; None                                                ; 10.219 ns       ; SW[4]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 10.212 ns       ; SW[5]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 10.204 ns       ; SW[4]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 10.197 ns       ; SW[5]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 10.194 ns       ; SW[4]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 10.191 ns       ; SW[4]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 10.187 ns       ; SW[5]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 10.184 ns       ; SW[5]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 10.175 ns       ; SW[3]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 10.130 ns       ; SW[0]  ; HEX6[4] ;
+; N/A                                     ; None                                                ; 10.128 ns       ; SW[6]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 10.115 ns       ; SW[8]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 10.103 ns       ; SW[6]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 10.100 ns       ; SW[8]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 10.099 ns       ; SW[4]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 10.092 ns       ; SW[5]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 10.090 ns       ; SW[8]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 10.090 ns       ; SW[6]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 10.087 ns       ; SW[8]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 10.081 ns       ; SW[4]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 10.077 ns       ; SW[10] ; HEX0[4] ;
+; N/A                                     ; None                                                ; 10.074 ns       ; SW[5]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 10.064 ns       ; SW[3]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 10.062 ns       ; SW[10] ; HEX0[3] ;
+; N/A                                     ; None                                                ; 10.052 ns       ; SW[10] ; HEX0[5] ;
+; N/A                                     ; None                                                ; 10.049 ns       ; SW[10] ; HEX0[6] ;
+; N/A                                     ; None                                                ; 10.036 ns       ; SW[9]  ; LEDG[0] ;
+; N/A                                     ; None                                                ; 10.035 ns       ; SW[8]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 9.980 ns        ; SW[2]  ; HEX6[6] ;
+; N/A                                     ; None                                                ; 9.945 ns        ; SW[6]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 9.927 ns        ; SW[6]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 9.881 ns        ; SW[6]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 9.866 ns        ; SW[6]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 9.864 ns        ; SW[2]  ; HEX6[4] ;
+; N/A                                     ; None                                                ; 9.862 ns        ; SW[3]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 9.856 ns        ; SW[6]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 9.853 ns        ; SW[6]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 9.836 ns        ; SW[3]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 9.823 ns        ; SW[3]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 9.769 ns        ; SW[8]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 9.757 ns        ; SW[1]  ; HEX6[5] ;
+; N/A                                     ; None                                                ; 9.755 ns        ; SW[1]  ; HEX6[0] ;
+; N/A                                     ; None                                                ; 9.731 ns        ; SW[3]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 9.669 ns        ; SW[1]  ; HEX6[1] ;
+; N/A                                     ; None                                                ; 9.637 ns        ; SW[0]  ; HEX6[0] ;
+; N/A                                     ; None                                                ; 9.636 ns        ; SW[0]  ; HEX6[5] ;
+; N/A                                     ; None                                                ; 9.631 ns        ; SW[10] ; LEDG[3] ;
+; N/A                                     ; None                                                ; 9.616 ns        ; SW[3]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 9.615 ns        ; SW[3]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 9.603 ns        ; SW[3]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 9.601 ns        ; SW[3]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 9.587 ns        ; SW[10] ; LEDG[1] ;
+; N/A                                     ; None                                                ; 9.586 ns        ; SW[8]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 9.569 ns        ; SW[0]  ; HEX6[1] ;
+; N/A                                     ; None                                                ; 9.556 ns        ; SW[3]  ; HEX6[6] ;
+; N/A                                     ; None                                                ; 9.517 ns        ; SW[7]  ; HEX4[0] ;
+; N/A                                     ; None                                                ; 9.442 ns        ; SW[3]  ; HEX6[4] ;
+; N/A                                     ; None                                                ; 9.427 ns        ; SW[7]  ; HEX4[6] ;
+; N/A                                     ; None                                                ; 9.377 ns        ; SW[2]  ; HEX6[5] ;
+; N/A                                     ; None                                                ; 9.374 ns        ; SW[2]  ; HEX6[0] ;
+; N/A                                     ; None                                                ; 9.352 ns        ; SW[9]  ; HEX0[0] ;
+; N/A                                     ; None                                                ; 9.314 ns        ; SW[9]  ; HEX0[1] ;
+; N/A                                     ; None                                                ; 9.301 ns        ; SW[9]  ; HEX0[2] ;
+; N/A                                     ; None                                                ; 9.290 ns        ; SW[2]  ; HEX6[1] ;
+; N/A                                     ; None                                                ; 9.224 ns        ; SW[7]  ; HEX4[2] ;
+; N/A                                     ; None                                                ; 9.106 ns        ; SW[9]  ; HEX0[4] ;
+; N/A                                     ; None                                                ; 9.090 ns        ; SW[9]  ; HEX0[3] ;
+; N/A                                     ; None                                                ; 9.083 ns        ; SW[9]  ; HEX0[5] ;
+; N/A                                     ; None                                                ; 9.082 ns        ; SW[9]  ; HEX0[6] ;
+; N/A                                     ; None                                                ; 9.035 ns        ; SW[9]  ; LEDG[3] ;
+; N/A                                     ; None                                                ; 9.027 ns        ; SW[7]  ; HEX4[1] ;
+; N/A                                     ; None                                                ; 8.948 ns        ; SW[3]  ; HEX6[0] ;
+; N/A                                     ; None                                                ; 8.920 ns        ; SW[3]  ; HEX6[5] ;
+; N/A                                     ; None                                                ; 8.877 ns        ; SW[3]  ; HEX6[1] ;
+; N/A                                     ; None                                                ; 8.867 ns        ; SW[10] ; LEDG[2] ;
+; N/A                                     ; None                                                ; 8.818 ns        ; SW[9]  ; LEDG[2] ;
+; N/A                                     ; None                                                ; 8.791 ns        ; SW[9]  ; LEDG[1] ;
+; N/A                                     ; None                                                ; 8.770 ns        ; SW[8]  ; HEX2[3] ;
+; N/A                                     ; None                                                ; 8.764 ns        ; SW[7]  ; HEX4[5] ;
+; N/A                                     ; None                                                ; 8.758 ns        ; SW[8]  ; HEX2[2] ;
+; N/A                                     ; None                                                ; 8.755 ns        ; SW[6]  ; HEX4[0] ;
+; N/A                                     ; None                                                ; 8.754 ns        ; SW[10] ; HEX2[3] ;
+; N/A                                     ; None                                                ; 8.749 ns        ; SW[9]  ; HEX2[3] ;
+; N/A                                     ; None                                                ; 8.738 ns        ; SW[9]  ; HEX2[2] ;
+; N/A                                     ; None                                                ; 8.737 ns        ; SW[1]  ; HEX6[3] ;
+; N/A                                     ; None                                                ; 8.700 ns        ; SW[10] ; HEX2[2] ;
+; N/A                                     ; None                                                ; 8.685 ns        ; SW[1]  ; HEX6[2] ;
+; N/A                                     ; None                                                ; 8.660 ns        ; SW[6]  ; HEX4[6] ;
+; N/A                                     ; None                                                ; 8.660 ns        ; SW[8]  ; HEX2[1] ;
+; N/A                                     ; None                                                ; 8.648 ns        ; SW[8]  ; HEX2[5] ;
+; N/A                                     ; None                                                ; 8.644 ns        ; SW[0]  ; HEX6[3] ;
+; N/A                                     ; None                                                ; 8.641 ns        ; SW[10] ; HEX2[1] ;
+; N/A                                     ; None                                                ; 8.640 ns        ; SW[9]  ; HEX2[1] ;
+; N/A                                     ; None                                                ; 8.634 ns        ; SW[9]  ; HEX2[5] ;
+; N/A                                     ; None                                                ; 8.576 ns        ; SW[5]  ; HEX4[0] ;
+; N/A                                     ; None                                                ; 8.575 ns        ; SW[4]  ; HEX4[0] ;
+; N/A                                     ; None                                                ; 8.550 ns        ; SW[0]  ; HEX6[2] ;
+; N/A                                     ; None                                                ; 8.511 ns        ; SW[7]  ; HEX4[3] ;
+; N/A                                     ; None                                                ; 8.486 ns        ; SW[5]  ; HEX4[6] ;
+; N/A                                     ; None                                                ; 8.480 ns        ; SW[4]  ; HEX4[6] ;
+; N/A                                     ; None                                                ; 8.458 ns        ; SW[6]  ; HEX4[2] ;
+; N/A                                     ; None                                                ; 8.369 ns        ; SW[2]  ; HEX6[3] ;
+; N/A                                     ; None                                                ; 8.343 ns        ; SW[10] ; HEX2[5] ;
+; N/A                                     ; None                                                ; 8.307 ns        ; SW[2]  ; HEX6[2] ;
+; N/A                                     ; None                                                ; 8.305 ns        ; SW[7]  ; HEX4[4] ;
+; N/A                                     ; None                                                ; 8.279 ns        ; SW[5]  ; HEX4[2] ;
+; N/A                                     ; None                                                ; 8.266 ns        ; SW[6]  ; HEX4[1] ;
+; N/A                                     ; None                                                ; 8.250 ns        ; SW[4]  ; HEX4[2] ;
+; N/A                                     ; None                                                ; 8.160 ns        ; SW[8]  ; HEX2[4] ;
+; N/A                                     ; None                                                ; 8.148 ns        ; SW[9]  ; HEX2[4] ;
+; N/A                                     ; None                                                ; 8.086 ns        ; SW[4]  ; HEX4[1] ;
+; N/A                                     ; None                                                ; 8.086 ns        ; SW[5]  ; HEX4[1] ;
+; N/A                                     ; None                                                ; 8.046 ns        ; SW[8]  ; HEX2[0] ;
+; N/A                                     ; None                                                ; 8.031 ns        ; SW[10] ; HEX2[0] ;
+; N/A                                     ; None                                                ; 8.029 ns        ; SW[9]  ; HEX2[0] ;
+; N/A                                     ; None                                                ; 7.989 ns        ; SW[6]  ; HEX4[5] ;
+; N/A                                     ; None                                                ; 7.957 ns        ; SW[3]  ; HEX6[3] ;
+; N/A                                     ; None                                                ; 7.864 ns        ; SW[3]  ; HEX6[2] ;
+; N/A                                     ; None                                                ; 7.859 ns        ; SW[10] ; HEX2[4] ;
+; N/A                                     ; None                                                ; 7.824 ns        ; SW[5]  ; HEX4[5] ;
+; N/A                                     ; None                                                ; 7.811 ns        ; SW[4]  ; HEX4[5] ;
+; N/A                                     ; None                                                ; 7.757 ns        ; SW[8]  ; HEX2[6] ;
+; N/A                                     ; None                                                ; 7.749 ns        ; SW[6]  ; HEX4[3] ;
+; N/A                                     ; None                                                ; 7.742 ns        ; SW[9]  ; HEX2[6] ;
+; N/A                                     ; None                                                ; 7.571 ns        ; SW[4]  ; HEX4[3] ;
+; N/A                                     ; None                                                ; 7.566 ns        ; SW[5]  ; HEX4[3] ;
+; N/A                                     ; None                                                ; 7.537 ns        ; SW[6]  ; HEX4[4] ;
+; N/A                                     ; None                                                ; 7.450 ns        ; SW[10] ; HEX2[6] ;
+; N/A                                     ; None                                                ; 7.365 ns        ; SW[5]  ; HEX4[4] ;
+; N/A                                     ; None                                                ; 7.357 ns        ; SW[4]  ; HEX4[4] ;
+; N/A                                     ; None                                                ; 6.977 ns        ; SW[9]  ; LEDR[9] ;
+; N/A                                     ; None                                                ; 6.424 ns        ; SW[7]  ; LEDR[7] ;
+; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;                 ;        ;         ;
++-----------------------------------------+-----------------------------------------------------+-----------------+--------+---------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Mon Nov 09 09:45:13 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off lab2_ex2 -c lab2_ex2 --timing_analysis_only
+Info: Parallel compilation is enabled and will use 4 of the 4 processors detected
+Info: Longest tpd from source pin "SW[1]" to destination pin "LEDG[0]" is 12.181 ns
+    Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N26; Fanout = 16; PIN Node = 'SW[1]'
+    Info: 2: + IC(2.372 ns) + CELL(0.393 ns) = 3.764 ns; Loc. = LCCOMB_X32_Y7_N4; Fanout = 2; COMB Node = 'alu4:u_alu|Add0~3'
+    Info: 3: + IC(0.000 ns) + CELL(0.410 ns) = 4.174 ns; Loc. = LCCOMB_X32_Y7_N6; Fanout = 1; COMB Node = 'alu4:u_alu|Add0~4'
+    Info: 4: + IC(0.452 ns) + CELL(0.275 ns) = 4.901 ns; Loc. = LCCOMB_X33_Y7_N20; Fanout = 1; COMB Node = 'alu4:u_alu|Mux1~2'
+    Info: 5: + IC(0.264 ns) + CELL(0.438 ns) = 5.603 ns; Loc. = LCCOMB_X33_Y7_N30; Fanout = 1; COMB Node = 'alu4:u_alu|Mux1~3'
+    Info: 6: + IC(0.244 ns) + CELL(0.150 ns) = 5.997 ns; Loc. = LCCOMB_X33_Y7_N0; Fanout = 8; COMB Node = 'alu4:u_alu|Mux1~4'
+    Info: 7: + IC(1.371 ns) + CELL(0.398 ns) = 7.766 ns; Loc. = LCCOMB_X28_Y3_N0; Fanout = 1; COMB Node = 'alu4:u_alu|Equal0~0'
+    Info: 8: + IC(1.607 ns) + CELL(2.808 ns) = 12.181 ns; Loc. = PIN_AE22; Fanout = 0; PIN Node = 'LEDG[0]'
+    Info: Total cell delay = 5.871 ns ( 48.20 % )
+    Info: Total interconnect delay = 6.310 ns ( 51.80 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 193 megabytes
+    Info: Processing ended: Mon Nov 09 09:45:13 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

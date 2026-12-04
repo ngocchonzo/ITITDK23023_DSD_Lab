@@ -1,0 +1,25 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab11_Lab11_mipstest.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_lab.
+@28
+tb_lab.clk
+@22
+tb_lab.dut.PCF[31:0]
+@28
+tb_lab.dut.mips.StallD
+@22
+tb_lab.dut.mips.ForwardBE[1:0]
+@28
+tb_lab.dut.mips.ForwardBD
+@22
+tb_lab.dut.mips.ForwardAE[1:0]
+@28
+tb_lab.dut.mips.ForwardAD
+@28
+tb_lab.dut.mips.FlushE
+@28
+tb_lab.dut.mips.FlushD
+@22
+tb_lab.dut.mips.dp.InstrD[31:0]

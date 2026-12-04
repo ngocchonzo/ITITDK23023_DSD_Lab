@@ -1,0 +1,87 @@
+$date
+	Mon Nov 30 13:16:38 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module tb_flopenr $end
+$var wire 32 ! q [31:0] $end
+$var reg 1 " clk $end
+$var reg 32 # d [31:0] $end
+$var reg 1 $ en $end
+$var reg 1 % reset $end
+$var integer 32 & errors [31:0] $end
+$scope module dut $end
+$var wire 1 " clk $end
+$var wire 32 ' d [31:0] $end
+$var wire 1 $ en $end
+$var wire 1 % reset $end
+$var parameter 32 ( WIDTH $end
+$var reg 32 ) q [31:0] $end
+$upscope $end
+$scope task expect $end
+$var reg 32 * e [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100000 (
+$end
+#0
+$dumpvars
+bx *
+b0 )
+b100 '
+b0 &
+1%
+0$
+b100 #
+0"
+b0 !
+$end
+#5
+1"
+#10
+0"
+#12
+1$
+0%
+b0 *
+#15
+b100 !
+b100 )
+1"
+#20
+0"
+#22
+0$
+b1000 #
+b1000 '
+b100 *
+#25
+1"
+#30
+0"
+#35
+1"
+#40
+0"
+#42
+1$
+#45
+b1000 !
+b1000 )
+1"
+#50
+0"
+#52
+b0 !
+b0 )
+1%
+b1000 *
+#53
+b0 *

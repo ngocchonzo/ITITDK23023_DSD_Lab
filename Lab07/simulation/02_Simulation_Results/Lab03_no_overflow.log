@@ -1,0 +1,78 @@
+NOTE: installed iverilog driver exited 0xC0000005 after code generation; fresh VVP output is executed and checked below.
+add 2 + 3           = 5
+sub 5 - 5           = 0  zero = 1
+slt -10 < 2         = 1
+FAIL f=111 a=7fffffff b=80000000 y=00000001 expected 00000000
+slt 0x7FFFFFFF < 0x80000000 = 1  (overflow case)
+FAIL f=111 a=80000000 b=7fffffff y=00000000 expected 00000001
+slt 0x80000000 < 0x7FFFFFFF = 0  (overflow case)
+and                 = 00f000f0
+or                  = fff0fff0
+FAIL f=111 a=d513d2aa b=72aff7e5 y=00000000 expected 00000001
+FAIL f=111 a=7a8c59f5 b=9ab48835 y=00000001 expected 00000000
+FAIL f=111 a=549efda9 b=d0ca8ca1 y=00000001 expected 00000000
+FAIL f=111 a=c3339086 b=7d6df5fa y=00000000 expected 00000001
+FAIL f=111 a=54a879a9 b=d095a8a1 y=00000001 expected 00000000
+FAIL f=111 a=82223a04 b=2c2d2358 y=00000000 expected 00000001
+FAIL f=111 a=56b403ad b=93c12227 y=00000001 expected 00000000
+FAIL f=111 a=7d2a45fa b=a2e62045 y=00000001 expected 00000000
+FAIL f=111 a=6851e5d0 b=9622502c y=00000001 expected 00000000
+FAIL f=111 a=38139f70 b=8326d406 y=00000001 expected 00000000
+FAIL f=111 a=12a90325 b=86ebb60d y=00000001 expected 00000000
+FAIL f=111 a=178b972f b=85ce500b y=00000001 expected 00000000
+FAIL f=111 a=5a0a0fb4 b=aa08ac54 y=00000001 expected 00000000
+FAIL f=111 a=646601c8 b=8c712218 y=00000001 expected 00000000
+FAIL f=111 a=a46c4848 b=7186abe3 y=00000000 expected 00000001
+FAIL f=111 a=cbb9e297 b=75b801eb y=00000000 expected 00000001
+FAIL f=111 a=23661746 b=9dbe003b y=00000001 expected 00000000
+FAIL f=111 a=8658500c b=600951c0 y=00000000 expected 00000001
+FAIL f=111 a=48e2d791 b=b7963e6f y=00000001 expected 00000000
+FAIL f=111 a=a1a64a43 b=2bf16357 y=00000000 expected 00000001
+FAIL f=111 a=8d0cb81a b=4e86199d y=00000000 expected 00000001
+FAIL f=111 a=6eefcfdd b=d06492a0 y=00000001 expected 00000000
+FAIL f=111 a=7fe3b7ff b=ae5fd85c y=00000001 expected 00000000
+FAIL f=111 a=4e40d79c b=c94ce892 y=00000001 expected 00000000
+FAIL f=111 a=e3e26cc7 b=6798d9cf y=00000000 expected 00000001
+FAIL f=111 a=95d29a2b b=444f2d88 y=00000000 expected 00000001
+FAIL f=111 a=5695dbad b=ca137c94 y=00000001 expected 00000000
+FAIL f=111 a=2549f94a b=94bc5029 y=00000001 expected 00000000
+FAIL f=111 a=a1aee843 b=4113a982 y=00000000 expected 00000001
+FAIL f=111 a=9e33e23c b=33f1f567 y=00000000 expected 00000001
+FAIL f=111 a=a0246840 b=7c8eb5f9 y=00000000 expected 00000001
+FAIL f=111 a=676c3fce b=89d0e613 y=00000001 expected 00000000
+FAIL f=111 a=7fc09fff b=9726162e y=00000001 expected 00000000
+FAIL f=111 a=7df557fb b=a89c0451 y=00000001 expected 00000000
+FAIL f=111 a=95c1882b b=4626378c y=00000000 expected 00000001
+FAIL f=111 a=d438a0a8 b=6fe58bdf y=00000000 expected 00000001
+FAIL f=111 a=66d297cd b=9d826a3b y=00000001 expected 00000000
+FAIL f=111 a=5c5929b8 b=a1be1643 y=00000001 expected 00000000
+FAIL f=111 a=1ab6d935 b=84913e09 y=00000001 expected 00000000
+FAIL f=111 a=cf440a9e b=77df73ef y=00000000 expected 00000001
+FAIL f=111 a=635b95c6 b=ca637c94 y=00000001 expected 00000000
+FAIL f=111 a=2a0a4f54 b=98c04231 y=00000001 expected 00000000
+FAIL f=111 a=928a0225 b=5ba0abb7 y=00000000 expected 00000001
+FAIL f=111 a=4643db8c b=8edf861d y=00000001 expected 00000000
+FAIL f=111 a=26de7f4d b=83eca807 y=00000001 expected 00000000
+FAIL f=111 a=a5e6a64b b=358d636b y=00000000 expected 00000001
+FAIL f=111 a=717d4be2 b=878a180f y=00000001 expected 00000000
+FAIL f=111 a=a71ff84e b=6aa555d5 y=00000000 expected 00000001
+FAIL f=111 a=e12fa6c2 b=6494e3c9 y=00000000 expected 00000001
+FAIL f=111 a=654befca b=de90fabd y=00000001 expected 00000000
+FAIL f=111 a=2b271356 b=9b092a36 y=00000001 expected 00000000
+FAIL f=111 a=82667204 b=1157fd22 y=00000000 expected 00000001
+FAIL f=111 a=9831ca30 b=3095a761 y=00000000 expected 00000001
+FAIL f=111 a=ad09705a b=79657df2 y=00000000 expected 00000001
+FAIL f=111 a=dd9ee4bb b=6cf129d9 y=00000000 expected 00000001
+FAIL f=111 a=ae9e6c5d b=4a498994 y=00000000 expected 00000001
+FAIL f=111 a=4e134b9c b=c967ce92 y=00000001 expected 00000000
+FAIL f=111 a=7cac1df9 b=ad3e3a5a y=00000001 expected 00000000
+FAIL f=111 a=cea5949d b=771533ee y=00000000 expected 00000001
+FAIL f=111 a=a4a70849 b=5cf29db9 y=00000000 expected 00000001
+FAIL f=111 a=6f75afde b=e7f2a0cf y=00000001 expected 00000000
+FAIL f=111 a=50641da0 b=915e9222 y=00000001 expected 00000000
+FAIL f=111 a=6b73e7d6 b=d2a508a5 y=00000001 expected 00000000
+FAIL f=111 a=e5a9d0cb b=72d631e5 y=00000000 expected 00000001
+FAIL f=111 a=87f4280f b=6b9897d7 y=00000000 expected 00000001
+2007 vectors checked
+FAIL tb_alu: 67 errors
+tb/tb_alu.v:44: $finish called at 2007000 (1ps)

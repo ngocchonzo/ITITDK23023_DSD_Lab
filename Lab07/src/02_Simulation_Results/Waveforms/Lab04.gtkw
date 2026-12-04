@@ -1,0 +1,17 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab04_tb_controller.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_controller.
+@28
+tb_controller.RegWriteW
+@28
+tb_controller.RegWriteM
+@28
+tb_controller.RegWriteE
+@28
+tb_controller.PCSrcD
+@28
+tb_controller.FlushE
+@28
+tb_controller.clk

@@ -1,0 +1,42 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/loaduse/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/loaduse/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/loaduse/wave.vcd opened for output.
+ERROR cycle 6: got       $ 1 <- 00000028
+        expected cycle 5:  $ 1 <- 00000028
+ERROR cycle 7: got       $ 2 <- 0000007b
+        expected cycle 6:  $ 2 <- 0000007b
+ERROR cycle 8: got      M@ 40 <- 0000007b
+        expected cycle 6: M@ 40 <- 0000007b
+ERROR cycle 10: got       $ 3 <- fffffffb
+        expected cycle 8:  $ 3 <- fffffffb
+ERROR cycle 11: got      M@ 44 <- fffffffb
+        expected cycle 8: M@ 44 <- fffffffb
+ERROR cycle 13: got       $ 4 <- 0000007b
+        expected cycle 10:  $ 4 <- 0000007b
+ERROR cycle 15: got       $ 5 <- 000000f6
+        expected cycle 12:  $ 5 <- 000000f6
+ERROR cycle 16: got       $ 6 <- fffffffb
+        expected cycle 13:  $ 6 <- fffffffb
+ERROR cycle 17: got       $ 7 <- 00000001
+        expected cycle 14:  $ 7 <- 00000001
+ERROR cycle 19: got       $ 8 <- fffffffc
+        expected cycle 15:  $ 8 <- fffffffc
+ERROR cycle 20: got       $ 9 <- 0000007b
+        expected cycle 16:  $ 9 <- 0000007b
+ERROR cycle 21: got      M@ 48 <- 0000007b
+        expected cycle 17: M@ 48 <- 0000007b
+ERROR cycle 23: got       $ 10 <- 0000007b
+        expected cycle 19:  $ 10 <- 0000007b
+ERROR cycle 24: got       $ 11 <- 0000002c
+        expected cycle 20:  $ 11 <- 0000002c
+ERROR cycle 25: got      M@ 52 <- 0000002c
+        expected cycle 20: M@ 52 <- 0000002c
+ERROR cycle 27: got       $ 12 <- 0000002c
+        expected cycle 22:  $ 12 <- 0000002c
+ERROR cycle 29: got       $ 13 <- fffffffb
+        expected cycle 24:  $ 13 <- fffffffb
+ERROR cycle 31: got       $ 14 <- 00000080
+        expected cycle 26:  $ 14 <- 00000080
+FAIL sim/loaduse : 18 errors
+tb/tb_lab.v:95: $finish called at 415000 (1ps)

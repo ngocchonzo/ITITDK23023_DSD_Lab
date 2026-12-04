@@ -1,0 +1,6 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/f2_f5_custom/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/f2_f5_custom/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/f2_f5_custom/wave.vcd opened for output.
+PASS sim/f2_f5_custom : 8 writes/stores checked
+tb/tb_lab.v:95: $finish called at 255000 (1ps)

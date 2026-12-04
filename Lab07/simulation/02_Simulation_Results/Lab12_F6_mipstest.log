@@ -1,0 +1,22 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/mipstest/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/mipstest/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/mipstest/wave.vcd opened for output.
+ERROR cycle 16: got       $ 5 <- 00000000
+        expected cycle 17:  $ 4 <- 00000001
+ERROR cycle 17: got       $ 4 <- 00000001
+        expected cycle 18:  $ 7 <- 0000000c
+ERROR cycle 18: got       $ 7 <- 00000001
+        expected cycle 19:  $ 7 <- 00000007
+ERROR cycle 19: got       $ 7 <- fffffffc
+        expected cycle 19: M@ 80 <- 00000007
+ERROR cycle 19: got      M@ 80 <- fffffffc
+        expected cycle 21:  $ 2 <- 00000007
+ERROR cycle 21: got       $ 2 <- fffffffc
+        expected cycle 23: M@ 84 <- 00000007
+ERROR cycle 23: unexpected store @ 84 <- fffffffc
+ERROR final $2 = fffffffc, expected 00000007
+ERROR final $5 = 00000000, expected 0000000b
+ERROR final $7 = fffffffc, expected 00000007
+FAIL sim/mipstest : 10 errors
+tb/tb_lab.v:95: $finish called at 315000 (1ps)

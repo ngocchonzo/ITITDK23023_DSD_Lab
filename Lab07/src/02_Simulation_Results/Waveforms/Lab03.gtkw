@@ -1,0 +1,17 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab03_tb_regfile.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_regfile.
+@22
+tb_regfile.rd1[31:0]
+@28
+tb_regfile.clk
+@22
+tb_regfile.wd3[31:0]
+@28
+tb_regfile.we3
+@22
+tb_regfile.dut.ra1[4:0]
+@22
+tb_regfile.dut.wa3[4:0]

@@ -1,0 +1,37 @@
+NOTE: installed iverilog driver exited 0xC0000005 after code generation; fresh VVP output is executed and checked below.
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/nohazard/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/nohazard/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/nohazard/wave.vcd opened for output.
+ERROR cycle 9: got       $ 4 <- xxxxxxxx
+        expected cycle 9:  $ 4 <- 00000011
+ERROR cycle 10: got       $ 5 <- xxxxxxxx
+        expected cycle 10:  $ 5 <- 00000007
+ERROR cycle 11: got       $ 6 <- 0000000X
+        expected cycle 11:  $ 6 <- 00000001
+ERROR cycle 13: got       $ 7 <- 00000000
+        expected cycle 13:  $ 7 <- 00000001
+ERROR cycle 14: got       $ 8 <- 00000064
+        expected cycle 14:  $ 8 <- 00000017
+ERROR cycle 14: got      M@ 5 <- 00000064
+        expected cycle 14: M@ 100 <- 00000011
+ERROR cycle 16: got      M@ 9 <- 00000000
+        expected cycle 16: M@ 104 <- 00000017
+ERROR cycle 18: got       $ 9 <- 00000064
+        expected cycle 18:  $ 9 <- 00000011
+ERROR cycle 21: got       $ 10 <- xxxxxxxx
+        expected cycle 21:  $ 10 <- 00000012
+ERROR cycle 24: got      M@ 13 <- 00000000
+        expected cycle 24: M@ 108 <- 00000012
+ERROR final $1 = xxxxxxxx, expected 00000005
+ERROR final $2 = 00000000, expected 0000000c
+ERROR final $3 = 00000005, expected 00000064
+ERROR final $4 = 00000000, expected 00000011
+ERROR final $5 = 00000000, expected 00000007
+ERROR final $6 = xxxxxxxx, expected 00000001
+ERROR final $7 = 0000000X, expected 00000001
+ERROR final $8 = 00000000, expected 00000017
+ERROR final $9 = 00000000, expected 00000011
+ERROR final $10 = 00000000, expected 00000012
+FAIL sim/nohazard : 20 errors
+tb/tb_lab.v:95: $finish called at 345000 (1ps)

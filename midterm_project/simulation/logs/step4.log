@@ -1,0 +1,57 @@
+../rtl/apb_timer.v:101: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:102: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:103: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:104: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:106: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:107: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:108: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:109: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:114: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:115: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:116: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:117: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:325: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:326: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:327: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:328: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:329: warning: @* is sensitive to all 2 words in array 't_count'.
+../rtl/apb_timer.v:331: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:332: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:333: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:334: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:335: warning: @* is sensitive to all 2 words in array 't_count'.
+../rtl/apb_timer.v:340: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:341: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:342: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:343: warning: @* is sensitive to all 4 words in array 'duty'.
+VCD info: dumpfile step4.vcd opened for output.
+--- T1 reset values
+[91000]  ok  ID                             @054 = 54494d31
+[151000]  ok  T0_LOAD                        @008 = ffffffff
+[211000]  ok  PWM_PERIOD                     @030 = 00000100
+[271000]  ok  INT_PRIO                       @04c = 11111111
+[331000]  ok  INT_ID: nothing pending        @050 = 00000000
+--- T2 timer 0 periodic: PSC = 4, LOAD = 9 -> 50 clocks = 1000 ns
+[3570000]  ..  tout0 period 2000 ns = 2 overflow periods (expected 2000)
+[3631000]  ok  pending: T0 overflow + match   @048 = 00000003
+--- T3 timer 1 one-shot: PSC = 0, LOAD = 99
+[6871000]  ok  EN cleared after the shot      @014 = 00000002
+[6931000]  ok  count back to 0                @024 = 00000000
+[6991000]  ok  T1 overflow pending            @048 = 0000000f
+--- T4 PWM: PERIOD = 40, duties 0 / 10 / 30 / 40, POL ch3 = 1
+[17350000]  ..  pwm[0] high 0 of 400 clocks
+[25350000]  ..  pwm[1] high 100 of 400 clocks
+[33350000]  ..  pwm[2] high 300 of 400 clocks
+[41350000]  ..  pwm[3] high 0 of 400 clocks
+--- T5 interrupt controller: enable + priorities, INT_ID and W1C
+[42731000]  ok  4 sources pending              @048 = 0000000f
+[42791000]  ok  INT_ID = 3 (T1 match, prio 9)  @050 = 00000083
+[42911000]  ok  INT_ID = 1 (T0 match, prio 5)  @050 = 00000081
+[43031000]  ok  INT_ID = 2 (T1 ovf, prio 2)    @050 = 00000082
+[43151000]  ok  INT_ID = 0 (T0 ovf, prio 1)    @050 = 00000080
+[43271000]  ok  nothing left, irq = 0          @050 = 00000000
+--- T6 external interrupt inputs and errors
+[43551000]  ok  NT_ID = 7 (ext[2] rising edge) @050 = 00000087
+[43671000]  ok  PSLVERR for a write to T0_COUNT and at 0x058
+*** STEP 4 PASS ***
+../tb/tb_step4_apb_timer.v:71: $finish called at 43671000 (1ps)

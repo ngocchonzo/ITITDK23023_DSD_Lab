@@ -1,0 +1,6 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/t4_program/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/t4_program/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/t4_program/wave.vcd opened for output.
+PASS sim/t4_program : 52 writes/stores checked
+tb/tb_lab.v:95: $finish called at 1075000 (1ps)

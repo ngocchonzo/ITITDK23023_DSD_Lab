@@ -1,0 +1,219 @@
+$date
+	Tue Dec 01 21:58:21 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_flops $end
+$var wire 8 ! q_rc [7:0] $end
+$var wire 8 " q_r [7:0] $end
+$var wire 8 # q_enc [7:0] $end
+$var wire 8 $ q_en [7:0] $end
+$var reg 1 % clear $end
+$var reg 1 & clk $end
+$var reg 8 ' d [7:0] $end
+$var reg 1 ( en $end
+$var reg 1 ) reset $end
+$var integer 32 * errors [31:0] $end
+$scope module u1 $end
+$var wire 1 & clk $end
+$var wire 8 + d [7:0] $end
+$var wire 1 ) reset $end
+$var parameter 32 , WIDTH $end
+$var reg 8 - q [7:0] $end
+$upscope $end
+$scope module u2 $end
+$var wire 1 & clk $end
+$var wire 8 . d [7:0] $end
+$var wire 1 ( en $end
+$var wire 1 ) reset $end
+$var parameter 32 / WIDTH $end
+$var reg 8 0 q [7:0] $end
+$upscope $end
+$scope module u3 $end
+$var wire 1 % clear $end
+$var wire 1 & clk $end
+$var wire 8 1 d [7:0] $end
+$var wire 1 ) reset $end
+$var parameter 32 2 WIDTH $end
+$var reg 8 3 q [7:0] $end
+$upscope $end
+$scope module u4 $end
+$var wire 1 % clear $end
+$var wire 1 & clk $end
+$var wire 8 4 d [7:0] $end
+$var wire 1 ( en $end
+$var wire 1 ) reset $end
+$var parameter 32 5 WIDTH $end
+$var reg 8 6 q [7:0] $end
+$upscope $end
+$scope task check $end
+$var reg 8 7 een [7:0] $end
+$var reg 8 8 eenc [7:0] $end
+$var reg 8 9 er [7:0] $end
+$var reg 8 : erc [7:0] $end
+$var reg 128 ; msg [127:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b1000 5
+b1000 2
+b1000 /
+b1000 ,
+$end
+#0
+$dumpvars
+bx ;
+bx :
+bx 9
+bx 8
+bx 7
+b0 6
+b10101010 4
+b0 3
+b10101010 1
+b0 0
+b10101010 .
+b0 -
+b10101010 +
+b0 *
+1)
+1(
+b10101010 '
+0&
+0%
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#5000
+1&
+#10000
+0&
+#12000
+0)
+b11100100110010101110011011001010111010000100000001000000010000000100000 ;
+b0 8
+b0 :
+b0 7
+b0 9
+#15000
+b10101010 "
+b10101010 -
+b10101010 $
+b10101010 0
+b10101010 !
+b10101010 3
+b10101010 #
+b10101010 6
+1&
+#20000
+0(
+b1010101 '
+b1010101 +
+b1010101 .
+b1010101 1
+b1010101 4
+b11011000110111101100001011001000010000000100000001000000010000000100000 ;
+b10101010 8
+b10101010 :
+b10101010 7
+b10101010 9
+0&
+#25000
+b1010101 !
+b1010101 3
+b1010101 "
+b1010101 -
+1&
+#30000
+b1110111 '
+b1110111 +
+b1110111 .
+b1110111 1
+b1110111 4
+1%
+1(
+b11100110111010001100001011011000110110000100000001000000010000000100000 ;
+b1010101 :
+b1010101 9
+0&
+#35000
+b1110111 "
+b1110111 -
+b1110111 $
+b1110111 0
+b0 !
+b0 3
+b0 #
+b0 6
+1&
+#40000
+b111100 '
+b111100 +
+b111100 .
+b111100 1
+b111100 4
+0%
+b11001100110110001110101011100110110100000100000001000000010000000100000 ;
+b0 8
+b0 :
+b1110111 7
+b1110111 9
+0&
+#45000
+b111100 #
+b111100 6
+b111100 !
+b111100 3
+b111100 $
+b111100 0
+b111100 "
+b111100 -
+1&
+#50000
+b10011001 '
+b10011001 +
+b10011001 .
+b10011001 1
+b10011001 4
+1%
+0(
+b11011000110111101100001011001000010000000100000001000000010000000100000 ;
+b111100 8
+b111100 :
+b111100 7
+b111100 9
+0&
+#55000
+b10011001 "
+b10011001 -
+b0 !
+b0 3
+1&
+#60000
+1(
+0%
+b11100110111010001100001011011000110110000101011011000110110110001110010 ;
+b0 :
+b10011001 9
+0&
+#61000
+b0 #
+b0 6
+b0 $
+b0 0
+b0 "
+b0 -
+1)
+#62000
+b11000010111001101111001011011100110001100100000011100100111001101110100 ;
+b0 8
+b0 7
+b0 9

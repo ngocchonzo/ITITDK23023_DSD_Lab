@@ -1,0 +1,12 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/t3_branch/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/t3_branch/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/t3_branch/wave.vcd opened for output.
+ERROR cycle 47: got       $ 5 <- 00000006
+        expected cycle 45: M@ 16 <- 0000000f
+ERROR cycle 48: unexpected write $ 6 <- 00000015
+ERROR cycle 50: unexpected store @ 16 <- 00000015
+ERROR final $5 = 00000006, expected 00000005
+ERROR final $6 = 00000015, expected 0000000f
+FAIL sim/t3_branch : 5 errors
+tb/tb_lab.v:95: $finish called at 575000 (1ps)

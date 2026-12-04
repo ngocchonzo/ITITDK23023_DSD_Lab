@@ -1,0 +1,41 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/t2_lwstall/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/t2_lwstall/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/t2_lwstall/wave.vcd opened for output.
+ERROR cycle 11: got       $ 5 <- 00000050
+        expected cycle 12:  $ 5 <- 000000f6
+ERROR cycle 12: got       $ 5 <- 000000f6
+        expected cycle 13:  $ 6 <- fffffffb
+ERROR cycle 13: got       $ 6 <- fffffffb
+        expected cycle 14:  $ 7 <- 00000001
+ERROR cycle 14: got       $ 7 <- 00000001
+        expected cycle 15:  $ 8 <- fffffffc
+ERROR cycle 15: got       $ 8 <- fffffffc
+        expected cycle 16:  $ 9 <- 0000007b
+ERROR cycle 16: got       $ 9 <- 0000007b
+        expected cycle 17: M@ 48 <- 0000007b
+ERROR cycle 16: got      M@ 48 <- 00000028
+        expected cycle 19:  $ 12 <- 00000034
+ERROR cycle 17: got      M@ 48 <- 0000007b
+        expected cycle 19: M@ 52 <- 00000034
+ERROR cycle 19: got       $ 12 <- 00000034
+        expected cycle 21:  $ 13 <- 00000034
+ERROR cycle 19: got      M@ 52 <- 00000034
+        expected cycle 23:  $ 14 <- 0000007b
+ERROR cycle 21: got       $ 13 <- 00000034
+        expected cycle 24:  $ 15 <- 00000034
+ERROR cycle 22: got       $ 14 <- 0000007b
+        expected cycle 29:  $ 17 <- 00000002
+ERROR cycle 23: unexpected write $ 14 <- 0000007b
+ERROR cycle 24: unexpected write $ 14 <- 0000007b
+ERROR cycle 25: unexpected write $ 14 <- 0000007b
+ERROR cycle 26: unexpected write $ 14 <- 0000007b
+ERROR cycle 27: unexpected write $ 14 <- 0000007b
+ERROR cycle 28: unexpected write $ 14 <- 0000007b
+ERROR cycle 29: unexpected write $ 14 <- 0000007b
+ERROR cycle 30: unexpected write $ 14 <- 0000007b
+ERROR cycle 31: unexpected write $ 14 <- 0000007b
+ERROR final $15 = xxxxxxxx, expected 00000034
+ERROR final $17 = xxxxxxxx, expected 00000002
+FAIL sim/t2_lwstall : 23 errors
+tb/tb_lab.v:95: $finish called at 325000 (1ps)

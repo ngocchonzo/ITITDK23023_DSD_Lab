@@ -1,0 +1,9 @@
+VCD info: dumpfile step3.vcd opened for output.
+pending 01010010: id = 4 (priority 9)
+after W1C of 4: id = 6 (priority 5)
+after W1C of 6: id = 1 (priority 2)
+priority of 1 set to 0 (masked): valid = 0
+sources 3 and 7 with equal priority: id = 1
+3000 random clocks compared with the model, irq valid in 2694 of them
+*** STEP 3 PASS ***
+../tb/tb_step3_intc.v:42: $finish called at 60220000 (1ps)

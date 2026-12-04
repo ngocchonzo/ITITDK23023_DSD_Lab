@@ -1,0 +1,45 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab13_tb_cpu_board.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_cpu_board.
+@22
+tb_cpu_board.value[31:0]
+@28
+tb_cpu_board.mw
+@22
+tb_cpu_board.hz[7:0]
+@28
+tb_cpu_board.done
+@28
+tb_cpu_board.cclk
+@22
+tb_cpu_board.addr[4:0]
+@28
+tb_cpu_board.btn_reset
+@28
+tb_cpu_board.btn_step
+@28
+tb_cpu_board.clk
+@22
+tb_cpu_board.ins[31:0]
+@22
+tb_cpu_board.pc[31:0]
+@22
+tb_cpu_board.sel[2:0]
+@22
+tb_cpu_board.i[31:0]
+@22
+tb_cpu_board.n[31:0]
+@28
+tb_cpu_board.dut.cpu_clk
+@28
+tb_cpu_board.dut.cpu_clk_led
+@28
+tb_cpu_board.dut.done_led
+@28
+tb_cpu_board.dut.memwrite_led
+@28
+tb_cpu_board.dut.run
+@22
+tb_cpu_board.dut.writedata[31:0]

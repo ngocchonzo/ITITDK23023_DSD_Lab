@@ -1,0 +1,14 @@
+**/db/
+**/incremental_db/
+**/work/
+**/output_files/
+*.vvp
+*.sof
+*.pof
+*.cdb
+*.hdb
+*.qmsg
+*.logdb
+*.ddb
+*.rdb
+*.bak

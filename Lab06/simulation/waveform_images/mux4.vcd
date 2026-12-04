@@ -1,0 +1,73 @@
+$date
+	Mon Nov 30 09:54:43 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_mux4_wave $end
+$var wire 4 ! y [3:0] $end
+$var reg 4 " d0 [3:0] $end
+$var reg 4 # d1 [3:0] $end
+$var reg 4 $ d2 [3:0] $end
+$var reg 4 % d3 [3:0] $end
+$var reg 2 & s [1:0] $end
+$scope module dut $end
+$var wire 4 ' d0 [3:0] $end
+$var wire 4 ( d1 [3:0] $end
+$var wire 4 ) d2 [3:0] $end
+$var wire 4 * d3 [3:0] $end
+$var wire 2 + s [1:0] $end
+$var parameter 32 , WIDTH $end
+$var reg 4 - y [3:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 ,
+$end
+#0
+$dumpvars
+b0 -
+b0 +
+b11 *
+b10 )
+b1 (
+b0 '
+b0 &
+b11 %
+b10 $
+b1 #
+b0 "
+b0 !
+$end
+#10000
+b1 !
+b1 -
+b1 &
+b1 +
+#20000
+b10 !
+b10 -
+b10 &
+b10 +
+#30000
+b11 !
+b11 -
+b11 &
+b11 +
+#40000
+b111 !
+b111 -
+b111 %
+b111 *
+b110 $
+b110 )
+b101 #
+b101 (
+b100 "
+b100 '
+#50000

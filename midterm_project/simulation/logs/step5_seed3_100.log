@@ -1,0 +1,40 @@
+../rtl/apb_timer.v:101: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:102: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:103: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:104: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:106: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:107: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:108: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:109: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:114: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:115: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:116: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:117: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:325: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:326: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:327: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:328: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:329: warning: @* is sensitive to all 2 words in array 't_count'.
+../rtl/apb_timer.v:331: warning: @* is sensitive to all 2 words in array 't_ctrl'.
+../rtl/apb_timer.v:332: warning: @* is sensitive to all 2 words in array 't_psc'.
+../rtl/apb_timer.v:333: warning: @* is sensitive to all 2 words in array 't_load'.
+../rtl/apb_timer.v:334: warning: @* is sensitive to all 2 words in array 't_cmp'.
+../rtl/apb_timer.v:335: warning: @* is sensitive to all 2 words in array 't_count'.
+../rtl/apb_timer.v:340: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:341: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:342: warning: @* is sensitive to all 4 words in array 'duty'.
+../rtl/apb_timer.v:343: warning: @* is sensitive to all 4 words in array 'duty'.
+VCD info: dumpfile step5.vcd opened for output.
+=== apb_timer random test, SEED = 3, 100 phases ===
+--- coverage: interrupts serviced per source: 568 356 649 398 730 17 23 17
+--- one-shot phases by Timer 0 PSC:
+    PSC 0 -> 10 phase(s)
+    PSC 1 -> 6 phase(s)
+    PSC 2 -> 11 phase(s)
+    PSC 3 -> 7 phase(s)
+    TOTAL -> 34 phase(s)
+    phases 100, one-shot phases 34, partial-strobe writes 811, interrupts serviced 2758
+    coverage holes: 0
+--- 0 mismatches
+*** STEP 5 PASS ***
+../tb/tb_step5_random.v:144: $finish called at 1367091000 (1ps)

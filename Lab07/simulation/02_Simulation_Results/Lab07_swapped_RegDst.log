@@ -1,0 +1,20 @@
+NOTE: installed iverilog driver exited 0xC0000005 after code generation; fresh VVP output is executed and checked below.
+WARNING: src/imem.v:9: $readmemh(sim/lab07/prog.hex): Not enough words in the file for the requested range [0:63].
+VCD info: dumpfile sim/lab07/wave.vcd opened for output.
+cycle  ALUCtl ALUSrc RegDst RegWr MtoR MemWr  SrcAE     SrcBE     ALUOutE   WriteRegE
+   1    000     0      0      0     0    0     00000000  00000000  00000000   0        ok
+   2    010     0      1      1     0    0     00000000  00000000  00000000   0        ok
+   3    010     0      1      1     0    0     00000005  0000000c  00000011   2  MISMATCH
+   4    110     0      1      1     0    0     0000000b  00000003  00000008   3  MISMATCH
+   5    000     0      1      1     0    0     0000000c  00000007  00000004   4  MISMATCH
+   6    001     0      1      1     0    0     00000005  00000007  00000007   4  MISMATCH
+   7    111     0      1      1     0    0     fffffff6  00000005  00000001   1  MISMATCH
+   8    010     1      0      1     0    0     0000000c  ffffffec  fffffff8  31  MISMATCH
+   9    010     1      0      1     1    0     00000080  00000008  00000088   0  MISMATCH
+  10    010     1      0      0     0    1     00000080  fffffffc  0000007c  31  MISMATCH
+  11    110     0      0      0     0    0     00000005  0000000c  fffffff9   0  MISMATCH
+  12    010     0      0      0     0    0     00000000  00000000  00000000   0        ok
+  13    010     0      1      1     0    0     00000000  00000000  00000000   0        ok
+  14    010     0      1      1     0    0     00000000  00000000  00000000   0        ok
+FAIL tb_lab07_execute: 9 errors
+tb/tb_lab07_execute.v:35: $finish called at 155000 (1ps)

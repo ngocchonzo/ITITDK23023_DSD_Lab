@@ -1,0 +1,19 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab07_wave.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_lab07_execute.
+@22
+tb_lab07_execute.WriteRegE[4:0]
+@22
+tb_lab07_execute.SrcBE[31:0]
+@22
+tb_lab07_execute.SignImmE[31:0]
+@22
+tb_lab07_execute.InstrD[31:0]
+@28
+tb_lab07_execute.ALUSrcE
+@22
+tb_lab07_execute.ALUOutE[31:0]
+@28
+tb_lab07_execute.clk

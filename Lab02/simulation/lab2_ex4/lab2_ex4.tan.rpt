@@ -1,0 +1,660 @@
+Classic Timing Analyzer report for lab2_ex4
+Thu Nov 12 22:30:24 2026
+Quartus II Version 9.0 Build 132 02/25/2009 SJ Full Version
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Timing Analyzer Summary
+  3. Timing Analyzer Settings
+  4. Clock Settings Summary
+  5. Parallel Compilation
+  6. Clock Setup: 'CLOCK_50'
+  7. tsu
+  8. tco
+  9. tpd
+ 10. th
+ 11. Timing Analyzer Messages
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 1991-2009 Altera Corporation
+Your use of Altera Corporation's design tools, logic functions 
+and other software and tools, and its AMPP partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Altera Program License 
+Subscription Agreement, Altera MegaCore Function License 
+Agreement, or other applicable license agreement, including, 
+without limitation, that your use is for the sole purpose of 
+programming logic devices manufactured by Altera and sold by 
+Altera or its authorized distributors.  Please refer to the 
+applicable agreement for further details.
+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Summary                                                                                                                                                            ;
++------------------------------+-------+---------------+----------------------------------+-------------------------+-------------------------+------------+----------+--------------+
+; Type                         ; Slack ; Required Time ; Actual Time                      ; From                    ; To                      ; From Clock ; To Clock ; Failed Paths ;
++------------------------------+-------+---------------+----------------------------------+-------------------------+-------------------------+------------+----------+--------------+
+; Worst-case tsu               ; N/A   ; None          ; 7.781 ns                         ; SW[17]                  ; bcd_counter:cnt_m1|q[3] ; --         ; CLOCK_50 ; 0            ;
+; Worst-case tco               ; N/A   ; None          ; 9.991 ns                         ; bcd_counter:cnt_s0|q[2] ; HEX0[0]                 ; CLOCK_50   ; --       ; 0            ;
+; Worst-case tpd               ; N/A   ; None          ; 5.179 ns                         ; SW[0]                   ; LEDR[0]                 ; --         ; --       ; 0            ;
+; Worst-case th                ; N/A   ; None          ; -1.141 ns                        ; SW[0]                   ; blink                   ; --         ; CLOCK_50 ; 0            ;
+; Clock Setup: 'CLOCK_50'      ; N/A   ; None          ; 228.21 MHz ( period = 4.382 ns ) ; tick_gen:t2|tick        ; bcd_counter:cnt_m1|q[3] ; CLOCK_50   ; CLOCK_50 ; 0            ;
+; Total number of failed paths ;       ;               ;                                  ;                         ;                         ;            ;          ; 0            ;
++------------------------------+-------+---------------+----------------------------------+-------------------------+-------------------------+------------+----------+--------------+
+
+
++--------------------------------------------------------------------------------------------------------------------+
+; Timing Analyzer Settings                                                                                           ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Option                                                              ; Setting            ; From ; To ; Entity Name ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+; Device Name                                                         ; EP2C35F672C6       ;      ;    ;             ;
+; Timing Models                                                       ; Final              ;      ;    ;             ;
+; Default hold multicycle                                             ; Same as Multicycle ;      ;    ;             ;
+; Cut paths between unrelated clock domains                           ; On                 ;      ;    ;             ;
+; Cut off read during write signal paths                              ; On                 ;      ;    ;             ;
+; Cut off feedback from I/O pins                                      ; On                 ;      ;    ;             ;
+; Report Combined Fast/Slow Timing                                    ; Off                ;      ;    ;             ;
+; Ignore Clock Settings                                               ; Off                ;      ;    ;             ;
+; Analyze latches as synchronous elements                             ; On                 ;      ;    ;             ;
+; Enable Recovery/Removal analysis                                    ; Off                ;      ;    ;             ;
+; Enable Clock Latency                                                ; Off                ;      ;    ;             ;
+; Use TimeQuest Timing Analyzer                                       ; Off                ;      ;    ;             ;
+; Minimum Core Junction Temperature                                   ; 0                  ;      ;    ;             ;
+; Maximum Core Junction Temperature                                   ; 85                 ;      ;    ;             ;
+; Number of source nodes to report per destination node               ; 10                 ;      ;    ;             ;
+; Number of destination nodes to report                               ; 10                 ;      ;    ;             ;
+; Number of paths to report                                           ; 200                ;      ;    ;             ;
+; Report Minimum Timing Checks                                        ; Off                ;      ;    ;             ;
+; Use Fast Timing Models                                              ; Off                ;      ;    ;             ;
+; Report IO Paths Separately                                          ; Off                ;      ;    ;             ;
+; Perform Multicorner Analysis                                        ; On                 ;      ;    ;             ;
+; Reports the worst-case path for each clock domain and analysis      ; Off                ;      ;    ;             ;
+; Removes common clock path pessimism (CCPP) during slack computation ; Off                ;      ;    ;             ;
+; Output I/O Timing Endpoint                                          ; Near End           ;      ;    ;             ;
++---------------------------------------------------------------------+--------------------+------+----+-------------+
+
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Settings Summary                                                                                                                                                             ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; Clock Node Name ; Clock Setting Name ; Type     ; Fmax Requirement ; Early Latency ; Late Latency ; Based on ; Multiply Base Fmax by ; Divide Base Fmax by ; Offset ; Phase offset ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+; CLOCK_50        ;                    ; User Pin ; None             ; 0.000 ns      ; 0.000 ns     ; --       ; N/A                   ; N/A                 ; N/A    ;              ;
++-----------------+--------------------+----------+------------------+---------------+--------------+----------+-----------------------+---------------------+--------+--------------+
+
+
++------------------------------------------+
+; Parallel Compilation                     ;
++----------------------------+-------------+
+; Processors                 ; Number      ;
++----------------------------+-------------+
+; Number detected on machine ; 4           ;
+; Maximum allowed            ; 4           ;
+;                            ;             ;
+; Average used               ; 1.00        ;
+; Maximum used               ; 1           ;
+;                            ;             ;
+; Usage by Processor         ; % Time Used ;
+;     1 processor            ; 100.0%      ;
+;     2-4 processors         ;   0.0%      ;
++----------------------------+-------------+
+
+
++---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+; Clock Setup: 'CLOCK_50'                                                                                                                                                                                                                                       ;
++-----------------------------------------+-----------------------------------------------------+-------------------------+-------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; Slack                                   ; Actual fmax (period)                                ; From                    ; To                      ; From Clock ; To Clock ; Required Setup Relationship ; Required Longest P2P Time ; Actual Longest P2P Time ;
++-----------------------------------------+-----------------------------------------------------+-------------------------+-------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+; N/A                                     ; 228.21 MHz ( period = 4.382 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m1|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 4.172 ns                ;
+; N/A                                     ; 228.21 MHz ( period = 4.382 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m1|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 4.172 ns                ;
+; N/A                                     ; 228.21 MHz ( period = 4.382 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m1|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 4.172 ns                ;
+; N/A                                     ; 228.21 MHz ( period = 4.382 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m1|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 4.172 ns                ;
+; N/A                                     ; 238.10 MHz ( period = 4.200 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s1|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.989 ns                ;
+; N/A                                     ; 240.96 MHz ( period = 4.150 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m0|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.940 ns                ;
+; N/A                                     ; 240.96 MHz ( period = 4.150 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m0|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.940 ns                ;
+; N/A                                     ; 240.96 MHz ( period = 4.150 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m0|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.940 ns                ;
+; N/A                                     ; 240.96 MHz ( period = 4.150 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_m0|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.940 ns                ;
+; N/A                                     ; 241.84 MHz ( period = 4.135 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s0|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.925 ns                ;
+; N/A                                     ; 241.84 MHz ( period = 4.135 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s0|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.925 ns                ;
+; N/A                                     ; 242.13 MHz ( period = 4.130 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.916 ns                ;
+; N/A                                     ; 243.13 MHz ( period = 4.113 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t2|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.899 ns                ;
+; N/A                                     ; 244.44 MHz ( period = 4.091 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.877 ns                ;
+; N/A                                     ; 244.44 MHz ( period = 4.091 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m1|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.881 ns                ;
+; N/A                                     ; 244.44 MHz ( period = 4.091 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m1|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.881 ns                ;
+; N/A                                     ; 244.44 MHz ( period = 4.091 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m1|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.881 ns                ;
+; N/A                                     ; 244.44 MHz ( period = 4.091 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m1|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.881 ns                ;
+; N/A                                     ; 245.46 MHz ( period = 4.074 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t2|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.860 ns                ;
+; N/A                                     ; 248.45 MHz ( period = 4.025 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.811 ns                ;
+; N/A                                     ; 249.25 MHz ( period = 4.012 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.799 ns                ;
+; N/A                                     ; 252.33 MHz ( period = 3.963 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.749 ns                ;
+; N/A                                     ; 252.53 MHz ( period = 3.960 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s1|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.749 ns                ;
+; N/A                                     ; 252.53 MHz ( period = 3.960 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s1|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.749 ns                ;
+; N/A                                     ; 252.53 MHz ( period = 3.960 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s1|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.749 ns                ;
+; N/A                                     ; 253.10 MHz ( period = 3.951 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s0|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.740 ns                ;
+; N/A                                     ; 253.10 MHz ( period = 3.951 ns )                    ; tick_gen:t2|tick        ; bcd_counter:cnt_s0|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.740 ns                ;
+; N/A                                     ; 253.42 MHz ( period = 3.946 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t2|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.732 ns                ;
+; N/A                                     ; 255.69 MHz ( period = 3.911 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.697 ns                ;
+; N/A                                     ; 255.82 MHz ( period = 3.909 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s1|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.698 ns                ;
+; N/A                                     ; 256.54 MHz ( period = 3.898 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.685 ns                ;
+; N/A                                     ; 257.53 MHz ( period = 3.883 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.669 ns                ;
+; N/A                                     ; 258.40 MHz ( period = 3.870 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.657 ns                ;
+; N/A                                     ; 258.87 MHz ( period = 3.863 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.649 ns                ;
+; N/A                                     ; 259.13 MHz ( period = 3.859 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m0|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.649 ns                ;
+; N/A                                     ; 259.13 MHz ( period = 3.859 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m0|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.649 ns                ;
+; N/A                                     ; 259.13 MHz ( period = 3.859 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m0|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.649 ns                ;
+; N/A                                     ; 259.13 MHz ( period = 3.859 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_m0|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.649 ns                ;
+; N/A                                     ; 259.27 MHz ( period = 3.857 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.643 ns                ;
+; N/A                                     ; 259.40 MHz ( period = 3.855 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.642 ns                ;
+; N/A                                     ; 259.40 MHz ( period = 3.855 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.641 ns                ;
+; N/A                                     ; 260.15 MHz ( period = 3.844 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.631 ns                ;
+; N/A                                     ; 260.15 MHz ( period = 3.844 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s0|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.634 ns                ;
+; N/A                                     ; 260.15 MHz ( period = 3.844 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s0|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.634 ns                ;
+; N/A                                     ; 260.55 MHz ( period = 3.838 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t2|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.624 ns                ;
+; N/A                                     ; 261.57 MHz ( period = 3.823 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.609 ns                ;
+; N/A                                     ; 262.33 MHz ( period = 3.812 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.598 ns                ;
+; N/A                                     ; 262.74 MHz ( period = 3.806 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t2|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.592 ns                ;
+; N/A                                     ; 263.23 MHz ( period = 3.799 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.586 ns                ;
+; N/A                                     ; 263.64 MHz ( period = 3.793 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.580 ns                ;
+; N/A                                     ; 263.64 MHz ( period = 3.793 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.580 ns                ;
+; N/A                                     ; 263.64 MHz ( period = 3.793 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.580 ns                ;
+; N/A                                     ; 266.74 MHz ( period = 3.749 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.535 ns                ;
+; N/A                                     ; 267.31 MHz ( period = 3.741 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.528 ns                ;
+; N/A                                     ; 267.81 MHz ( period = 3.734 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.520 ns                ;
+; N/A                                     ; 267.95 MHz ( period = 3.732 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.518 ns                ;
+; N/A                                     ; 268.53 MHz ( period = 3.724 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.510 ns                ;
+; N/A                                     ; 268.67 MHz ( period = 3.722 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.509 ns                ;
+; N/A                                     ; 268.67 MHz ( period = 3.722 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.509 ns                ;
+; N/A                                     ; 268.74 MHz ( period = 3.721 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.507 ns                ;
+; N/A                                     ; 269.32 MHz ( period = 3.713 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.500 ns                ;
+; N/A                                     ; 270.12 MHz ( period = 3.702 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.488 ns                ;
+; N/A                                     ; 270.64 MHz ( period = 3.695 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.481 ns                ;
+; N/A                                     ; 271.08 MHz ( period = 3.689 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.476 ns                ;
+; N/A                                     ; 271.22 MHz ( period = 3.687 ns )                    ; tick_gen:t2|cnt[10]     ; tick_gen:t2|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.473 ns                ;
+; N/A                                     ; 271.30 MHz ( period = 3.686 ns )                    ; tick_gen:t2|cnt[10]     ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.472 ns                ;
+; N/A                                     ; 271.30 MHz ( period = 3.686 ns )                    ; tick_gen:t2|cnt[10]     ; tick_gen:t2|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.472 ns                ;
+; N/A                                     ; 272.55 MHz ( period = 3.669 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s1|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.458 ns                ;
+; N/A                                     ; 272.55 MHz ( period = 3.669 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s1|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.458 ns                ;
+; N/A                                     ; 272.55 MHz ( period = 3.669 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s1|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.458 ns                ;
+; N/A                                     ; 272.63 MHz ( period = 3.668 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.454 ns                ;
+; N/A                                     ; 273.00 MHz ( period = 3.663 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.449 ns                ;
+; N/A                                     ; 273.15 MHz ( period = 3.661 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.447 ns                ;
+; N/A                                     ; 273.22 MHz ( period = 3.660 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s0|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.449 ns                ;
+; N/A                                     ; 273.22 MHz ( period = 3.660 ns )                    ; tick_gen:t1|tick        ; bcd_counter:cnt_s0|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.449 ns                ;
+; N/A                                     ; 273.60 MHz ( period = 3.655 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.442 ns                ;
+; N/A                                     ; 273.60 MHz ( period = 3.655 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.442 ns                ;
+; N/A                                     ; 273.60 MHz ( period = 3.655 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.442 ns                ;
+; N/A                                     ; 273.75 MHz ( period = 3.653 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.439 ns                ;
+; N/A                                     ; 273.97 MHz ( period = 3.650 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.436 ns                ;
+; N/A                                     ; 274.57 MHz ( period = 3.642 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.429 ns                ;
+; N/A                                     ; 275.48 MHz ( period = 3.630 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.416 ns                ;
+; N/A                                     ; 277.47 MHz ( period = 3.604 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.391 ns                ;
+; N/A                                     ; 278.09 MHz ( period = 3.596 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.382 ns                ;
+; N/A                                     ; 278.24 MHz ( period = 3.594 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.380 ns                ;
+; N/A                                     ; 278.71 MHz ( period = 3.588 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.375 ns                ;
+; N/A                                     ; 278.71 MHz ( period = 3.588 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.375 ns                ;
+; N/A                                     ; 278.86 MHz ( period = 3.586 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.372 ns                ;
+; N/A                                     ; 280.43 MHz ( period = 3.566 ns )                    ; tick_gen:t1|cnt[5]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.352 ns                ;
+; N/A                                     ; 281.37 MHz ( period = 3.554 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.340 ns                ;
+; N/A                                     ; 281.45 MHz ( period = 3.553 ns )                    ; tick_gen:t1|cnt[5]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.340 ns                ;
+; N/A                                     ; 282.49 MHz ( period = 3.540 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.326 ns                ;
+; N/A                                     ; 282.57 MHz ( period = 3.539 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.325 ns                ;
+; N/A                                     ; 283.37 MHz ( period = 3.529 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.315 ns                ;
+; N/A                                     ; 283.53 MHz ( period = 3.527 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.313 ns                ;
+; N/A                                     ; 283.61 MHz ( period = 3.526 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.312 ns                ;
+; N/A                                     ; 283.61 MHz ( period = 3.526 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.313 ns                ;
+; N/A                                     ; 284.17 MHz ( period = 3.519 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.305 ns                ;
+; N/A                                     ; 284.41 MHz ( period = 3.516 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.302 ns                ;
+; N/A                                     ; 285.06 MHz ( period = 3.508 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.294 ns                ;
+; N/A                                     ; 285.14 MHz ( period = 3.507 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.293 ns                ;
+; N/A                                     ; 285.47 MHz ( period = 3.503 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.289 ns                ;
+; N/A                                     ; 285.47 MHz ( period = 3.503 ns )                    ; tick_gen:t2|cnt[17]     ; tick_gen:t2|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.289 ns                ;
+; N/A                                     ; 285.55 MHz ( period = 3.502 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.288 ns                ;
+; N/A                                     ; 285.55 MHz ( period = 3.502 ns )                    ; tick_gen:t2|cnt[17]     ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.288 ns                ;
+; N/A                                     ; 285.55 MHz ( period = 3.502 ns )                    ; tick_gen:t2|cnt[17]     ; tick_gen:t2|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.288 ns                ;
+; N/A                                     ; 285.63 MHz ( period = 3.501 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.287 ns                ;
+; N/A                                     ; 285.71 MHz ( period = 3.500 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.286 ns                ;
+; N/A                                     ; 285.71 MHz ( period = 3.500 ns )                    ; tick_gen:t1|cnt[10]     ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.286 ns                ;
+; N/A                                     ; 286.53 MHz ( period = 3.490 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.277 ns                ;
+; N/A                                     ; 286.62 MHz ( period = 3.489 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.275 ns                ;
+; N/A                                     ; 286.70 MHz ( period = 3.488 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.274 ns                ;
+; N/A                                     ; 288.43 MHz ( period = 3.467 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.254 ns                ;
+; N/A                                     ; 288.85 MHz ( period = 3.462 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.248 ns                ;
+; N/A                                     ; 288.85 MHz ( period = 3.462 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.249 ns                ;
+; N/A                                     ; 289.02 MHz ( period = 3.460 ns )                    ; tick_gen:t1|cnt[6]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.246 ns                ;
+; N/A                                     ; 289.44 MHz ( period = 3.455 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.241 ns                ;
+; N/A                                     ; 289.94 MHz ( period = 3.449 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.235 ns                ;
+; N/A                                     ; 290.11 MHz ( period = 3.447 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.234 ns                ;
+; N/A                                     ; 290.11 MHz ( period = 3.447 ns )                    ; tick_gen:t1|cnt[6]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.234 ns                ;
+; N/A                                     ; 290.11 MHz ( period = 3.447 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.234 ns                ;
+; N/A                                     ; 291.38 MHz ( period = 3.432 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.218 ns                ;
+; N/A                                     ; 291.63 MHz ( period = 3.429 ns )                    ; tick_gen:t1|cnt[7]      ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.215 ns                ;
+; N/A                                     ; 292.14 MHz ( period = 3.423 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.209 ns                ;
+; N/A                                     ; 292.65 MHz ( period = 3.417 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.203 ns                ;
+; N/A                                     ; 293.43 MHz ( period = 3.408 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.194 ns                ;
+; N/A                                     ; 293.51 MHz ( period = 3.407 ns )                    ; bcd_counter:cnt_s0|q[3] ; bcd_counter:cnt_s1|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.193 ns                ;
+; N/A                                     ; 293.60 MHz ( period = 3.406 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.192 ns                ;
+; N/A                                     ; 293.77 MHz ( period = 3.404 ns )                    ; tick_gen:t1|cnt[5]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.190 ns                ;
+; N/A                                     ; 294.29 MHz ( period = 3.398 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.184 ns                ;
+; N/A                                     ; 294.46 MHz ( period = 3.396 ns )                    ; tick_gen:t1|cnt[5]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.183 ns                ;
+; N/A                                     ; 294.72 MHz ( period = 3.393 ns )                    ; tick_gen:t1|cnt[9]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.180 ns                ;
+; N/A                                     ; 294.72 MHz ( period = 3.393 ns )                    ; tick_gen:t1|cnt[9]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.180 ns                ;
+; N/A                                     ; 294.72 MHz ( period = 3.393 ns )                    ; tick_gen:t1|cnt[9]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.180 ns                ;
+; N/A                                     ; 294.72 MHz ( period = 3.393 ns )                    ; tick_gen:t2|cnt[8]      ; tick_gen:t2|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.179 ns                ;
+; N/A                                     ; 294.81 MHz ( period = 3.392 ns )                    ; tick_gen:t2|cnt[8]      ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.178 ns                ;
+; N/A                                     ; 294.81 MHz ( period = 3.392 ns )                    ; tick_gen:t2|cnt[8]      ; tick_gen:t2|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.178 ns                ;
+; N/A                                     ; 295.16 MHz ( period = 3.388 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.174 ns                ;
+; N/A                                     ; 295.33 MHz ( period = 3.386 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.172 ns                ;
+; N/A                                     ; 295.51 MHz ( period = 3.384 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.170 ns                ;
+; N/A                                     ; 296.03 MHz ( period = 3.378 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.164 ns                ;
+; N/A                                     ; 296.12 MHz ( period = 3.377 ns )                    ; tick_gen:t1|cnt[12]     ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.163 ns                ;
+; N/A                                     ; 296.30 MHz ( period = 3.375 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.161 ns                ;
+; N/A                                     ; 296.74 MHz ( period = 3.370 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.156 ns                ;
+; N/A                                     ; 296.82 MHz ( period = 3.369 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.155 ns                ;
+; N/A                                     ; 296.82 MHz ( period = 3.369 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t2|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.155 ns                ;
+; N/A                                     ; 296.91 MHz ( period = 3.368 ns )                    ; tick_gen:t1|cnt[16]     ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.154 ns                ;
+; N/A                                     ; 296.91 MHz ( period = 3.368 ns )                    ; tick_gen:t1|cnt[16]     ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.154 ns                ;
+; N/A                                     ; 296.91 MHz ( period = 3.368 ns )                    ; tick_gen:t1|cnt[16]     ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.154 ns                ;
+; N/A                                     ; 296.91 MHz ( period = 3.368 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.154 ns                ;
+; N/A                                     ; 296.91 MHz ( period = 3.368 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t2|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.154 ns                ;
+; N/A                                     ; 297.18 MHz ( period = 3.365 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.151 ns                ;
+; N/A                                     ; 297.27 MHz ( period = 3.364 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.150 ns                ;
+; N/A                                     ; 297.35 MHz ( period = 3.363 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.149 ns                ;
+; N/A                                     ; 297.44 MHz ( period = 3.362 ns )                    ; tick_gen:t1|cnt[11]     ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.148 ns                ;
+; N/A                                     ; 298.06 MHz ( period = 3.355 ns )                    ; tick_gen:t1|cnt[8]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.142 ns                ;
+; N/A                                     ; 298.06 MHz ( period = 3.355 ns )                    ; tick_gen:t1|cnt[8]      ; tick_gen:t1|cnt[25]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.142 ns                ;
+; N/A                                     ; 298.06 MHz ( period = 3.355 ns )                    ; tick_gen:t1|cnt[8]      ; tick_gen:t1|cnt[22]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.142 ns                ;
+; N/A                                     ; 298.24 MHz ( period = 3.353 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t2|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.139 ns                ;
+; N/A                                     ; 298.33 MHz ( period = 3.352 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t1|cnt[24]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.139 ns                ;
+; N/A                                     ; 298.78 MHz ( period = 3.347 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.133 ns                ;
+; N/A                                     ; 298.95 MHz ( period = 3.345 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[20]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.131 ns                ;
+; N/A                                     ; 299.85 MHz ( period = 3.335 ns )                    ; tick_gen:t1|cnt[1]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.121 ns                ;
+; N/A                                     ; 299.94 MHz ( period = 3.334 ns )                    ; tick_gen:t1|cnt[9]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.120 ns                ;
+; N/A                                     ; 300.12 MHz ( period = 3.332 ns )                    ; tick_gen:t1|cnt[9]      ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.118 ns                ;
+; N/A                                     ; 300.30 MHz ( period = 3.330 ns )                    ; tick_gen:t2|cnt[9]      ; tick_gen:t2|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.116 ns                ;
+; N/A                                     ; 300.39 MHz ( period = 3.329 ns )                    ; tick_gen:t2|cnt[9]      ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.115 ns                ;
+; N/A                                     ; 300.39 MHz ( period = 3.329 ns )                    ; tick_gen:t2|cnt[9]      ; tick_gen:t2|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.115 ns                ;
+; N/A                                     ; 300.84 MHz ( period = 3.324 ns )                    ; tick_gen:t1|cnt[9]      ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.110 ns                ;
+; N/A                                     ; 301.39 MHz ( period = 3.318 ns )                    ; tick_gen:t1|cnt[8]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.104 ns                ;
+; N/A                                     ; 301.75 MHz ( period = 3.314 ns )                    ; tick_gen:t1|cnt[0]      ; tick_gen:t2|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.100 ns                ;
+; N/A                                     ; 301.84 MHz ( period = 3.313 ns )                    ; bcd_counter:cnt_s0|q[3] ; bcd_counter:cnt_m0|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.100 ns                ;
+; N/A                                     ; 301.84 MHz ( period = 3.313 ns )                    ; bcd_counter:cnt_s0|q[3] ; bcd_counter:cnt_m0|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.100 ns                ;
+; N/A                                     ; 301.84 MHz ( period = 3.313 ns )                    ; bcd_counter:cnt_s0|q[3] ; bcd_counter:cnt_m0|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.100 ns                ;
+; N/A                                     ; 301.84 MHz ( period = 3.313 ns )                    ; bcd_counter:cnt_s0|q[3] ; bcd_counter:cnt_m0|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.100 ns                ;
+; N/A                                     ; 302.21 MHz ( period = 3.309 ns )                    ; tick_gen:t1|cnt[16]     ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.094 ns                ;
+; N/A                                     ; 302.30 MHz ( period = 3.308 ns )                    ; tick_gen:t2|cnt[5]      ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.094 ns                ;
+; N/A                                     ; 302.30 MHz ( period = 3.308 ns )                    ; tick_gen:t2|cnt[10]     ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.094 ns                ;
+; N/A                                     ; 302.39 MHz ( period = 3.307 ns )                    ; tick_gen:t1|cnt[16]     ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.092 ns                ;
+; N/A                                     ; 302.39 MHz ( period = 3.307 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[19]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.093 ns                ;
+; N/A                                     ; 302.39 MHz ( period = 3.307 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.093 ns                ;
+; N/A                                     ; 303.12 MHz ( period = 3.299 ns )                    ; tick_gen:t1|cnt[16]     ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.084 ns                ;
+; N/A                                     ; 303.21 MHz ( period = 3.298 ns )                    ; tick_gen:t1|cnt[6]      ; tick_gen:t1|cnt[21]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.084 ns                ;
+; N/A                                     ; 303.21 MHz ( period = 3.298 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[13]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.084 ns                ;
+; N/A                                     ; 303.40 MHz ( period = 3.296 ns )                    ; tick_gen:t1|cnt[8]      ; tick_gen:t1|cnt[12]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.082 ns                ;
+; N/A                                     ; 303.49 MHz ( period = 3.295 ns )                    ; tick_gen:t1|cnt[4]      ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.081 ns                ;
+; N/A                                     ; 303.49 MHz ( period = 3.295 ns )                    ; bcd_counter:cnt_s0|q[0] ; bcd_counter:cnt_s1|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.080 ns                ;
+; N/A                                     ; 303.58 MHz ( period = 3.294 ns )                    ; tick_gen:t1|cnt[8]      ; tick_gen:t1|cnt[7]      ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.080 ns                ;
+; N/A                                     ; 303.67 MHz ( period = 3.293 ns )                    ; bcd_counter:cnt_s1|q[0] ; bcd_counter:cnt_m0|q[0] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.080 ns                ;
+; N/A                                     ; 303.67 MHz ( period = 3.293 ns )                    ; bcd_counter:cnt_s1|q[0] ; bcd_counter:cnt_m0|q[1] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.080 ns                ;
+; N/A                                     ; 303.67 MHz ( period = 3.293 ns )                    ; bcd_counter:cnt_s1|q[0] ; bcd_counter:cnt_m0|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.080 ns                ;
+; N/A                                     ; 303.67 MHz ( period = 3.293 ns )                    ; bcd_counter:cnt_s1|q[0] ; bcd_counter:cnt_m0|q[2] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.080 ns                ;
+; N/A                                     ; 303.86 MHz ( period = 3.291 ns )                    ; tick_gen:t2|cnt[5]      ; tick_gen:t2|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.077 ns                ;
+; N/A                                     ; 303.95 MHz ( period = 3.290 ns )                    ; tick_gen:t1|cnt[6]      ; tick_gen:t1|cnt[23]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.077 ns                ;
+; N/A                                     ; 304.32 MHz ( period = 3.286 ns )                    ; tick_gen:t1|cnt[8]      ; tick_gen:t1|cnt[14]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.072 ns                ;
+; N/A                                     ; 304.97 MHz ( period = 3.279 ns )                    ; tick_gen:t1|cnt[9]      ; tick_gen:t1|cnt[15]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.065 ns                ;
+; N/A                                     ; 305.25 MHz ( period = 3.276 ns )                    ; tick_gen:t1|cnt[3]      ; tick_gen:t1|cnt[17]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.062 ns                ;
+; N/A                                     ; 306.37 MHz ( period = 3.264 ns )                    ; tick_gen:t2|cnt[6]      ; tick_gen:t2|cnt[18]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.050 ns                ;
+; N/A                                     ; 307.13 MHz ( period = 3.256 ns )                    ; tick_gen:t1|cnt[2]      ; tick_gen:t2|cnt[16]     ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.042 ns                ;
+; N/A                                     ; 307.22 MHz ( period = 3.255 ns )                    ; bcd_counter:cnt_s1|q[1] ; bcd_counter:cnt_m0|q[3] ; CLOCK_50   ; CLOCK_50 ; None                        ; None                      ; 3.042 ns                ;
+; Timing analysis restricted to 200 rows. ; To change the limit use Settings (Assignments menu) ;                         ;                         ;            ;          ;                             ;                           ;                         ;
++-----------------------------------------+-----------------------------------------------------+-------------------------+-------------------------+------------+----------+-----------------------------+---------------------------+-------------------------+
+
+
++---------------------------------------------------------------------------------+
+; tsu                                                                             ;
++-------+--------------+------------+--------+-------------------------+----------+
+; Slack ; Required tsu ; Actual tsu ; From   ; To                      ; To Clock ;
++-------+--------------+------------+--------+-------------------------+----------+
+; N/A   ; None         ; 7.781 ns   ; SW[17] ; bcd_counter:cnt_m1|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 7.781 ns   ; SW[17] ; bcd_counter:cnt_m1|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 7.781 ns   ; SW[17] ; bcd_counter:cnt_m1|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 7.781 ns   ; SW[17] ; bcd_counter:cnt_m1|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 7.599 ns   ; SW[17] ; bcd_counter:cnt_s1|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 7.549 ns   ; SW[17] ; bcd_counter:cnt_m0|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 7.549 ns   ; SW[17] ; bcd_counter:cnt_m0|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 7.549 ns   ; SW[17] ; bcd_counter:cnt_m0|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 7.549 ns   ; SW[17] ; bcd_counter:cnt_m0|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 7.534 ns   ; SW[17] ; bcd_counter:cnt_s0|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 7.534 ns   ; SW[17] ; bcd_counter:cnt_s0|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 7.359 ns   ; SW[17] ; bcd_counter:cnt_s1|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 7.359 ns   ; SW[17] ; bcd_counter:cnt_s1|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 7.359 ns   ; SW[17] ; bcd_counter:cnt_s1|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 7.350 ns   ; SW[17] ; bcd_counter:cnt_s0|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 7.350 ns   ; SW[17] ; bcd_counter:cnt_s0|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 6.357 ns   ; SW[17] ; blink                   ; CLOCK_50 ;
+; N/A   ; None         ; 5.989 ns   ; KEY[0] ; bcd_counter:cnt_s1|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 5.751 ns   ; KEY[0] ; bcd_counter:cnt_s0|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 5.751 ns   ; KEY[0] ; bcd_counter:cnt_s0|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 5.749 ns   ; KEY[0] ; bcd_counter:cnt_s1|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 5.749 ns   ; KEY[0] ; bcd_counter:cnt_s1|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 5.749 ns   ; KEY[0] ; bcd_counter:cnt_s1|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 5.656 ns   ; KEY[0] ; bcd_counter:cnt_m0|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 5.656 ns   ; KEY[0] ; bcd_counter:cnt_m0|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 5.656 ns   ; KEY[0] ; bcd_counter:cnt_m0|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 5.656 ns   ; KEY[0] ; bcd_counter:cnt_m0|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 5.567 ns   ; KEY[0] ; bcd_counter:cnt_s0|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 5.567 ns   ; KEY[0] ; bcd_counter:cnt_s0|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 5.445 ns   ; KEY[0] ; bcd_counter:cnt_m1|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 5.445 ns   ; KEY[0] ; bcd_counter:cnt_m1|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 5.445 ns   ; KEY[0] ; bcd_counter:cnt_m1|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 5.445 ns   ; KEY[0] ; bcd_counter:cnt_m1|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 2.795 ns   ; SW[0]  ; bcd_counter:cnt_m1|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 2.795 ns   ; SW[0]  ; bcd_counter:cnt_m1|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 2.795 ns   ; SW[0]  ; bcd_counter:cnt_m1|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 2.795 ns   ; SW[0]  ; bcd_counter:cnt_m1|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 2.613 ns   ; SW[0]  ; bcd_counter:cnt_s1|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 2.563 ns   ; SW[0]  ; bcd_counter:cnt_m0|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 2.563 ns   ; SW[0]  ; bcd_counter:cnt_m0|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 2.563 ns   ; SW[0]  ; bcd_counter:cnt_m0|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 2.563 ns   ; SW[0]  ; bcd_counter:cnt_m0|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 2.548 ns   ; SW[0]  ; bcd_counter:cnt_s0|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 2.548 ns   ; SW[0]  ; bcd_counter:cnt_s0|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 2.373 ns   ; SW[0]  ; bcd_counter:cnt_s1|q[0] ; CLOCK_50 ;
+; N/A   ; None         ; 2.373 ns   ; SW[0]  ; bcd_counter:cnt_s1|q[1] ; CLOCK_50 ;
+; N/A   ; None         ; 2.373 ns   ; SW[0]  ; bcd_counter:cnt_s1|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 2.364 ns   ; SW[0]  ; bcd_counter:cnt_s0|q[3] ; CLOCK_50 ;
+; N/A   ; None         ; 2.364 ns   ; SW[0]  ; bcd_counter:cnt_s0|q[2] ; CLOCK_50 ;
+; N/A   ; None         ; 1.371 ns   ; SW[0]  ; blink                   ; CLOCK_50 ;
++-------+--------------+------------+--------+-------------------------+----------+
+
+
++------------------------------------------------------------------------------------+
+; tco                                                                                ;
++-------+--------------+------------+-------------------------+---------+------------+
+; Slack ; Required tco ; Actual tco ; From                    ; To      ; From Clock ;
++-------+--------------+------------+-------------------------+---------+------------+
+; N/A   ; None         ; 9.991 ns   ; bcd_counter:cnt_s0|q[2] ; HEX0[0] ; CLOCK_50   ;
+; N/A   ; None         ; 9.825 ns   ; bcd_counter:cnt_s0|q[1] ; HEX0[0] ; CLOCK_50   ;
+; N/A   ; None         ; 9.768 ns   ; bcd_counter:cnt_s0|q[2] ; HEX0[1] ; CLOCK_50   ;
+; N/A   ; None         ; 9.737 ns   ; bcd_counter:cnt_s0|q[2] ; HEX0[4] ; CLOCK_50   ;
+; N/A   ; None         ; 9.736 ns   ; bcd_counter:cnt_s0|q[2] ; HEX0[5] ; CLOCK_50   ;
+; N/A   ; None         ; 9.716 ns   ; bcd_counter:cnt_s0|q[2] ; HEX0[2] ; CLOCK_50   ;
+; N/A   ; None         ; 9.712 ns   ; bcd_counter:cnt_s0|q[3] ; HEX0[0] ; CLOCK_50   ;
+; N/A   ; None         ; 9.687 ns   ; bcd_counter:cnt_s0|q[0] ; HEX0[0] ; CLOCK_50   ;
+; N/A   ; None         ; 9.604 ns   ; bcd_counter:cnt_s0|q[1] ; HEX0[1] ; CLOCK_50   ;
+; N/A   ; None         ; 9.594 ns   ; bcd_counter:cnt_s0|q[1] ; HEX0[5] ; CLOCK_50   ;
+; N/A   ; None         ; 9.570 ns   ; bcd_counter:cnt_s0|q[1] ; HEX0[4] ; CLOCK_50   ;
+; N/A   ; None         ; 9.554 ns   ; bcd_counter:cnt_s0|q[1] ; HEX0[2] ; CLOCK_50   ;
+; N/A   ; None         ; 9.533 ns   ; bcd_counter:cnt_s0|q[3] ; HEX0[1] ; CLOCK_50   ;
+; N/A   ; None         ; 9.487 ns   ; bcd_counter:cnt_s0|q[3] ; HEX0[5] ; CLOCK_50   ;
+; N/A   ; None         ; 9.482 ns   ; bcd_counter:cnt_s0|q[3] ; HEX0[2] ; CLOCK_50   ;
+; N/A   ; None         ; 9.478 ns   ; bcd_counter:cnt_s0|q[0] ; HEX0[1] ; CLOCK_50   ;
+; N/A   ; None         ; 9.463 ns   ; bcd_counter:cnt_s0|q[0] ; HEX0[5] ; CLOCK_50   ;
+; N/A   ; None         ; 9.461 ns   ; bcd_counter:cnt_s0|q[3] ; HEX0[4] ; CLOCK_50   ;
+; N/A   ; None         ; 9.441 ns   ; bcd_counter:cnt_s0|q[0] ; HEX0[4] ; CLOCK_50   ;
+; N/A   ; None         ; 9.428 ns   ; bcd_counter:cnt_s0|q[0] ; HEX0[2] ; CLOCK_50   ;
+; N/A   ; None         ; 9.115 ns   ; bcd_counter:cnt_s0|q[2] ; HEX0[3] ; CLOCK_50   ;
+; N/A   ; None         ; 8.948 ns   ; bcd_counter:cnt_s0|q[1] ; HEX0[3] ; CLOCK_50   ;
+; N/A   ; None         ; 8.871 ns   ; bcd_counter:cnt_s0|q[3] ; HEX0[3] ; CLOCK_50   ;
+; N/A   ; None         ; 8.833 ns   ; bcd_counter:cnt_s0|q[2] ; HEX0[6] ; CLOCK_50   ;
+; N/A   ; None         ; 8.820 ns   ; bcd_counter:cnt_s0|q[0] ; HEX0[3] ; CLOCK_50   ;
+; N/A   ; None         ; 8.667 ns   ; bcd_counter:cnt_s0|q[1] ; HEX0[6] ; CLOCK_50   ;
+; N/A   ; None         ; 8.583 ns   ; bcd_counter:cnt_s0|q[3] ; HEX0[6] ; CLOCK_50   ;
+; N/A   ; None         ; 8.528 ns   ; bcd_counter:cnt_s0|q[0] ; HEX0[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.711 ns   ; bcd_counter:cnt_s1|q[0] ; HEX1[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.682 ns   ; bcd_counter:cnt_s1|q[1] ; HEX1[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.680 ns   ; bcd_counter:cnt_s1|q[1] ; HEX1[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.662 ns   ; bcd_counter:cnt_s1|q[0] ; HEX1[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.536 ns   ; bcd_counter:cnt_s1|q[1] ; HEX1[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.519 ns   ; bcd_counter:cnt_s1|q[1] ; HEX1[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.515 ns   ; bcd_counter:cnt_s1|q[0] ; HEX1[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.510 ns   ; bcd_counter:cnt_m0|q[3] ; HEX2[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.510 ns   ; bcd_counter:cnt_s1|q[0] ; HEX1[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.497 ns   ; bcd_counter:cnt_m0|q[3] ; HEX2[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.492 ns   ; bcd_counter:cnt_m0|q[3] ; HEX2[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.491 ns   ; bcd_counter:cnt_m0|q[3] ; HEX2[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.452 ns   ; bcd_counter:cnt_m0|q[3] ; HEX2[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.364 ns   ; bcd_counter:cnt_s1|q[3] ; HEX1[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.342 ns   ; bcd_counter:cnt_m0|q[1] ; HEX2[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.340 ns   ; bcd_counter:cnt_m0|q[1] ; HEX2[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.333 ns   ; bcd_counter:cnt_m0|q[1] ; HEX2[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.333 ns   ; bcd_counter:cnt_s1|q[2] ; HEX1[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.324 ns   ; bcd_counter:cnt_m0|q[1] ; HEX2[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.321 ns   ; bcd_counter:cnt_s1|q[3] ; HEX1[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.290 ns   ; bcd_counter:cnt_m1|q[0] ; HEX3[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.284 ns   ; bcd_counter:cnt_m0|q[1] ; HEX2[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.284 ns   ; bcd_counter:cnt_s1|q[2] ; HEX1[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.274 ns   ; bcd_counter:cnt_m1|q[0] ; HEX3[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.268 ns   ; bcd_counter:cnt_m1|q[3] ; HEX3[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.261 ns   ; bcd_counter:cnt_s1|q[1] ; HEX1[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.240 ns   ; bcd_counter:cnt_s1|q[0] ; HEX1[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.235 ns   ; bcd_counter:cnt_s1|q[1] ; HEX1[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.229 ns   ; bcd_counter:cnt_s1|q[0] ; HEX1[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.228 ns   ; bcd_counter:cnt_m1|q[3] ; HEX3[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.228 ns   ; bcd_counter:cnt_s1|q[1] ; HEX1[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.211 ns   ; bcd_counter:cnt_m0|q[3] ; HEX2[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.210 ns   ; bcd_counter:cnt_m0|q[3] ; HEX2[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.202 ns   ; bcd_counter:cnt_s1|q[0] ; HEX1[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.189 ns   ; bcd_counter:cnt_m1|q[2] ; HEX3[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.186 ns   ; bcd_counter:cnt_s1|q[3] ; HEX1[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.181 ns   ; bcd_counter:cnt_m1|q[1] ; HEX3[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.176 ns   ; bcd_counter:cnt_m0|q[2] ; HEX2[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.165 ns   ; bcd_counter:cnt_s1|q[3] ; HEX1[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.162 ns   ; bcd_counter:cnt_m1|q[2] ; HEX3[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.156 ns   ; bcd_counter:cnt_m0|q[2] ; HEX2[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.155 ns   ; bcd_counter:cnt_s1|q[2] ; HEX1[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.147 ns   ; bcd_counter:cnt_m0|q[2] ; HEX2[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.144 ns   ; bcd_counter:cnt_m1|q[2] ; HEX3[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.144 ns   ; bcd_counter:cnt_m1|q[2] ; HEX3[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.138 ns   ; bcd_counter:cnt_m1|q[2] ; HEX3[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.138 ns   ; bcd_counter:cnt_m0|q[2] ; HEX2[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.137 ns   ; bcd_counter:cnt_m1|q[1] ; HEX3[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.135 ns   ; bcd_counter:cnt_m1|q[1] ; HEX3[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.134 ns   ; bcd_counter:cnt_s1|q[2] ; HEX1[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.121 ns   ; bcd_counter:cnt_m1|q[3] ; HEX3[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.121 ns   ; bcd_counter:cnt_m1|q[1] ; HEX3[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.117 ns   ; bcd_counter:cnt_m1|q[1] ; HEX3[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.116 ns   ; bcd_counter:cnt_m1|q[1] ; HEX3[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.103 ns   ; bcd_counter:cnt_m1|q[1] ; HEX3[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.103 ns   ; bcd_counter:cnt_m0|q[0] ; HEX2[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.100 ns   ; bcd_counter:cnt_m0|q[2] ; HEX2[1] ; CLOCK_50   ;
+; N/A   ; None         ; 7.078 ns   ; bcd_counter:cnt_m1|q[3] ; HEX3[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.078 ns   ; bcd_counter:cnt_m0|q[0] ; HEX2[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.076 ns   ; bcd_counter:cnt_m1|q[3] ; HEX3[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.064 ns   ; bcd_counter:cnt_m1|q[3] ; HEX3[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.058 ns   ; bcd_counter:cnt_m0|q[0] ; HEX2[3] ; CLOCK_50   ;
+; N/A   ; None         ; 7.049 ns   ; bcd_counter:cnt_m0|q[0] ; HEX2[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.039 ns   ; bcd_counter:cnt_m0|q[1] ; HEX2[2] ; CLOCK_50   ;
+; N/A   ; None         ; 7.039 ns   ; bcd_counter:cnt_m0|q[1] ; HEX2[0] ; CLOCK_50   ;
+; N/A   ; None         ; 7.034 ns   ; bcd_counter:cnt_m1|q[3] ; HEX3[4] ; CLOCK_50   ;
+; N/A   ; None         ; 7.022 ns   ; bcd_counter:cnt_m1|q[2] ; HEX3[6] ; CLOCK_50   ;
+; N/A   ; None         ; 7.013 ns   ; bcd_counter:cnt_m1|q[2] ; HEX3[5] ; CLOCK_50   ;
+; N/A   ; None         ; 7.010 ns   ; bcd_counter:cnt_m0|q[0] ; HEX2[1] ; CLOCK_50   ;
+; N/A   ; None         ; 6.899 ns   ; bcd_counter:cnt_s1|q[3] ; HEX1[6] ; CLOCK_50   ;
+; N/A   ; None         ; 6.885 ns   ; bcd_counter:cnt_m0|q[2] ; HEX2[0] ; CLOCK_50   ;
+; N/A   ; None         ; 6.878 ns   ; bcd_counter:cnt_s1|q[3] ; HEX1[5] ; CLOCK_50   ;
+; N/A   ; None         ; 6.866 ns   ; bcd_counter:cnt_s1|q[3] ; HEX1[3] ; CLOCK_50   ;
+; N/A   ; None         ; 6.860 ns   ; bcd_counter:cnt_m1|q[0] ; HEX3[1] ; CLOCK_50   ;
+; N/A   ; None         ; 6.859 ns   ; bcd_counter:cnt_s1|q[2] ; HEX1[6] ; CLOCK_50   ;
+; N/A   ; None         ; 6.847 ns   ; bcd_counter:cnt_s1|q[2] ; HEX1[5] ; CLOCK_50   ;
+; N/A   ; None         ; 6.845 ns   ; bcd_counter:cnt_m0|q[2] ; HEX2[2] ; CLOCK_50   ;
+; N/A   ; None         ; 6.842 ns   ; bcd_counter:cnt_m1|q[0] ; HEX3[0] ; CLOCK_50   ;
+; N/A   ; None         ; 6.829 ns   ; bcd_counter:cnt_m1|q[0] ; HEX3[4] ; CLOCK_50   ;
+; N/A   ; None         ; 6.828 ns   ; bcd_counter:cnt_m1|q[0] ; HEX3[3] ; CLOCK_50   ;
+; N/A   ; None         ; 6.826 ns   ; bcd_counter:cnt_s1|q[2] ; HEX1[3] ; CLOCK_50   ;
+; N/A   ; None         ; 6.819 ns   ; bcd_counter:cnt_m1|q[0] ; HEX3[2] ; CLOCK_50   ;
+; N/A   ; None         ; 6.796 ns   ; bcd_counter:cnt_m0|q[0] ; HEX2[0] ; CLOCK_50   ;
+; N/A   ; None         ; 6.772 ns   ; bcd_counter:cnt_m0|q[0] ; HEX2[2] ; CLOCK_50   ;
+; N/A   ; None         ; 6.674 ns   ; blink                   ; LEDG[0] ; CLOCK_50   ;
++-------+--------------+------------+-------------------------+---------+------------+
+
+
++---------------------------------------------------------------+
+; tpd                                                           ;
++-------+-------------------+-----------------+-------+---------+
+; Slack ; Required P2P Time ; Actual P2P Time ; From  ; To      ;
++-------+-------------------+-----------------+-------+---------+
+; N/A   ; None              ; 5.179 ns        ; SW[0] ; LEDR[0] ;
++-------+-------------------+-----------------+-------+---------+
+
+
++---------------------------------------------------------------------------------------+
+; th                                                                                    ;
++---------------+-------------+-----------+--------+-------------------------+----------+
+; Minimum Slack ; Required th ; Actual th ; From   ; To                      ; To Clock ;
++---------------+-------------+-----------+--------+-------------------------+----------+
+; N/A           ; None        ; -1.141 ns ; SW[0]  ; blink                   ; CLOCK_50 ;
+; N/A           ; None        ; -2.134 ns ; SW[0]  ; bcd_counter:cnt_s0|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -2.134 ns ; SW[0]  ; bcd_counter:cnt_s0|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -2.143 ns ; SW[0]  ; bcd_counter:cnt_s1|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -2.143 ns ; SW[0]  ; bcd_counter:cnt_s1|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -2.143 ns ; SW[0]  ; bcd_counter:cnt_s1|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -2.318 ns ; SW[0]  ; bcd_counter:cnt_s0|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -2.318 ns ; SW[0]  ; bcd_counter:cnt_s0|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -2.333 ns ; SW[0]  ; bcd_counter:cnt_m0|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -2.333 ns ; SW[0]  ; bcd_counter:cnt_m0|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -2.333 ns ; SW[0]  ; bcd_counter:cnt_m0|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -2.333 ns ; SW[0]  ; bcd_counter:cnt_m0|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -2.383 ns ; SW[0]  ; bcd_counter:cnt_s1|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -2.565 ns ; SW[0]  ; bcd_counter:cnt_m1|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -2.565 ns ; SW[0]  ; bcd_counter:cnt_m1|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -2.565 ns ; SW[0]  ; bcd_counter:cnt_m1|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -2.565 ns ; SW[0]  ; bcd_counter:cnt_m1|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -4.145 ns ; KEY[0] ; bcd_counter:cnt_m1|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -4.153 ns ; KEY[0] ; bcd_counter:cnt_s0|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -4.154 ns ; KEY[0] ; bcd_counter:cnt_m0|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -4.155 ns ; KEY[0] ; bcd_counter:cnt_m0|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -4.159 ns ; KEY[0] ; bcd_counter:cnt_s0|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -4.159 ns ; KEY[0] ; bcd_counter:cnt_m0|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -4.533 ns ; KEY[0] ; bcd_counter:cnt_s1|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -4.587 ns ; KEY[0] ; bcd_counter:cnt_m1|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -4.648 ns ; KEY[0] ; bcd_counter:cnt_m0|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -4.654 ns ; KEY[0] ; bcd_counter:cnt_s1|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -4.701 ns ; KEY[0] ; bcd_counter:cnt_s1|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -4.705 ns ; KEY[0] ; bcd_counter:cnt_s0|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -4.709 ns ; KEY[0] ; bcd_counter:cnt_s0|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -4.710 ns ; KEY[0] ; bcd_counter:cnt_s1|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -4.887 ns ; KEY[0] ; bcd_counter:cnt_m1|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -4.890 ns ; KEY[0] ; bcd_counter:cnt_m1|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -6.127 ns ; SW[17] ; blink                   ; CLOCK_50 ;
+; N/A           ; None        ; -7.120 ns ; SW[17] ; bcd_counter:cnt_s0|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -7.120 ns ; SW[17] ; bcd_counter:cnt_s0|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -7.129 ns ; SW[17] ; bcd_counter:cnt_s1|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -7.129 ns ; SW[17] ; bcd_counter:cnt_s1|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -7.129 ns ; SW[17] ; bcd_counter:cnt_s1|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -7.304 ns ; SW[17] ; bcd_counter:cnt_s0|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -7.304 ns ; SW[17] ; bcd_counter:cnt_s0|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -7.319 ns ; SW[17] ; bcd_counter:cnt_m0|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -7.319 ns ; SW[17] ; bcd_counter:cnt_m0|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -7.319 ns ; SW[17] ; bcd_counter:cnt_m0|q[3] ; CLOCK_50 ;
+; N/A           ; None        ; -7.319 ns ; SW[17] ; bcd_counter:cnt_m0|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -7.369 ns ; SW[17] ; bcd_counter:cnt_s1|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -7.551 ns ; SW[17] ; bcd_counter:cnt_m1|q[0] ; CLOCK_50 ;
+; N/A           ; None        ; -7.551 ns ; SW[17] ; bcd_counter:cnt_m1|q[1] ; CLOCK_50 ;
+; N/A           ; None        ; -7.551 ns ; SW[17] ; bcd_counter:cnt_m1|q[2] ; CLOCK_50 ;
+; N/A           ; None        ; -7.551 ns ; SW[17] ; bcd_counter:cnt_m1|q[3] ; CLOCK_50 ;
++---------------+-------------+-----------+--------+-------------------------+----------+
+
+
++--------------------------+
+; Timing Analyzer Messages ;
++--------------------------+
+Info: *******************************************************************
+Info: Running Quartus II Classic Timing Analyzer
+    Info: Version 9.0 Build 132 02/25/2009 SJ Full Version
+    Info: Processing started: Thu Nov 12 22:30:24 2026
+Info: Command: quartus_tan --read_settings_files=off --write_settings_files=off lab2_ex4 -c lab2_ex4 --timing_analysis_only
+Info: Parallel compilation is enabled and will use 4 of the 4 processors detected
+Warning: Found pins functioning as undefined clocks and/or memory enables
+    Info: Assuming node "CLOCK_50" is an undefined clock
+Info: Clock "CLOCK_50" has Internal fmax of 228.21 MHz between source register "tick_gen:t2|tick" and destination register "bcd_counter:cnt_m1|q[0]" (period= 4.382 ns)
+    Info: + Longest register to register delay is 4.172 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X56_Y19_N1; Fanout = 1; REG Node = 'tick_gen:t2|tick'
+        Info: 2: + IC(0.782 ns) + CELL(0.275 ns) = 1.057 ns; Loc. = LCCOMB_X57_Y18_N10; Fanout = 5; COMB Node = 'always0~1'
+        Info: 3: + IC(1.682 ns) + CELL(0.149 ns) = 2.888 ns; Loc. = LCCOMB_X64_Y5_N30; Fanout = 1; COMB Node = 'bcd_counter:cnt_s0|co'
+        Info: 4: + IC(0.249 ns) + CELL(0.150 ns) = 3.287 ns; Loc. = LCCOMB_X64_Y5_N16; Fanout = 4; COMB Node = 'bcd_counter:cnt_m1|q[2]~15'
+        Info: 5: + IC(0.225 ns) + CELL(0.660 ns) = 4.172 ns; Loc. = LCFF_X64_Y5_N1; Fanout = 12; REG Node = 'bcd_counter:cnt_m1|q[0]'
+        Info: Total cell delay = 1.234 ns ( 29.58 % )
+        Info: Total interconnect delay = 2.938 ns ( 70.42 % )
+    Info: - Smallest clock skew is 0.004 ns
+        Info: + Shortest clock path from clock "CLOCK_50" to destination register is 2.691 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 1; CLK Node = 'CLOCK_50'
+            Info: 2: + IC(0.118 ns) + CELL(0.000 ns) = 1.117 ns; Loc. = CLKCTRL_G2; Fanout = 59; COMB Node = 'CLOCK_50~clkctrl'
+            Info: 3: + IC(1.037 ns) + CELL(0.537 ns) = 2.691 ns; Loc. = LCFF_X64_Y5_N1; Fanout = 12; REG Node = 'bcd_counter:cnt_m1|q[0]'
+            Info: Total cell delay = 1.536 ns ( 57.08 % )
+            Info: Total interconnect delay = 1.155 ns ( 42.92 % )
+        Info: - Longest clock path from clock "CLOCK_50" to source register is 2.687 ns
+            Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 1; CLK Node = 'CLOCK_50'
+            Info: 2: + IC(0.118 ns) + CELL(0.000 ns) = 1.117 ns; Loc. = CLKCTRL_G2; Fanout = 59; COMB Node = 'CLOCK_50~clkctrl'
+            Info: 3: + IC(1.033 ns) + CELL(0.537 ns) = 2.687 ns; Loc. = LCFF_X56_Y19_N1; Fanout = 1; REG Node = 'tick_gen:t2|tick'
+            Info: Total cell delay = 1.536 ns ( 57.16 % )
+            Info: Total interconnect delay = 1.151 ns ( 42.84 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Micro setup delay of destination is -0.036 ns
+Info: tsu for register "bcd_counter:cnt_m1|q[0]" (data pin = "SW[17]", clock pin = "CLOCK_50") is 7.781 ns
+    Info: + Longest pin to register delay is 10.508 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.852 ns) = 0.852 ns; Loc. = PIN_V2; Fanout = 1; PIN Node = 'SW[17]'
+        Info: 2: + IC(6.391 ns) + CELL(0.150 ns) = 7.393 ns; Loc. = LCCOMB_X57_Y18_N10; Fanout = 5; COMB Node = 'always0~1'
+        Info: 3: + IC(1.682 ns) + CELL(0.149 ns) = 9.224 ns; Loc. = LCCOMB_X64_Y5_N30; Fanout = 1; COMB Node = 'bcd_counter:cnt_s0|co'
+        Info: 4: + IC(0.249 ns) + CELL(0.150 ns) = 9.623 ns; Loc. = LCCOMB_X64_Y5_N16; Fanout = 4; COMB Node = 'bcd_counter:cnt_m1|q[2]~15'
+        Info: 5: + IC(0.225 ns) + CELL(0.660 ns) = 10.508 ns; Loc. = LCFF_X64_Y5_N1; Fanout = 12; REG Node = 'bcd_counter:cnt_m1|q[0]'
+        Info: Total cell delay = 1.961 ns ( 18.66 % )
+        Info: Total interconnect delay = 8.547 ns ( 81.34 % )
+    Info: + Micro setup delay of destination is -0.036 ns
+    Info: - Shortest clock path from clock "CLOCK_50" to destination register is 2.691 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 1; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.118 ns) + CELL(0.000 ns) = 1.117 ns; Loc. = CLKCTRL_G2; Fanout = 59; COMB Node = 'CLOCK_50~clkctrl'
+        Info: 3: + IC(1.037 ns) + CELL(0.537 ns) = 2.691 ns; Loc. = LCFF_X64_Y5_N1; Fanout = 12; REG Node = 'bcd_counter:cnt_m1|q[0]'
+        Info: Total cell delay = 1.536 ns ( 57.08 % )
+        Info: Total interconnect delay = 1.155 ns ( 42.92 % )
+Info: tco from clock "CLOCK_50" to destination pin "HEX0[0]" through register "bcd_counter:cnt_s0|q[2]" is 9.991 ns
+    Info: + Longest clock path from clock "CLOCK_50" to source register is 2.690 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 1; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.118 ns) + CELL(0.000 ns) = 1.117 ns; Loc. = CLKCTRL_G2; Fanout = 59; COMB Node = 'CLOCK_50~clkctrl'
+        Info: 3: + IC(1.036 ns) + CELL(0.537 ns) = 2.690 ns; Loc. = LCFF_X62_Y5_N9; Fanout = 10; REG Node = 'bcd_counter:cnt_s0|q[2]'
+        Info: Total cell delay = 1.536 ns ( 57.10 % )
+        Info: Total interconnect delay = 1.154 ns ( 42.90 % )
+    Info: + Micro clock to output delay of source is 0.250 ns
+    Info: + Longest register to pin delay is 7.051 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.000 ns) = 0.000 ns; Loc. = LCFF_X62_Y5_N9; Fanout = 10; REG Node = 'bcd_counter:cnt_s0|q[2]'
+        Info: 2: + IC(0.588 ns) + CELL(0.438 ns) = 1.026 ns; Loc. = LCCOMB_X62_Y5_N20; Fanout = 1; COMB Node = 'hex7seg:h0|WideOr6~0'
+        Info: 3: + IC(3.227 ns) + CELL(2.798 ns) = 7.051 ns; Loc. = PIN_AF10; Fanout = 0; PIN Node = 'HEX0[0]'
+        Info: Total cell delay = 3.236 ns ( 45.89 % )
+        Info: Total interconnect delay = 3.815 ns ( 54.11 % )
+Info: Longest tpd from source pin "SW[0]" to destination pin "LEDR[0]" is 5.179 ns
+    Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N25; Fanout = 2; PIN Node = 'SW[0]'
+    Info: 2: + IC(1.362 ns) + CELL(2.818 ns) = 5.179 ns; Loc. = PIN_AE23; Fanout = 0; PIN Node = 'LEDR[0]'
+    Info: Total cell delay = 3.817 ns ( 73.70 % )
+    Info: Total interconnect delay = 1.362 ns ( 26.30 % )
+Info: th for register "blink" (data pin = "SW[0]", clock pin = "CLOCK_50") is -1.141 ns
+    Info: + Longest clock path from clock "CLOCK_50" to destination register is 2.690 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N2; Fanout = 1; CLK Node = 'CLOCK_50'
+        Info: 2: + IC(0.118 ns) + CELL(0.000 ns) = 1.117 ns; Loc. = CLKCTRL_G2; Fanout = 59; COMB Node = 'CLOCK_50~clkctrl'
+        Info: 3: + IC(1.036 ns) + CELL(0.537 ns) = 2.690 ns; Loc. = LCFF_X60_Y5_N17; Fanout = 2; REG Node = 'blink'
+        Info: Total cell delay = 1.536 ns ( 57.10 % )
+        Info: Total interconnect delay = 1.154 ns ( 42.90 % )
+    Info: + Micro hold delay of destination is 0.266 ns
+    Info: - Shortest pin to register delay is 4.097 ns
+        Info: 1: + IC(0.000 ns) + CELL(0.999 ns) = 0.999 ns; Loc. = PIN_N25; Fanout = 2; PIN Node = 'SW[0]'
+        Info: 2: + IC(0.992 ns) + CELL(0.416 ns) = 2.407 ns; Loc. = LCCOMB_X57_Y18_N10; Fanout = 5; COMB Node = 'always0~1'
+        Info: 3: + IC(1.456 ns) + CELL(0.150 ns) = 4.013 ns; Loc. = LCCOMB_X60_Y5_N16; Fanout = 1; COMB Node = 'blink~0'
+        Info: 4: + IC(0.000 ns) + CELL(0.084 ns) = 4.097 ns; Loc. = LCFF_X60_Y5_N17; Fanout = 2; REG Node = 'blink'
+        Info: Total cell delay = 1.649 ns ( 40.25 % )
+        Info: Total interconnect delay = 2.448 ns ( 59.75 % )
+Info: Quartus II Classic Timing Analyzer was successful. 0 errors, 1 warning
+    Info: Peak virtual memory: 194 megabytes
+    Info: Processing ended: Thu Nov 12 22:30:24 2026
+    Info: Elapsed time: 00:00:00
+    Info: Total CPU time (on all processors): 00:00:00
+
+

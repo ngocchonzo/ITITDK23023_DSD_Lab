@@ -1,0 +1,21 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab06_wave.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_lab06_decode.
+@22
+tb_lab06_decode.rtD[4:0]
+@22
+tb_lab06_decode.rsD[4:0]
+@22
+tb_lab06_decode.rdD[4:0]
+@22
+tb_lab06_decode.SignImmD[31:0]
+@22
+tb_lab06_decode.RD2D[31:0]
+@22
+tb_lab06_decode.RD1D[31:0]
+@22
+tb_lab06_decode.InstrD[31:0]
+@28
+tb_lab06_decode.clk

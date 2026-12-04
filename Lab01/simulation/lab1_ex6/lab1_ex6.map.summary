@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Fri Oct 30 13:49:50 2026
+Quartus II Version : 9.0 Build 132 02/25/2009 SJ Full Version
+Revision Name : lab1_ex6
+Top-level Entity Name : lab1_ex6
+Family : Cyclone II
+Total logic elements : 2
+    Total combinational functions : 2
+    Dedicated logic registers : 0
+Total registers : 0
+Total pins : 44
+Total virtual pins : 0
+Total memory bits : 0
+Embedded Multiplier 9-bit elements : 0
+Total PLLs : 0

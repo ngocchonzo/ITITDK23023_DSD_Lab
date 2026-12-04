@@ -1,0 +1,13 @@
+[dumpfile] "C:/STUDY/DSD/ITITDK23023_DSD_Lab7/02_Simulation_Results/Waveforms/Lab05_wave.vcd"
+[timestart] 0
+[size] 1300 700
+[signals_width] 300
+[treeopen] tb_lab05_fetch.
+@22
+tb_lab05_fetch.PCPlus4F[31:0]
+@22
+tb_lab05_fetch.PCF[31:0]
+@22
+tb_lab05_fetch.InstrF[31:0]
+@28
+tb_lab05_fetch.clk

@@ -1,0 +1,52 @@
+WARNING: src/imem.v:9: $readmemh(memfile.dat): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:33: $readmemh(sim/t4_program/prog.hex): Not enough words in the file for the requested range [0:63].
+WARNING: tb/tb_lab.v:35: $readmemh(sim/t4_program/expected.tv): Not enough words in the file for the requested range [0:1023].
+VCD info: dumpfile sim/t4_program/wave.vcd opened for output.
+ERROR cycle 42: got       $ 6 <- fffffffd
+        expected cycle 43:  $ 7 <- 00000028
+ERROR cycle 43: got       $ 7 <- 00000028
+        expected cycle 44:  $ 4 <- 00000002
+ERROR cycle 44: got       $ 4 <- 00000002
+        expected cycle 48:  $ 8 <- 00000019
+ERROR cycle 48: got       $ 8 <- 00000019
+        expected cycle 50:  $ 5 <- 0000001d
+ERROR cycle 50: got       $ 5 <- 0000001d
+        expected cycle 51:  $ 9 <- 00000001
+ERROR cycle 51: got       $ 9 <- 00000001
+        expected cycle 54:  $ 6 <- 00000019
+ERROR cycle 63: got       $ 9 <- 00000001
+        expected cycle 63:  $ 9 <- 00000000
+ERROR cycle 66: got       $ 6 <- 0000000c
+        expected cycle 67:  $ 7 <- 00000030
+ERROR cycle 67: got       $ 7 <- 00000030
+        expected cycle 68:  $ 4 <- 00000004
+ERROR cycle 68: got       $ 4 <- 00000004
+        expected cycle 72:  $ 8 <- 00000000
+ERROR cycle 72: got       $ 8 <- 00000000
+        expected cycle 74:  $ 5 <- 00000029
+ERROR cycle 74: got       $ 5 <- 00000029
+        expected cycle 75:  $ 9 <- 00000000
+ERROR cycle 75: got       $ 9 <- 00000000
+        expected cycle 79:  $ 7 <- 00000034
+ERROR cycle 78: got       $ 6 <- 00000000
+        expected cycle 80:  $ 4 <- 00000005
+ERROR cycle 79: got       $ 7 <- 00000034
+        expected cycle 84:  $ 8 <- 00000009
+ERROR cycle 80: got       $ 4 <- 00000005
+        expected cycle 86:  $ 5 <- 00000032
+ERROR cycle 84: got       $ 8 <- 00000009
+        expected cycle 87:  $ 9 <- 00000000
+ERROR cycle 86: got       $ 5 <- 00000032
+        expected cycle 91:  $ 7 <- 00000038
+ERROR cycle 87: got       $ 9 <- 00000001
+        expected cycle 92:  $ 4 <- 00000006
+ERROR cycle 91: got       $ 7 <- 00000038
+        expected cycle 96: M@ 0 <- 00000032
+ERROR cycle 92: got       $ 4 <- 00000006
+        expected cycle 97: M@ 4 <- 00000019
+ERROR cycle 96: unexpected store @ 0 <- 00000032
+ERROR cycle 97: unexpected store @ 4 <- 00000000
+ERROR final $6 = 00000000, expected 00000019
+ERROR final $9 = 00000001, expected 00000000
+FAIL sim/t4_program : 25 errors
+tb/tb_lab.v:95: $finish called at 1025000 (1ps)

@@ -1,0 +1,16 @@
+# vsim -do {run -all; quit -f} -l step1.log -c -onfinish exit -wlf tb_step1_timer.wlf work.tb_step1_timer 
+# Loading sv_std.std
+# Loading work.tb_step1_timer
+# Loading work.timer32
+# ** Warning: (vsim-3009) [TSCALE] - Module 'timer32' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_step1_timer/dut
+# run -all 
+# periodic PSC=0 LOAD=9: period 200 ns (expected 200), 5 overflows, 5 matches
+# periodic PSC=4 LOAD=7: period 800 ns (expected 800), 5 overflows, 5 matches
+# periodic PSC=1 LOAD=0: period 40 ns (expected 40), 6 overflows, 6 matches
+# periodic PSC=9 LOAD=19: period 4000 ns (expected 4000), 5 overflows, 5 matches
+# one-shot PSC=0 LOAD=5: 1 overflow, 1 match, count after stop = 0
+# tout after 8 overflows = 1 (started at 1)
+# *** STEP 1 PASS ***
+# ** Note: $finish    : tb_step1_timer.v(45)
+#    Time: 30380 ns  Iteration: 0  Instance: /tb_step1_timer

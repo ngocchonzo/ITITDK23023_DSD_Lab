@@ -1,0 +1,15 @@
+# vsim -do {run -all; quit -f} -l step2.log -c -onfinish exit -wlf tb_step2_pwm.wlf work.tb_step2_pwm 
+# Loading sv_std.std
+# Loading work.tb_step2_pwm
+# Loading work.pwm4
+# ** Warning: (vsim-3009) [TSCALE] - Module 'pwm4' does not have a `timescale directive in effect, but previous modules do.
+#         Region: /tb_step2_pwm/dut
+# run -all 
+# PERIOD=10 PSC=0 POL=0000: duties 0 3 7 10 -> 0% 30% 70% 100%
+# PERIOD=100 PSC=1 POL=0000: duties 1 50 99 250 -> 1% 50% 99% 100%
+# PERIOD=16 PSC=3 POL=1010: duties 2 4 8 12 -> 12% 25% 50% 75%
+# duty 2 -> 15 written at count 5: 2 rising edges in the next 2 periods (expected 2: no extra pulse)
+# disabled channels 1 and 3 show their inactive level (POL 1 -> 1, POL 0 -> 0)
+# *** STEP 2 PASS ***
+# ** Note: $finish    : tb_step2_pwm.v(52)
+#    Time: 46160 ns  Iteration: 0  Instance: /tb_step2_pwm

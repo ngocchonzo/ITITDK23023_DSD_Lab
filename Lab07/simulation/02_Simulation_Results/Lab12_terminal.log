@@ -1,0 +1,14 @@
+fault               mipstest     forward      loaduse      t1_forward   t2_lwstall   t3_branch    t4_program   f2_f5_custom
+none                pass         pass         pass         pass         pass         pass         pass         pass        
+F1                  pass         FAIL         pass         FAIL         pass         pass         pass         pass        
+F2                  pass         pass         pass         FAIL         pass         pass         pass         FAIL        
+F3                  FAIL         FAIL         FAIL         FAIL         FAIL         FAIL         FAIL         FAIL        
+F4                  pass         pass         FAIL         pass         FAIL         pass         FAIL         pass        
+F5                  pass         pass         pass         pass         FAIL         pass         pass         FAIL        
+F6                  FAIL         pass         pass         pass         pass         FAIL         FAIL         pass        
+F7                  FAIL         pass         pass         pass         pass         FAIL         FAIL         pass        
+F8                  FAIL         FAIL         pass         pass         FAIL         FAIL         FAIL         FAIL        
+F9                  pass         pass         pass         pass         FAIL         FAIL         FAIL         pass        
+ForwardBD_rsD       FAIL         pass         pass         pass         pass         FAIL         FAIL         pass        
+
+Verilator lint: NOT RUN - Verilator is not installed/on PATH.
