@@ -21,9 +21,9 @@ Design and verify digital circuits with HDL, testbenches, simulation, and FPGA i
 | Lab05 | Single-Cycle Microprocessor Design | Materials available |
 | Lab06 | Multi-Cycle MIPS Processor | Materials available |
 | Lab07 | Pipelined MIPS Processor | Materials available |
-| Lab08 | Awaiting instructor assignment | Not assigned yet |
+| Lab08 | Pipelined RISC-V processor on DE2 | Materials available |
 
-The titles for Lab02 and Lab03 are provisional until checked against their original handouts. The instructor does not require a Lab02 report and has not assigned Lab08 yet. The Lab03 testbench identity in this submission was updated from the course template after the student confirmed the completed source. Simulation from this copy has not yet been verified.
+The titles for Lab02 and Lab03 are provisional until checked against their original handouts. The instructor does not require a Lab02 report. The Lab03 testbench identity in this submission was updated from the course template after the student confirmed the completed source. Simulation from this copy has not yet been verified.
 
 ## Directory structure
 

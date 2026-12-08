@@ -1,0 +1,21 @@
+DE2 PORT VALIDATION - ITITDK22137
+Tool: Quartus II 13.0 SP1 (64-bit), Build 232
+Device: Cyclone II EP2C35F672C6
+
+Project       LE       Registers    RAM bits    Pin matches
+lab0_de2      17       0            0           106/106
+lab1_de2      83       56           0           106/106
+lab2_de2      49       0            0           106/106
+lab3_de2      26       0            0           106/106
+lab5_de2      22       0            0           106/106
+lab17_de2     3878     2559         4186        106/106
+
+All six projects completed full compilation and generated SOF.
+All 636 project/port checks match the DE2 reference (106 per project).
+All nine unit tests, demo test, board-wrapper test, textbook CPU test and new DE2 top-level test passed.
+New DE2 integration test: 3017 checks.
+No original source-package file was changed; the DE2 port and test files are additions.
+Timing model is documented in HUONG_DAN_DE2.txt and the SDC comments.
+Reported constrained setup/hold/recovery/removal/pulse-width checks have nonnegative slack.
+Not all manual asynchronous I/O paths are constrained; this is not full timing closure.
+No physical DE2 board was connected or tested.

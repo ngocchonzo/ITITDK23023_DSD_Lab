@@ -1,0 +1,44 @@
+{
+  "student": "ITITDK22137",
+  "original_zip_sha256": "c029c42cea3c0d81ae46bd7f6eac4151b84751b5e74d0d857a83b2e992275729",
+  "original_files_modified": [],
+  "projects": [
+    {
+      "lab": 0,
+      "qpf": "code/fpga/de2/lab0_de2.qpf",
+      "pins": 106,
+      "device": "EP2C35F672C6"
+    },
+    {
+      "lab": 1,
+      "qpf": "code/fpga/de2/lab1_de2.qpf",
+      "pins": 106,
+      "device": "EP2C35F672C6"
+    },
+    {
+      "lab": 2,
+      "qpf": "code/fpga/de2/lab2_de2.qpf",
+      "pins": 106,
+      "device": "EP2C35F672C6"
+    },
+    {
+      "lab": 3,
+      "qpf": "code/fpga/de2/lab3_de2.qpf",
+      "pins": 106,
+      "device": "EP2C35F672C6"
+    },
+    {
+      "lab": 5,
+      "qpf": "code/fpga/de2/lab5_de2.qpf",
+      "pins": 106,
+      "device": "EP2C35F672C6"
+    },
+    {
+      "lab": 17,
+      "qpf": "code/fpga/de2/lab17_de2.qpf",
+      "pins": 106,
+      "device": "EP2C35F672C6"
+    }
+  ],
+  "pin_source": "DE2 User Manual v1.6 Tables 4.1-4.5; checked DE2 CSV from Lab 2"
+}

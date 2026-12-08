@@ -1,0 +1,457 @@
+$date
+	Mon Dec  7 14:19:17 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module tb_controller $end
+$var wire 2 ! ResultSrcW [1:0] $end
+$var wire 1 " ResultSrcE0 $end
+$var wire 1 # RegWriteW $end
+$var wire 1 $ RegWriteM $end
+$var wire 1 % PCSrcE $end
+$var wire 1 & MemWriteM $end
+$var wire 2 ' ImmSrcD [1:0] $end
+$var wire 1 ( ALUSrcE $end
+$var wire 3 ) ALUControlE [2:0] $end
+$var reg 1 * FlushE $end
+$var reg 1 + ZeroE $end
+$var reg 1 , clk $end
+$var reg 32 - instrD [31:0] $end
+$var reg 40 . nD [39:0] $end
+$var reg 40 / nE [39:0] $end
+$var reg 40 0 nM [39:0] $end
+$var reg 40 1 nW [39:0] $end
+$var reg 1 2 reset $end
+$var integer 32 3 cycle [31:0] $end
+$var integer 32 4 errors [31:0] $end
+$scope module c $end
+$var wire 1 * FlushE $end
+$var wire 1 % PCSrcE $end
+$var wire 1 + ZeroE $end
+$var wire 1 , clk $end
+$var wire 3 5 funct3D [2:0] $end
+$var wire 1 6 funct7b5D $end
+$var wire 7 7 opD [6:0] $end
+$var wire 1 2 reset $end
+$var wire 2 8 ResultSrcW [1:0] $end
+$var wire 2 9 ResultSrcM [1:0] $end
+$var wire 1 " ResultSrcE0 $end
+$var wire 2 : ResultSrcE [1:0] $end
+$var wire 2 ; ResultSrcD [1:0] $end
+$var wire 1 # RegWriteW $end
+$var wire 1 $ RegWriteM $end
+$var wire 1 < RegWriteE $end
+$var wire 1 = RegWriteD $end
+$var wire 1 & MemWriteM $end
+$var wire 1 > MemWriteE $end
+$var wire 1 ? MemWriteD $end
+$var wire 1 @ JumpE $end
+$var wire 1 A JumpD $end
+$var wire 2 B ImmSrcD [1:0] $end
+$var wire 1 C BranchE $end
+$var wire 1 D BranchD $end
+$var wire 1 ( ALUSrcE $end
+$var wire 1 E ALUSrcD $end
+$var wire 2 F ALUOpD [1:0] $end
+$var wire 3 G ALUControlE [2:0] $end
+$var wire 3 H ALUControlD [2:0] $end
+$scope module ad $end
+$var wire 1 I RtypeSub $end
+$var wire 3 J funct3 [2:0] $end
+$var wire 1 6 funct7b5 $end
+$var wire 1 K opb5 $end
+$var wire 2 L ALUOp [1:0] $end
+$var reg 3 M ALUControl [2:0] $end
+$upscope $end
+$scope module controlregE $end
+$var wire 1 * clear $end
+$var wire 1 , clk $end
+$var wire 10 N d [9:0] $end
+$var wire 1 2 reset $end
+$var parameter 32 O WIDTH $end
+$var reg 10 P q [9:0] $end
+$upscope $end
+$scope module controlregM $end
+$var wire 1 , clk $end
+$var wire 4 Q d [3:0] $end
+$var wire 1 2 reset $end
+$var parameter 32 R WIDTH $end
+$var reg 4 S q [3:0] $end
+$upscope $end
+$scope module controlregW $end
+$var wire 1 , clk $end
+$var wire 3 T d [2:0] $end
+$var wire 1 2 reset $end
+$var parameter 32 U WIDTH $end
+$var reg 3 V q [2:0] $end
+$upscope $end
+$scope module md $end
+$var wire 7 W op [6:0] $end
+$var wire 2 X ResultSrc [1:0] $end
+$var wire 1 = RegWrite $end
+$var wire 1 ? MemWrite $end
+$var wire 1 A Jump $end
+$var wire 2 Y ImmSrc [1:0] $end
+$var wire 1 D Branch $end
+$var wire 1 E ALUSrc $end
+$var wire 2 Z ALUOp [1:0] $end
+$var reg 11 [ controls [10:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b11 U
+b100 R
+b1010 O
+$end
+#0
+$dumpvars
+b10010000100 [
+b10 Z
+b0 Y
+b0 X
+b10011 W
+b0 V
+b0 T
+b0 S
+b0 Q
+b0 P
+b1000000001 N
+b0 M
+b10 L
+0K
+b0 J
+0I
+b0 H
+b0 G
+b10 F
+1E
+0D
+0C
+b0 B
+0A
+0@
+0?
+0>
+1=
+0<
+b0 ;
+b0 :
+b0 9
+b0 8
+b10011 7
+06
+b0 5
+b0 4
+b0 3
+12
+b110001001110101011000100110001001101100 1
+b110001001110101011000100110001001101100 0
+b110001001110101011000100110001001101100 /
+b110111001101111011100000010000000100000 .
+b10011 -
+0,
+1+
+0*
+b0 )
+0(
+b0 '
+0&
+0%
+0$
+0#
+0"
+b0 !
+$end
+#5000
+1,
+#10000
+0,
+#12000
+02
+#15000
+1(
+b1000 Q
+1<
+b1000000001 P
+1,
+#20000
+b1 ;
+b1 X
+b0 F
+b0 L
+b0 Z
+b10010010000 [
+b1010000001 N
+b0 H
+b0 M
+b11 7
+b11 W
+b10 5
+b10 J
+b110110001110111001000000010000000100000 .
+b110000000000010000100000011 -
+b110111001101111011100000010000000100000 /
+b1 3
+0,
+#25000
+1"
+b100 T
+1$
+b1010 Q
+b1 :
+b1000 S
+b1010000001 P
+1,
+#30000
+0=
+b1 '
+b1 B
+b1 Y
+1?
+b1000001 N
+b0 ;
+b0 X
+1K
+b111000000 [
+b100011 7
+b100011 W
+b111001101110111001000000010000000100000 .
+b100011100011010101000100011 -
+b110110001110111001000000010000000100000 /
+b110111001101111011100000010000000100000 0
+b10 3
+0,
+#35000
+0"
+1>
+b0 :
+b1 Q
+0<
+b101 T
+b1 9
+1#
+b1000001 P
+b1010 S
+b100 V
+1,
+#40000
+b1 H
+b1 M
+1=
+b0 '
+b0 B
+b0 Y
+0E
+b1000000010 N
+0?
+b10 F
+b10 L
+b10 Z
+b10000000100 [
+1I
+b110011 7
+b110011 W
+b0 5
+b0 J
+16
+b111001101110101011000100010000000100000 .
+b1000000001000111000001110110011 -
+b111001101110111001000000010000000100000 /
+b110110001110111001000000010000000100000 0
+b110111001101111011100000010000000100000 1
+b11 3
+0,
+#45000
+b1 !
+b1 8
+1&
+b0 9
+b0 T
+0$
+0(
+b1 )
+b1 G
+0>
+b1000 Q
+1<
+b101 V
+b1 S
+b1000000010 P
+1,
+#50000
+0=
+b10 '
+b10 B
+b10 Y
+1D
+b1 F
+b1 L
+b1 Z
+b10010 N
+b1 H
+b1 M
+b1000001010 [
+0I
+b1100011 7
+b1100011 W
+06
+b110001001100101011100010010000000100000 .
+b100000010001100011 -
+b111001101110101011000100010000000100000 /
+b111001101110111001000000010000000100000 0
+b110110001110111001000000010000000100000 1
+b100 3
+0,
+#55000
+1%
+1C
+b0 Q
+0<
+0&
+b100 T
+1$
+b0 !
+b0 8
+0#
+b10010 P
+b1000 S
+b0 V
+1,
+#60000
+b0 H
+b0 M
+1=
+b11 '
+b11 B
+b11 Y
+b10 ;
+b10 X
+0D
+b0 F
+b0 L
+b0 Z
+b1100100000 N
+1A
+b11100100001 [
+b1101111 7
+b1101111 W
+b110101001100001011011000010000000100000 .
+b100000000000000111101111 -
+b110001001100101011100010010000000100000 /
+b111001101110101011000100010000000100000 0
+b111001101110111001000000010000000100000 1
+b101 3
+0,
+#65000
+1#
+b0 T
+0$
+b0 )
+b0 G
+0C
+1@
+b10 :
+b1100 Q
+1<
+b100 V
+b0 S
+b1100100000 P
+1,
+#70000
+b0 '
+b0 B
+b0 Y
+1E
+b0 ;
+b0 X
+b10 F
+b10 L
+b10 Z
+b1000000001 N
+0A
+0K
+b10010000100 [
+b10011 7
+b10011 W
+b110111001101111011100000010000000100000 .
+b10011 -
+b110101001100001011011000010000000100000 /
+b110001001100101011100010010000000100000 0
+b111001101110101011000100010000000100000 1
+b110 3
+0,
+#75000
+0%
+1(
+0@
+b1000 Q
+b0 :
+b10 9
+b110 T
+1$
+0#
+b1000000001 P
+b1100 S
+b0 V
+1,
+#80000
+b110111001101111011100000010000000100000 /
+b110101001100001011011000010000000100000 0
+b110001001100101011100010010000000100000 1
+b111 3
+0,
+#85000
+b10 !
+b10 8
+1#
+b100 T
+b0 9
+b110 V
+b1000 S
+1,
+#90000
+b110111001101111011100000010000000100000 0
+b110101001100001011011000010000000100000 1
+b1000 3
+0,
+#95000
+b0 !
+b0 8
+b100 V
+1,
+#100000
+b11 '
+b11 B
+b11 Y
+0E
+b10 ;
+b10 X
+b0 F
+b0 L
+b0 Z
+b1100100000 N
+1A
+1K
+b11100100001 [
+b1101111 7
+b1101111 W
+1*
+b100000000000000111101111 -
+0,
+#105000
+0(
+b0 Q
+0<
+b0 P
+1,
+#110000
+0*
+0,
+#111000

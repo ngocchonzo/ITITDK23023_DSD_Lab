@@ -1,0 +1,294 @@
+{
+  "tool": "Quartus II 13.0 SP1, 64-bit, Build 232",
+  "simulation_tool": "Icarus Verilog 13.0",
+  "projects": [
+    {
+      "lab": 0,
+      "project": "lab0_de2",
+      "full_compilation_success": true,
+      "device": "EP2C35F672C6",
+      "matched_pin_count": 106,
+      "missing_pins": [],
+      "mismatches": [],
+      "logic_elements": 17,
+      "registers": 0,
+      "memory_bits": 0,
+      "timing_checks": [],
+      "pin_warnings": [],
+      "sof_sha256": "a17d6c2f2cb1c3ef7c84d09bf94f040a63353095a32e5f3962358b5086765b1e"
+    },
+    {
+      "lab": 1,
+      "project": "lab1_de2",
+      "full_compilation_success": true,
+      "device": "EP2C35F672C6",
+      "matched_pin_count": 106,
+      "missing_pins": [],
+      "mismatches": [],
+      "logic_elements": 83,
+      "registers": 56,
+      "memory_bits": 0,
+      "timing_checks": [
+        {
+          "check": "Slow Model Setup 'CLOCK_50'",
+          "slack_ns": 16.718
+        },
+        {
+          "check": "Slow Model Hold 'CLOCK_50'",
+          "slack_ns": 0.391
+        },
+        {
+          "check": "Slow Model Recovery 'CPU_CHECK_1MHZ'",
+          "slack_ns": 16.033
+        },
+        {
+          "check": "Slow Model Removal 'CPU_CHECK_1MHZ'",
+          "slack_ns": 3.737
+        },
+        {
+          "check": "Slow Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.0
+        },
+        {
+          "check": "Slow Model Minimum Pulse Width 'CPU_CHECK_1MHZ'",
+          "slack_ns": 499.0
+        },
+        {
+          "check": "Fast Model Setup 'CLOCK_50'",
+          "slack_ns": 18.535
+        },
+        {
+          "check": "Fast Model Hold 'CLOCK_50'",
+          "slack_ns": 0.215
+        },
+        {
+          "check": "Fast Model Recovery 'CPU_CHECK_1MHZ'",
+          "slack_ns": 17.86
+        },
+        {
+          "check": "Fast Model Removal 'CPU_CHECK_1MHZ'",
+          "slack_ns": 2.02
+        },
+        {
+          "check": "Fast Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.0
+        },
+        {
+          "check": "Fast Model Minimum Pulse Width 'CPU_CHECK_1MHZ'",
+          "slack_ns": 499.0
+        }
+      ],
+      "pin_warnings": [],
+      "sof_sha256": "af66bb651c33396230e731def6a354aad6a3c8f955be9a4b3be4f5f2cf237b3f"
+    },
+    {
+      "lab": 2,
+      "project": "lab2_de2",
+      "full_compilation_success": true,
+      "device": "EP2C35F672C6",
+      "matched_pin_count": 106,
+      "missing_pins": [],
+      "mismatches": [],
+      "logic_elements": 49,
+      "registers": 0,
+      "memory_bits": 0,
+      "timing_checks": [],
+      "pin_warnings": [],
+      "sof_sha256": "3f216d1edc4963863a0a95a60685ed9b2341562e89671e6a20b64b787e3fb177"
+    },
+    {
+      "lab": 3,
+      "project": "lab3_de2",
+      "full_compilation_success": true,
+      "device": "EP2C35F672C6",
+      "matched_pin_count": 106,
+      "missing_pins": [],
+      "mismatches": [],
+      "logic_elements": 26,
+      "registers": 0,
+      "memory_bits": 0,
+      "timing_checks": [],
+      "pin_warnings": [],
+      "sof_sha256": "1f47ef98db9901fad7c0ecd3f627c54130c9181e314f47ebe9bb2ab8bfaad443"
+    },
+    {
+      "lab": 5,
+      "project": "lab5_de2",
+      "full_compilation_success": true,
+      "device": "EP2C35F672C6",
+      "matched_pin_count": 106,
+      "missing_pins": [],
+      "mismatches": [],
+      "logic_elements": 22,
+      "registers": 0,
+      "memory_bits": 0,
+      "timing_checks": [],
+      "pin_warnings": [],
+      "sof_sha256": "b60b1bb3c316bb79de60fe0d2cb2538081859dd2e7fdfc83a74db538a072b1c7"
+    },
+    {
+      "lab": 17,
+      "project": "lab17_de2",
+      "full_compilation_success": true,
+      "device": "EP2C35F672C6",
+      "matched_pin_count": 106,
+      "missing_pins": [],
+      "mismatches": [],
+      "logic_elements": 3878,
+      "registers": 2559,
+      "memory_bits": 4186,
+      "timing_checks": [
+        {
+          "check": "Slow Model Setup 'CLOCK_50'",
+          "slack_ns": 16.666
+        },
+        {
+          "check": "Slow Model Setup 'CPU_CHECK_1MHZ'",
+          "slack_ns": 490.089
+        },
+        {
+          "check": "Slow Model Hold 'CLOCK_50'",
+          "slack_ns": 0.391
+        },
+        {
+          "check": "Slow Model Hold 'CPU_CHECK_1MHZ'",
+          "slack_ns": 0.391
+        },
+        {
+          "check": "Slow Model Recovery 'CPU_CHECK_1MHZ'",
+          "slack_ns": 15.791
+        },
+        {
+          "check": "Slow Model Removal 'CPU_CHECK_1MHZ'",
+          "slack_ns": 2.796
+        },
+        {
+          "check": "Slow Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.0
+        },
+        {
+          "check": "Slow Model Minimum Pulse Width 'CPU_CHECK_1MHZ'",
+          "slack_ns": 497.873
+        },
+        {
+          "check": "Fast Model Setup 'CLOCK_50'",
+          "slack_ns": 18.173
+        },
+        {
+          "check": "Fast Model Setup 'CPU_CHECK_1MHZ'",
+          "slack_ns": 494.979
+        },
+        {
+          "check": "Fast Model Hold 'CLOCK_50'",
+          "slack_ns": 0.215
+        },
+        {
+          "check": "Fast Model Hold 'CPU_CHECK_1MHZ'",
+          "slack_ns": 0.215
+        },
+        {
+          "check": "Fast Model Recovery 'CPU_CHECK_1MHZ'",
+          "slack_ns": 17.541
+        },
+        {
+          "check": "Fast Model Removal 'CPU_CHECK_1MHZ'",
+          "slack_ns": 1.471
+        },
+        {
+          "check": "Fast Model Minimum Pulse Width 'CLOCK_50'",
+          "slack_ns": 9.0
+        },
+        {
+          "check": "Fast Model Minimum Pulse Width 'CPU_CHECK_1MHZ'",
+          "slack_ns": 497.873
+        }
+      ],
+      "pin_warnings": [],
+      "sof_sha256": "011e08d14791599de7e318b73835329acc6b68678b104b2b3ca09b194f8066b0"
+    }
+  ],
+  "simulation_tests": [
+    {
+      "test": "tb_flops",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_mux",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_extend",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_alu",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_regfile",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_mem",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_decoders",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_controller",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_hazard",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_demos",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_board",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "testbench",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    },
+    {
+      "test": "tb_top_de2",
+      "passed": true,
+      "compile_exit": 0,
+      "simulation_exit": 0
+    }
+  ],
+  "de2_integration_checks": 3017,
+  "hardware_tested": false,
+  "original_files_modified": [],
+  "timing_scope": "CLOCK_50 at 20 ns and conservative 1 MHz check at the CPU/demo clock-only net. Human STEP and 2.98 Hz run periods exceed old TimeQuest range. Not a full board timing/CDC/glitch sign-off; asynchronous I/O/reset and mode changes require review."
+}
